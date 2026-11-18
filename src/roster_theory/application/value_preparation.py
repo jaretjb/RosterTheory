@@ -1110,7 +1110,12 @@ def refresh_value_boards(
     selected_rank_aggregator: Callable[..., tuple[SelectedRank, ...]] | None = None,
     weekly_rank_aggregator: Callable[..., tuple[RankObservation, ...]] | None = None,
     allow_partial_expert_panels: bool = False,
+    minimum_selected_ros_ballots: int = 2,
 ) -> BoardRefreshResult:
+    if (isinstance(minimum_selected_ros_ballots, bool)
+            or not isinstance(minimum_selected_ros_ballots, int)
+            or minimum_selected_ros_ballots < 1):
+        raise ValueError('Selected ROS ballot minimum must be a positive integer')
     # During Week 1 the final Draft boards own long-term value. The current
     # weekly feed is still fetched below, but only as a separate signal.
     refresh = refresh_snapshot(
@@ -1263,7 +1268,8 @@ def refresh_value_boards(
             )
             for position in POSITION_MINIMUMS
         }
-        selected_ros_complete = all(count >= 2 for count in contributor_counts.values())
+        selected_ros_complete = all(count >= minimum_selected_ros_ballots
+                                    for count in contributor_counts.values())
         market_ros_complete = _ros_market_is_complete(inputs.ros_rankings)
         if selected_rank_aggregator is not None and not selected_ros_complete and not allow_partial_expert_panels:
             raise CoverageIncomplete("Selected ROS expert ballots do not cover every required position "
@@ -1277,8 +1283,9 @@ def refresh_value_boards(
     )
     if (allow_partial_expert_panels and snapshot.manifest.current_week >= 2
             and not selected_ros_complete and market_ros_complete
-            and (any(count >= 2 for count in contributor_counts.values()) or weekly_only_supported)):
-        has_ros_panel = any(count >= 2 for count in contributor_counts.values())
+            and (any(count >= minimum_selected_ros_ballots for count in contributor_counts.values())
+                 or weekly_only_supported)):
+        has_ros_panel = any(count >= minimum_selected_ros_ballots for count in contributor_counts.values())
         stage = SeasonStageDecision(
             mode='ROS', selected_source=('available fresh selected-expert ROS panels'
                                          if has_ros_panel else 'selected-expert ROS unavailable'),
@@ -1288,6 +1295,9 @@ def refresh_value_boards(
                       'Selected-expert ROS coverage unavailable; only supported weekly evidence is usable'),))
     if not stage.usable:
         raise CoverageIncomplete("; ".join(stage.reasons))
+    if stage.mode == 'ROS' and any(count == 1 for count in contributor_counts.values()):
+        stage = replace(stage, review_required=True, reasons=(*stage.reasons,
+            'Selected ROS includes single-publisher positions; contributor agreement is unavailable'))
 
     resolved_anchor_path, resolved_anchor_updated_at = None, None
     draft_selected, draft_market = (), ()

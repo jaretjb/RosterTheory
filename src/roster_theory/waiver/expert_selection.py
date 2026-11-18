@@ -33,6 +33,7 @@ from roster_theory.waiver.ww_evidence import _provider_updated_at, _provider_upd
 
 PREFERRED_SIZE = 10
 MINIMUM_SIZE = 2
+ROS_MINIMUM_SIZE = 1
 MAXIMUM_SOURCE_COUNT = 2
 
 
@@ -132,9 +133,10 @@ def select_position_panel(*, experts, scores, published_ids, position, now,
     for member in members:
         next(row for row in audit if row["expert_id"] == member.expert_id).update(
             status="selected", reason="historical_accuracy_selection", weight=member.weight)
-    return members, {"horizon": horizon, "position": position,
+    minimum_size = ROS_MINIMUM_SIZE if horizon == 'ROS' else MINIMUM_SIZE
+    return members, {"horizon": horizon, "position": position, "minimum_size": minimum_size,
                      "status": "READY" if len(members) == PREFERRED_SIZE else
-                     "DEGRADED" if len(members) >= MINIMUM_SIZE else "UNAVAILABLE",
+                     "DEGRADED" if len(members) >= minimum_size else "UNAVAILABLE",
                      "selected_count": len(members), "target_size": PREFERRED_SIZE,
                      "available_count": len(eligible),
                      "members": [asdict(member) for member in members], "candidates": audit}
@@ -266,6 +268,7 @@ class WaiverExpertPreparation:
             "maximum_weighted_average_rank": MAXIMUM_WEIGHTED_AVERAGE_RANK,
             "history": history_evidence, "preferred_size": PREFERRED_SIZE,
             "minimum_size": MINIMUM_SIZE, "panels": {}, "sleeper_write_performed": False}
+        self.evidence['minimum_ros_size'] = ROS_MINIMUM_SIZE
         prepared = {}
         ros_experts = inputs.current_experts
         for horizon, datasets in (("WEEKLY", inputs.weekly_rankings), ("ROS", inputs.ros_rankings)):
@@ -382,11 +385,12 @@ class WaiverExpertPreparation:
                 self.evidence["ros_availability"] = "UNPUBLISHED_IN_WEEK_ONE"
                 continue
             for position in ("QB", "RB", "WR", "TE"):
-                if len(self.panels.get((horizon, position), ())) < MINIMUM_SIZE:
+                minimum_size = ROS_MINIMUM_SIZE if horizon == 'ROS' else MINIMUM_SIZE
+                if len(self.panels.get((horizon, position), ())) < minimum_size:
                     audit_path = Path("data/exports/waiver") / self.league_key / "expert_selection_unavailable.json"
                     atomic_write_json(audit_path, self.evidence)
                     self.evidence.setdefault('limitations', []).append(
-                        f"{horizon} {position} has fewer than {MINIMUM_SIZE} qualified published experts; "
+                        f"{horizon} {position} has fewer than {minimum_size} qualified published experts; "
                         f"affected player ranks unavailable; other panels retained; audit: {audit_path}")
         history_stamp = {"name": "Waiver historical weekly accuracy", "captured_at": now.isoformat(),
                          "payload_hash": history_evidence["payload_hash"], "maximum_age_seconds": 86400}
@@ -426,6 +430,7 @@ class WaiverExpertPreparation:
                             for (h, p), members in self.panels.items() if h == "ROS"}
         fallback, sources = self._available_weights('ROS')
         selected = strict_selected_ranks(market, ballots, position_weights, horizon=horizon,
+                                        minimum_size=ROS_MINIMUM_SIZE,
                                         fallback_weights=fallback, sources=sources)
         self.evidence['ros_player_contributors'] = {
             row.player_id: list(row.contributions) for row in selected}

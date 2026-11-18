@@ -1185,12 +1185,6 @@ def _assess_required_coverage(evaluation, selected, policy):
     if repair is None or not repair.safe_drop:
         return None
     specialist = repair.position in {'K', 'DST'}
-    if repair.position == 'DST' and selected.drop_player_id is not None:
-        drop_rank = selected.ownership.rest_of_season_drop_rank
-        add_rank = selected.ownership.rest_of_season_add_rank
-        if (drop_rank is not None and drop_rank <= policy.elite_dst_ros_rank_cutoff
-                and (add_rank is None or add_rank > drop_rank)):
-            return None
     stamp = selected.ownership.performance_add_as_of
     fresh_production = stamp is not None and timedelta(0) <= evaluation.evaluated_at-stamp <= timedelta(hours=72)
     evidence = evaluation.value_inputs_complete and evaluation.material_news_fresh and (
@@ -1702,14 +1696,6 @@ def _assess_special_team_candidate(
             "cross_position_roster_safety", cross_safe, "==", True, cross_safe,
             "Cross-position specialist claims must preserve lineup, depth, downside, ownership and protected retention value",
         ))
-    repair = selected.coverage_repair
-    if repair is not None and repair.position == 'DST' and selected.same_position:
-        drop_rank = ownership.rest_of_season_drop_rank
-        add_rank = ownership.rest_of_season_add_rank
-        retain_elite = (drop_rank is not None and drop_rank <= policy.elite_dst_ros_rank_cutoff
-                        and (add_rank is None or add_rank > drop_rank))
-        gates = (*gates, _gate('retain_elite_bye_defense', retain_elite, '==', False,
-            not retain_elite, 'Retain the elite owned defense; filling this bye needs another safe roster spot'))
     affirmative = all(gate.passed for gate in gates)
     watch_plausible = (selected.current_week_delta >= policy.special_teams_watch_current_week_gain_floor
                        or rank_stream_pass or (dst.applicable and dst.best_future_week_advantage > 0))

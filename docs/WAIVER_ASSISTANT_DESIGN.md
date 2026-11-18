@@ -30,11 +30,20 @@ remain in the promoted Waiver interface.
 
 ## Data flow
 
+WA-038 retains owned players, weekly-ranked candidates and market-ROS players
+in value inputs independently of selected-board coverage. Scored performance
+and rank provenance remain available for each row; absent ownership values
+remain marked incomplete. A single historically qualified ROS publisher can
+provide verified ranks with degraded-panel disclosures. The shared adapter's
+ballot minimum is supplied by the product, retaining the existing default for
+other callers. Required defense coverage uses the existing league policy and
+allows a same-position bye replacement even for an elite ROS incumbent.
+
 WA-037 extends required specialist coverage to defense. The weekly plan reserves
 proved no-drop coverage openings before optional skill additions, records K/DST
 availability before and after the selected claims, and retains unresolved needs
 and ranked review targets in both the main result and failed-claim branches.
-Exact policy protects elite bye-week defenses and requires fresh sampled
+Exact policy requires fresh sampled
 production for a rank-based coverage repair. Missing drop evidence leaves a
 visible required action instead of a keep-roster conclusion.
 

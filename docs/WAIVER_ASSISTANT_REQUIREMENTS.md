@@ -117,8 +117,13 @@ accuracy separately from the seat limit. Require at least two observed
 seasons and a recency-weighted average overall finish of 20th or better,
 using the observed years within the five-season window. Apply the same
 cutoff to per-player reserves. Use fewer contributors when necessary and
-report target, available and selected counts. Fewer than two usable player
-ballots leave that expert rank unavailable.
+report target, available and selected counts. Weekly ranks require two usable
+player ballots. A sole qualified ROS publisher may supply individual ranks in
+an explicitly degraded panel, with agreement and cross-expert dispersion
+unavailable. Zero verified ROS ballots leave the selected rank unavailable.
+Retain independent weekly, market ROS, projection and performance inputs for
+owned players and candidates even when their selected value board is absent.
+Mark unavailable ownership values explicitly and preserve drop-safety gates.
 
 Available-evidence completeness is scoped to the actual comparison. Select the
 next qualified published contributors when preferred experts are unavailable;
@@ -228,9 +233,10 @@ using a usable target rank, fresh league-scored production and explicit forecast
 limitations. Never invent an incumbent rank or complete point forecast. Rank
 these specialist replacements using the league's existing position-specific
 production weight. Defenses use the 32-team rank population and the existing
-top-16 target-admission limit. Preserve an elite bye-week defense when the
-target lacks an equally strong ROS rank. An open roster spot can cover the bye
-without dropping that holding and takes precedence over optional skill depth.
+top-16 target-admission limit. A defense's ROS rank alone cannot veto a required
+bye replacement. Retain current-week and future tradeoffs separately. An open
+roster spot can cover the bye without a drop and takes precedence over optional
+skill depth.
 Report K/DST owned-starter coverage separately from offensive coverage. Any
 unresolved required specialist slot must lead the result with replacement
 targets for review or an explicit evidence gap; it cannot report keep roster.

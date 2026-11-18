@@ -20,7 +20,7 @@ from roster_theory.waiver.evaluation import (
     PlayerValueInput,
     save_waiver_evaluation_inputs,
 )
-from roster_theory.waiver.expert_selection import WaiverExpertPreparation
+from roster_theory.waiver.expert_selection import ROS_MINIMUM_SIZE, WaiverExpertPreparation
 from roster_theory.application.value_preparation import (
     ValueRefresh,
     ValueSnapshot,
@@ -484,6 +484,7 @@ def build_waiver_inputs(
         allow_partial_expert_panels=True,
         weekly_rank_aggregator=expert_preparation.aggregate_weekly,
         require_all_rostered_market_coverage=False,
+        minimum_selected_ros_ballots=ROS_MINIMUM_SIZE,
     )
     snapshot = board.refresh.snapshot
     if (snapshot.league.season != waiver_state.league.season
@@ -559,7 +560,10 @@ def build_waiver_inputs(
     } - skill_ids - special_ids
     weekly_skill_ids = {pid for pid in current_position_rank if pid in players
                         and SUPPORTED_POSITIONS.intersection(players[pid].positions)}
-    covered_ids = skill_ids | special_ids | notable_visibility_ids
+    # Board omissions cannot discard independent rank, performance or retention
+    # evidence for a current holding or a player ranked in another horizon.
+    covered_ids = (skill_ids | special_ids | notable_visibility_ids | weekly_skill_ids
+                   | active_supported_ids | set(ros_position_rank).intersection(sleeper_player_ids))
     forecast_ids = covered_ids | weekly_skill_ids | active_supported_ids
     sleeper = SleeperClient()
     performance_sources: list[dict[str, Any]] = []
@@ -578,7 +582,7 @@ def build_waiver_inputs(
             for row in board.weekly_projections
             if row.player_id == player_id
         )
-        for player_id in special_ids | notable_visibility_ids
+        for player_id in covered_ids
     }
     values = tuple(
         PlayerValueInput(
@@ -597,7 +601,8 @@ def build_waiver_inputs(
                 "estimated" if player_id in estimated_skill_ids else
                 "complete" if player_id in (skill_ids | special_ids) else "incomplete"
             ),
-            normalization_basis="LEAGUE_POSITIONAL_VORP",
+            normalization_basis=("LEAGUE_POSITIONAL_VORP" if player_id in skill_ids | special_ids
+                                 else "OWNERSHIP_VALUE_UNAVAILABLE"),
             long_term_value_horizon=board.stage.mode,
             season_points=performance[player_id]["season_points"],
             season_sample_size=performance[player_id]["season_sample_size"],
@@ -629,7 +634,7 @@ def build_waiver_inputs(
                             (
                                 "Ranked Waiver candidate is outside complete selected/market value-board coverage; retained for visibility only",
                             )
-                            if player_id in notable_visibility_ids
+                            if player_id not in skill_ids | special_ids
                             else ()
                         ),
                         *(

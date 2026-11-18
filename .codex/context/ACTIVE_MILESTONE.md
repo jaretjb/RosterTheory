@@ -1,5 +1,27 @@
 # Active milestone
 
+## WA-038 — Complete available Waiver value inputs
+
+Authorized by the user's November 17 request to repair missing owned-player
+and candidate value inputs and provide complete add/drop recommendations.
+Preserve independently available weekly, ROS, projection and scored-performance
+evidence when selected-board coverage is partial. Repair verified contributor
+or identity omissions without inventing ranks or weakening historical screening.
+Use a sole verified qualified ROS publisher as a labeled degraded panel when
+only one is available, consistent with the user's fewer-qualified-experts rule.
+Use WA-038, requirements sections 3-6 and 8 and design Architecture, Data flow
+and Fail-closed boundaries. Remove the blanket elite-defense bye hold added in
+WA-037, as the user explicitly wants Seattle considered as a drop. Retain exact
+league scoring and drop/safety checks. Test normal preparation and comparison
+entry points, rerun the requested league and explain any remaining source gaps.
+
+Validation passes all 1,142 tests, lint and compilation. The fresh weekly and
+season-oriented runs retain the previously omitted value rows and evaluate all
+eligible adds. The successful skill, defense and kicker claim sequence passes
+changed-roster revalidation. Saved-report replay remains offline/non-current.
+ROS skill valuation currently uses one qualified publisher with an explicit
+coverage warning; historical qualification and league scoring weights remain.
+
 ## WA-037 — Required defense coverage
 
 Authorized by the user's November 17 report that the weekly Waiver Assistant

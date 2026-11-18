@@ -73,23 +73,19 @@ class RequiredCoverageTests(unittest.TestCase):
                 self.assertIn(result.decision_label, {'ADD NOW', 'CLAIM', 'ACQUIRE'})
                 self.assertIsNone(result.candidates[0].coverage_repair.owned_points_gain)
 
-    def test_defense_coverage_rejects_stale_production_and_protects_elite_bye_hold(self):
+    def test_defense_coverage_rejects_stale_production(self):
         helper = specialists.WaiverDecisionPolicyTests()
         policy = specialists.load_waiver_policy(specialists.POLICY_PATH)
         for missing in (False, True):
             result = helper.special_team_evaluation('DST', current_delta=2,
                 incumbent_bye=True, missing_forecasts=missing, ros_rank=5)
             candidate = result.candidates[0]
-            for ownership in (
-                replace(candidate.ownership, performance_add_as_of=NOW-timedelta(days=4)),
-                replace(candidate.ownership, rest_of_season_drop_rank=2),
-            ):
-                with self.subTest(missing=missing, ownership=ownership):
-                    changed = apply_waiver_policy(replace(result,
-                        candidates=(replace(candidate, ownership=ownership),)), policy)
-                    self.assertNotEqual(changed.decision.decision_path, 'REQUIRED_STARTER_COVERAGE')
-                    if missing or ownership.rest_of_season_drop_rank == 2:
-                        self.assertNotIn(changed.decision_label, {'ADD NOW', 'CLAIM', 'ACQUIRE'})
+            ownership = replace(candidate.ownership, performance_add_as_of=NOW-timedelta(days=4))
+            changed = apply_waiver_policy(replace(result,
+                candidates=(replace(candidate, ownership=ownership),)), policy)
+            self.assertNotEqual(changed.decision.decision_path, 'REQUIRED_STARTER_COVERAGE')
+            if missing:
+                self.assertNotIn(changed.decision_label, {'ADD NOW', 'CLAIM', 'ACQUIRE'})
 
     def defense_search(self, *, elite=False, open_slot=False, no_news=False, no_targets=False,
                        partial_skill_values=False):
@@ -143,10 +139,7 @@ class RequiredCoverageTests(unittest.TestCase):
                 _, search = self.defense_search(elite=elite, partial_skill_values=True)
                 self.assertIn('fa_dst', search.eligible_candidate_ids)
                 coverage = next(c for c in search.weekly_plan.specialist_coverage if c['position'] == 'DST')
-                if elite:
-                    self.assertEqual(coverage['candidate_player_ids'], ('fa_dst',))
-                else:
-                    self.assertEqual(coverage['available_after'], 1)
+                self.assertEqual(coverage['available_after'], 1)
 
     def test_search_uses_open_spot_to_retain_elite_defense(self):
         _, search = self.defense_search(elite=True, open_slot=True)
@@ -155,7 +148,7 @@ class RequiredCoverageTests(unittest.TestCase):
         self.assertTrue(waiver_readiness(search)['inputs_complete'])
 
     def test_unresolved_defense_vacancy_is_visible_and_incomplete(self):
-        for options in ({'elite': True}, {'no_news': True}, {'no_targets': True}):
+        for options in ({'no_news': True}, {'no_targets': True}):
             with self.subTest(options=options):
                 s, search = self.defense_search(**options)
                 plan = search.weekly_plan
@@ -168,8 +161,6 @@ class RequiredCoverageTests(unittest.TestCase):
                 summary = waiver_search_action_summary(SimpleNamespace(
                     search=search, refresh=SimpleNamespace(snapshot=s)))
                 self.assertEqual(summary, 'REQUIRED STARTER COVERAGE UNRESOLVED: DST')
-                if options.get('elite'):
-                    self.assertIn('Free Defense', report)
 
     def test_conditional_failed_target_is_removed_from_exact_pool(self):
         s,w,p,v,policy,l,n = coverage_fixture()

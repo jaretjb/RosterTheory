@@ -761,8 +761,13 @@ def _waiver_evidence_notes(search, names):
                 notes.append(f"{key.replace(':', ' ')} selected {count} from {available} qualified "
                              f"published {ballot_label}{shortfall}.")
                 if panel.get("status") == "UNAVAILABLE":
+                    minimum = panel.get('minimum_size', selection.get('minimum_size', 2))
+                    ballot_label = 'ballot is' if minimum == 1 else 'ballots are'
                     notes.append(f"{key.replace(':', ' ')} ranks are unavailable. "
-                                 f"At least {selection.get('minimum_size', 2)} ballots are required.")
+                                 f"At least {minimum} {ballot_label} required.")
+                elif key.startswith('ROS:') and count == 1:
+                    notes.append(f"{key.replace(':', ' ')} uses one qualified publisher; "
+                                 "agreement and dispersion across experts are unavailable.")
             updates = {row['expert_id']: row.get('position_update') for row in panel.get('candidates', ())}
             dates = ', '.join(f"{row['expert_name']} {updates.get(row['expert_id']) or 'update unavailable'}"
                               for row in panel.get('members', ()))
