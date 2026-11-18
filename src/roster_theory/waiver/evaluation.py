@@ -1536,7 +1536,7 @@ def evaluate_waiver(
     specialist_missing_ids = {add_player.player_id} | specialist_fallback_roster
     specialist_rank_fallback = (
         add_position in {"K", "DST"}
-        and bool(specialist_fallback_roster)
+        and bool(missing_projection_weeks)
         and all(player_id in specialist_missing_ids for player_id, _ in missing_projection_weeks)
     )
     if missing_projection_weeks and not options.allow_partial_schedule and not specialist_rank_fallback:

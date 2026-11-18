@@ -216,7 +216,7 @@ The target-admission cap remains separate from the incumbent rank comparison:
 defense ranks through the full 32-team population retain their differences.
 Kicker, skill-player, and cross-position roster policy remain separate.
 
-Required QB and kicker coverage has a separate decision path. A confirmed
+Required QB, kicker and defense coverage has a separate decision path. A confirmed
 vacancy is compared with the actual owned lineup; an assumed waiver acquisition
 is not an owned starter. Preserve ROS and replacement-floor disagreements as
 separate tradeoffs. A QB coverage exception requires a non-starting, below
@@ -226,7 +226,14 @@ cost is exempted; unrelated optional acquisitions retain their normal limits.
 An unavailable kicker's missing weekly rank must not prevent a bye replacement
 using a usable target rank, fresh league-scored production and explicit forecast
 limitations. Never invent an incumbent rank or complete point forecast. Rank
-these kicker replacements using the league's existing production weight.
+these specialist replacements using the league's existing position-specific
+production weight. Defenses use the 32-team rank population and the existing
+top-16 target-admission limit. Preserve an elite bye-week defense when the
+target lacks an equally strong ROS rank. An open roster spot can cover the bye
+without dropping that holding and takes precedence over optional skill depth.
+Report K/DST owned-starter coverage separately from offensive coverage. Any
+unresolved required specialist slot must lead the result with replacement
+targets for review or an explicit evidence gap; it cannot report keep roster.
 Failed-claim branches exclude the failed target from both acquisitions and
 replacement baselines while retaining successful prerequisites; this includes
 specialists. Optional depth and healthy starter upgrades retain ordinary policy.

@@ -562,7 +562,18 @@ def _validate_search_inputs(
             if drop_legality.get(player_id) is True
         }
         for player_id in tuple(eligible):
-            if not legal_drops:
+            positions = {"DST" if p == "DEF" else p for p in player_by_id[player_id].positions}
+            specialist_drops = {
+                pid for pid in supported_roster
+                if drop_legality.get(pid) is True
+                and drop_evidence_exclusions.get(pid) == "INCOMPLETE_PROJECTION_EVIDENCE"
+                and pid in value_map and value_coverage_is_usable(value_map[pid].coverage_status)
+                and positions.intersection({'K', 'DST'}).intersection(
+                    "DST" if p == "DEF" else p for p in player_by_id[pid].positions)
+            }
+            # The exact evaluator can restore a same-position specialist for
+            # the rank/results fallback. Keep that exception local to this add.
+            if not legal_drops and not specialist_drops:
                 eligible.remove(player_id)
                 omissions.append(WaiverSearchOmission(
                     player_id, acquisition_by_id[player_id].state, "NO_PROVED_LEGAL_DROP"
@@ -1344,8 +1355,11 @@ def waiver_readiness(search):
     # makes the run incomplete. Full exclusions remain in the saved audit.
     best = next((row for row in search.exact_evaluations
                  if row.add_player_id == getattr(search, 'best_add_player_id', None)), None)
+    plan = getattr(search, 'weekly_plan', None)
+    unresolved_slots = plan is not None and any(
+        c['status'] == 'UNRESOLVED' for c in plan.specialist_coverage)
     return {
-        'inputs_complete': (False if getattr(search, 'weekly_plan_limitation', None) else
+        'inputs_complete': (False if getattr(search, 'weekly_plan_limitation', None) or unresolved_slots else
                            True if getattr(search, 'weekly_plan', None) is not None else
                            waiver_evaluation_ready(best) if best is not None
                             else bool(search.exact_evaluations) or not missing),

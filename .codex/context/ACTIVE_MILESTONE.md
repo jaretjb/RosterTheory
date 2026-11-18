@@ -1,5 +1,21 @@
 # Active milestone
 
+## WA-037 — Required defense coverage
+
+Authorized by the user's November 17 report that the weekly Waiver Assistant
+leaves a confirmed defense vacancy while recommending no action. Extend required
+specialist coverage to DST using current-week target ranks and fresh league-scored
+results when complete forecasts are unavailable. Preserve legal drops, useful
+owned defenses, protected holdings and missing-data disclosures. Show unresolved
+required slots explicitly instead of presenting offensive coverage as a full
+lineup. Use WA-037, requirements sections 3-6 and 8, and design Architecture,
+Data flow and Fail-closed boundaries. Verify failed-claim alternatives, normal
+entry points and the saved league example. Deliver a tested separate branch.
+
+Validation passes all 1,141 unit tests, lint, compilation and repository privacy
+checks. A fresh read-only run and saved-report replay expose required defense
+coverage and review targets while retaining incomplete drop evidence.
+
 ## WA-036 — Qualified Waiver expert panels
 
 Authorized by the user's November 13 request for up to ten qualified experts

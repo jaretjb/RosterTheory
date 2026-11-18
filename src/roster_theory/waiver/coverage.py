@@ -23,10 +23,11 @@ def required_coverage(snapshot, context, matrix, values, roster, add_id, drop_id
     position = next((p for p in add.positions if p in {'QB', 'K', 'DST', 'DEF'}), None)
     position = 'DST' if position == 'DEF' else position
     slots = tuple('DST' if s == 'DEF' else s for s in snapshot.league.roster_positions)
-    if position not in {'QB', 'K'} or slots.count(position) != 1:
+    if position not in {'QB', 'K', 'DST'} or slots.count(position) != 1:
         return None
     week = next(w for w in context.weeks if w.week == context.current_week)
-    incumbents = [pid for pid in roster if position in players[pid].positions]
+    incumbents = [pid for pid in roster if position in {
+        'DST' if p == 'DEF' else p for p in players[pid].positions}]
     def unavailable(pid):
         cell = matrix.cell(pid, week.week)
         return players[pid].nfl_team in week.bye_teams or (
@@ -36,14 +37,14 @@ def required_coverage(snapshot, context, matrix, values, roster, add_id, drop_id
     cell = matrix.cell(add_id, week.week)
     if currently_inactive(add) or add.nfl_team in week.bye_teams:
         return None
-    if position != 'K' and (cell is None or cell.availability != 'ACTIVE'):
+    if position == 'QB' and (cell is None or cell.availability != 'ACTIVE'):
         return None
-    if position == 'K' and cell is not None and cell.availability in {'BYE','INACTIVE'}:
+    if position in {'K', 'DST'} and cell is not None and cell.availability in {'BYE','INACTIVE'}:
         return None
     value = values.get(add_id)
     if value is None:
         return None
-    if position == 'K':
+    if position in {'K', 'DST'}:
         # A known bye is not an unknown rank. Do not manufacture a rank or
         # complete custom-scoring forecast for the unavailable incumbent.
         if drop_id is not None and drop_id not in incumbents:
@@ -53,11 +54,14 @@ def required_coverage(snapshot, context, matrix, values, roster, add_id, drop_id
         if rank is None or not 1 <= rank <= 16 or not samples or points is None:
             return None
         peers = [v.season_points / v.season_sample_size for pid, v in values.items()
-                 if pid in players and 'K' in players[pid].positions and v.season_points is not None
+                 if pid in players and position in players[pid].positions and v.season_points is not None
                  and v.season_sample_size and v.current_week_position_rank is not None]
         production = (points / samples) / max(peers) if peers and max(peers) > 0 else 0
+        population = 32 if position == 'DST' else 16
+        label = 'defense' if position == 'DST' else 'kicker'
         return CoverageRepair(position, True, None, (),
-            'Required kicker slot; incumbent is confirmed unavailable', (17-rank)/16, production, samples)
+            f'Required {label} slot; no owned starter is available',
+            (population + 1 - rank) / population, production, samples)
     if cell.points is None or cell.points <= 0:
         return None
     skill_slots = tuple(s for s in slots if s not in {'BN', 'K', 'DST'})

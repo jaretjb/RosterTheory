@@ -472,6 +472,10 @@ def waiver_search_action_summary(result: WaiverSearchResult) -> str:
     if search.weekly_plan is not None:
         names = {p.player_id:p.name for p in result.refresh.snapshot.players}
         steps = search.weekly_plan.selected.steps
+        unresolved = [c['position'] for c in search.weekly_plan.specialist_coverage
+                      if c['status'] == 'UNRESOLVED']
+        if unresolved:
+            return 'REQUIRED STARTER COVERAGE UNRESOLVED: ' + ', '.join(unresolved)
         return '; '.join(('IR ' if s.kind == 'IR' else 'add ') + names.get(s.player_id,s.player_id)
             + (f'; drop {names.get(s.drop_player_id,s.drop_player_id)}' if s.drop_player_id else '')
             for s in steps) if steps else 'KEEP ROSTER'

@@ -30,6 +30,14 @@ remain in the promoted Waiver interface.
 
 ## Data flow
 
+WA-037 extends required specialist coverage to defense. The weekly plan reserves
+proved no-drop coverage openings before optional skill additions, records K/DST
+availability before and after the selected claims, and retains unresolved needs
+and ranked review targets in both the main result and failed-claim branches.
+Exact policy protects elite bye-week defenses and requires fresh sampled
+production for a rank-based coverage repair. Missing drop evidence leaves a
+visible required action instead of a keep-roster conclusion.
+
 WA-036 applies the historical quality cutoff before fetching missing
 individual ballots. Waiver selects up to ten qualified contributors for
 each horizon and position, then applies the same qualification and source

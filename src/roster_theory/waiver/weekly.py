@@ -15,6 +15,7 @@ from pathlib import Path
 from roster_theory.core.errors import CoverageIncomplete, RosterIllegal
 from roster_theory.core.lineup import LineupPlayer, optimize_lineup
 from roster_theory.core.specialists import fixed_specialist_swap
+from roster_theory.core.projections import currently_inactive
 from roster_theory.core.provenance import stable_hash
 from roster_theory.inseason.evaluation import (
     InSeasonContext, build_weekly_projection_matrix, depth_above_waiver, risk_impact,
@@ -157,6 +158,7 @@ class WeeklyRosterPlan:
     evidence_failures: tuple[str, ...] = ()
     failed_claim_branches: tuple[dict, ...] = ()
     evidence_hash: str = ''
+    specialist_coverage: tuple[dict, ...] = ()
 
 
 def build_weekly_plan(snapshot, *, weeks, projections, values, evaluations, policy,
@@ -188,6 +190,8 @@ Every limit and omitted candidate survives in the saved result.
         unowned_player_ids=(), evaluation_positions=tuple(sorted(SKILL)),
         current_week=snapshot.manifest.current_week, allow_estimated_projections=True)
     matrix = build_weekly_projection_matrix(ctx, projections)
+    specialist_matrix = build_weekly_projection_matrix(
+        replace(ctx, evaluation_positions=('K', 'DST')), projections)
     skill_slots = tuple(slot for slot in snapshot.league.roster_positions
                         if slot not in {'BN', 'K', 'DEF', 'DST'})
     lineups = {}
@@ -245,6 +249,10 @@ Every limit and omitted candidate survives in the saved result.
     by_add = {e.add_player_id:e for e in evaluations if e.add_position in SKILL}
     supported = {a.player_id for a in snapshot.acquisitions if a.state in ACQUIRABLE_STATES
                  and a.owner_roster_id is None and a.player_id not in dict(snapshot.owner_by_player)}
+    required_open_positions = {e.add_position for e in evaluations
+        if e.add_position in {'K', 'DST'} and e.add_player_id in supported
+        and e.selected_drop_player_id is None and e.decision_label in {'ACQUIRE', 'CLAIM', 'ADD NOW'}
+        and any(c.coverage_repair is not None and c.coverage_repair.safe_drop for c in e.candidates)}
     admitted = []
     for pid, e in by_add.items():
         cell = matrix.cell(pid, week0)
@@ -416,6 +424,10 @@ Every limit and omitted candidate survives in the saved result.
             for branch, steps in frontier:
                 bt = next(t for t in branch.teams if t.roster_id == team.roster_id)
                 cap = next(c for c in branch.roster_capacity if c.roster_id == team.roster_id)
+                if cap.open_active_slots and cap.open_active_slots <= len(required_open_positions):
+                    # Keep proved coverage openings available for the required
+                    # specialist pass before spending them on optional depth.
+                    continue
                 prior_adds = {s.player_id for s in steps if s.kind == 'ADD'}
                 drops = sorted((pid for pid in set(bt.player_ids) - set(bt.reserve_ids) - prior_adds
                                 if drop_legality.get(pid) is True and pid in value_map
@@ -536,23 +548,26 @@ Every limit and omitted candidate survives in the saved result.
             bt = next(t for t in branch.teams if t.roster_id == team.roster_id)
             incumbents = [pid for pid in set(bt.player_ids) - set(bt.reserve_ids)
                           if position in players[pid].positions]
-            if len(incumbents) != 1:
-                continue
+            open_spot = len(set(bt.player_ids) - set(bt.reserve_ids)) < capacity.active_limit
             candidates = [e for e in evaluations if e.add_position == position
                           and e.add_player_id in supported]
             checked = []
             for candidate in candidates:
-                try:
-                    e = exact_pair(branch, candidate.add_player_id, incumbents[0])
-                except (CoverageIncomplete, RosterIllegal) as exc:
-                    evidence_failures.append(f'Specialist {candidate.add_player_id}: {exc}')
-                    continue
-                if e.decision_label in {'ACQUIRE', 'CLAIM', 'ADD NOW'}:
-                    c = next(c for c in e.candidates if c.drop_player_id == e.selected_drop_player_id)
-                    if c.same_position and fixed_specialist_swap(branch.players,
-                            branch.league.roster_positions, bt.player_ids,
-                            e.add_player_id, e.selected_drop_player_id) == position:
-                        checked.append(e)
+                drops = (*((None,) if open_spot else ()), *sorted(incumbents))
+                for drop_id in drops:
+                    try:
+                        e = exact_pair(branch, candidate.add_player_id, drop_id)
+                    except (CoverageIncomplete, RosterIllegal) as exc:
+                        evidence_failures.append(f'Specialist {candidate.add_player_id}: {exc}')
+                        continue
+                    if e.decision_label in {'ACQUIRE', 'CLAIM', 'ADD NOW'}:
+                        c = next(c for c in e.candidates if c.drop_player_id == e.selected_drop_player_id)
+                        repair = c.coverage_repair
+                        if ((repair is not None and repair.safe_drop)
+                                or (c.same_position and fixed_specialist_swap(branch.players,
+                                    branch.league.roster_positions, bt.player_ids,
+                                    e.add_player_id, e.selected_drop_player_id) == position)):
+                            checked.append(e)
             if checked:
                 e = min(checked, key=lambda e: (-(e.decision.priority_score or 0),e.add_player_id))
                 extra.append(PlanStep('ADD', e.add_player_id, e.selected_drop_player_id,
@@ -603,7 +618,7 @@ Every limit and omitted candidate survives in the saved result.
                     failure_branches.append({'failed_request':index, 'failed_player_id':step.player_id,
                         'excluded_player_ids': (step.player_id,),
                         'successful_prerequisites':tuple(prerequisites), 'replacement_plan':alternate.selected,
-                        'coverage':alternate.coverage})
+                        'coverage':alternate.coverage, 'specialist_coverage':alternate.specialist_coverage})
                 branch = hypothetical_claim(branch, step.player_id, step.drop_player_id)
             prerequisites.append(step)
     fallback = None
@@ -614,18 +629,73 @@ Every limit and omitted candidate survives in the saved result.
             exact_pair=exact_pair, include_failure_branches=False)
         fallback = fallback_plan.selected
         notes.append('Availability is conditional; a platform-status fallback plan is retained.')
+    planned_owned = set(active_before)
+    for step in selected.steps:
+        if step.kind == 'IR':
+            planned_owned.discard(step.player_id)
+        else:
+            planned_owned.discard(step.drop_player_id)
+            planned_owned.add(step.player_id)
+    current_week = next(w for w in weeks if w.week == week0)
+    specialist_coverage = []
+    for position in ('DST', 'K'):
+        required = sum(('DST' if slot == 'DEF' else slot) == position
+                       for slot in snapshot.league.roster_positions)
+        if not required:
+            continue
+        def available_count(ids):
+            return min(required, sum(
+                position in {'DST' if p == 'DEF' else p for p in players[pid].positions}
+                and bool(players[pid].nfl_team)
+                and players[pid].nfl_team not in current_week.bye_teams
+                and (specialist_matrix.cell(pid, week0) is None
+                     or specialist_matrix.cell(pid, week0).availability not in {'BYE', 'INACTIVE'})
+                and not currently_inactive(players[pid]) for pid in ids))
+        before_count = available_count(active_before)
+        after_count = available_count(planned_owned)
+        targets = []
+        if after_count < required:
+            for e in evaluations:
+                value = value_map.get(e.add_player_id)
+                stamp = value.performance_as_of if value else None
+                if (e.add_position == position and e.add_player_id in supported
+                        and e.add_currently_active and e.material_news_fresh
+                        and value is not None and value.current_week_position_rank is not None
+                        and 1 <= value.current_week_position_rank <= 16
+                        and value.season_points is not None and value.season_sample_size
+                        and stamp is not None
+                        and timedelta(0) <= e.evaluated_at - stamp <= timedelta(hours=72)):
+                    targets.append(e.add_player_id)
+            targets.sort(key=lambda pid: (value_map[pid].current_week_position_rank, pid))
+        specialist_coverage.append({'position': position, 'required': required,
+            'available_before': before_count, 'available_after': after_count,
+            'candidate_player_ids': tuple(targets),
+            'status': 'COVERED' if after_count == required else 'UNRESOLVED'})
     result = WeeklyRosterPlan(1, snapshot.league_key, planning_policy, stable_hash(planning_policy),
         input_hash, 'WEEKLY_COVERAGE_WITH_ROS_GUARDS', baseline, selected, alternatives,
         len(comparisons), 'BOUNDED_LIMIT_REACHED' if exhausted else 'BOUNDED_COMPLETE', omitted,
-        tuple(availability), fallback, tuple(notes), tuple(sorted(set(evidence_failures))), tuple(failure_branches))
+        tuple(availability), fallback, tuple(notes), tuple(sorted(set(evidence_failures))), tuple(failure_branches),
+        specialist_coverage=tuple(specialist_coverage))
     return replace(result, evidence_hash=stable_hash(asdict(result)))
 
 
 def format_weekly_plan(plan, names):
     row = plan.selected
     lines = ['THIS WEEK - RECOMMENDED MOVES']
-    if not row.steps:
+    unresolved = [c for c in plan.specialist_coverage if c['status'] == 'UNRESOLVED']
+    if not row.steps and not unresolved:
         lines.append('Keep the roster; no supported material weekly improvement was established.')
+    for coverage in unresolved:
+        label = 'defense' if coverage['position'] == 'DST' else 'kicker'
+        lines.append(f'Required {label} pickup: {coverage["available_after"]}/{coverage["required"]} '
+                     'owned starters available. A safe complete add/drop claim remains unproved.')
+        targets = coverage['candidate_player_ids']
+        if targets:
+            lines.append('Targets to review in weekly-rank order: '
+                         + ', '.join(names.get(pid, pid) for pid in targets[:4])
+                         + '. Review the drop and retention cost before claiming.')
+        else:
+            lines.append('Replacement evidence is unavailable; refresh rankings, availability and legal drops.')
     for index, step in enumerate(row.steps, 1):
         name = names.get(step.player_id, step.player_id)
         if step.kind == 'IR':
@@ -639,6 +709,9 @@ def format_weekly_plan(plan, names):
         f'Owned-player offense: {plan.baseline.points:.2f} -> {row.current.points:.2f} projected points this week; K/DST excluded.',
         f'Remaining-horizon owned-lineup change: {row.season_delta:+.2f} points.',
         f'Expert ROS ownership change: {row.selected_value_delta:+.2f}; consensus {row.market_value_delta:+.2f} (value units).'])
+    for coverage in plan.specialist_coverage:
+        lines.append(f'{coverage["position"]} coverage: {coverage["available_before"]}/{coverage["required"]}'
+                     f' -> {coverage["available_after"]}/{coverage["required"]} available owned starters.')
     if row.future_gaps:
         lines.append('Later coverage to address: ' + ', '.join(f'Week {week}: {gap} opening(s)' for week,gap in row.future_gaps) + '.')
     if row.return_drop_player_ids:
@@ -664,6 +737,9 @@ def format_weekly_plan(plan, names):
             revised = '; '.join(('IR ' if s.kind == 'IR' else 'add ') + names.get(s.player_id,s.player_id)
                 + (f" / drop {names.get(s.drop_player_id,s.drop_player_id)}" if s.drop_player_id else '') for s in replacement.steps)
             lines.append(f"- If request {branch['failed_request']} fails after its prerequisites succeed: " + (revised or 'keep the remaining roster; no supported repair was found') + '.')
+            for coverage in branch.get('specialist_coverage', ()):
+                if coverage['status'] == 'UNRESOLVED':
+                    lines.append(f'  Required {coverage["position"]} pickup remains unresolved in this branch.')
     lines.extend(['', 'Plan search: ' + plan.coverage + f'; {plan.evaluated_plans} roster comparisons.',
                   'Backup claims for the same request are alternatives; reassess after failed claims.',
                   *plan.evidence_notes])
