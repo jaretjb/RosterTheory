@@ -28,6 +28,9 @@ POINTS = {
 
 def consolidation_fixture(*, weak_add: bool = False):
     snapshot, projections, selected, market_ecr, market = fixture()
+    # This fixture exercises an explicit external premium; Stats Guy embeds it.
+    market = replace(market, mode="AUTHORIZED_LOCAL_IMPORT", board=replace(
+        market.board, mode="AUTHORIZED_LOCAL_IMPORT", provider="Licensed Fixture"))
     projections = tuple(
         replace(row, league_points=POINTS.get(row.player_id, row.league_points))
         for row in projections

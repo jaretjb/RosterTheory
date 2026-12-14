@@ -275,13 +275,19 @@ class IndependentWeeklyStreamerTests(unittest.TestCase):
         waiver_wire = SimpleNamespace(evidence=SimpleNamespace(
             players=(), captured_at=CAPTURED, evidence_hash="synthetic", maximum_age_hours=24))
         legality_evidence = {pid: DropLegality(True, "synthetic") for pid in legality()}
+        performance_fields = ('season_points', 'season_sample_size', 'season_position_rank',
+            'recent_points_per_game', 'recent_position_rank', 'recent_opportunities_per_game',
+            'recent_opportunity_rank', 'recent_yards_per_game', 'recent_yards_rank')
+        performance = {p.player_id: dict.fromkeys(performance_fields) | {
+            'performance_as_of': NOW, 'recent_sample_size': 0, 'scoring_warnings': ()}
+            for p in snapshot.players}
         with (
             patch("roster_theory.waiver_inputs.resolve_league_policy_path", return_value=POLICY_PATH),
             patch("roster_theory.waiver_inputs.refresh_waiver_snapshot", return_value=SimpleNamespace(snapshot=snapshot)),
             patch("roster_theory.waiver_inputs.load_waiver_wire_config", return_value=SimpleNamespace(scoring="HALF")),
             patch("roster_theory.waiver_inputs.refresh_value_boards", return_value=board),
             patch("roster_theory.waiver_inputs.refresh_waiver_wire_evidence", return_value=waiver_wire),
-            patch("roster_theory.waiver_inputs._performance_evidence", return_value=({}, ())),
+            patch("roster_theory.waiver_inputs._performance_evidence", return_value=(performance, ())),
             patch("roster_theory.waiver_inputs.SleeperClient"),
             patch("roster_theory.waiver_inputs.load_contingency_inputs", return_value=()),
             patch("roster_theory.waiver_inputs.revalidate_snapshot") as revalidate,
@@ -295,7 +301,15 @@ class IndependentWeeklyStreamerTests(unittest.TestCase):
         saved = save.call_args.kwargs
         self.assertEqual(saved["weekly_position_ranks"], {"fa_rb": 8})
         self.assertIn("fa_rb", {p.player_id for p in saved["projections"]})
-        self.assertEqual(saved["values"], ())
+        retained = {v.player_id: v for v in saved['values']}
+        owned = next(t for t in snapshot.teams if t.roster_id == snapshot.user_roster_id)
+        active_supported = {pid for pid in set(owned.player_ids) - set(owned.reserve_ids)
+            if any(p.player_id == pid and set(p.positions).intersection({'QB', 'RB', 'WR', 'TE', 'K', 'DST', 'DEF'})
+                   for p in snapshot.players)}
+        self.assertTrue(active_supported <= set(retained))
+        self.assertEqual(retained['fa_rb'].current_week_position_rank, 8)
+        self.assertEqual(retained['fa_rb'].coverage_status, 'incomplete')
+        self.assertEqual(retained['fa_rb'].normalization_basis, 'OWNERSHIP_VALUE_UNAVAILABLE')
         self.assertIn("fa_rb", revalidate.call_args.kwargs["relevant_player_ids"])
 
     def test_normal_service_and_offline_replay_preserve_weekly_only_candidate(self):

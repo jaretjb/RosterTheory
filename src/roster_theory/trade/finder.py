@@ -1,6 +1,8 @@
 """Timed, opponent-fair baseline package search with unchanged exact gates."""
 from __future__ import annotations
 
+from roster_theory.trade.market import additional_consolidation_ratio
+
 from bisect import bisect_left, bisect_right
 from collections import deque
 from dataclasses import asdict, dataclass, replace
@@ -284,6 +286,8 @@ def find_trade_packages(snapshot, *, projections, selected_board, market_ecr_boa
                         max_exact=None, max_large_exact=None, max_results=None,
                         metrics=None) -> FinderResult:
     """Build baseline candidates independently of target lanes, then evaluate fairly."""
+    config = replace(config, consolidation_premium_ratio=additional_consolidation_ratio(
+        trade_market, config.consolidation_premium_ratio))
     assert_current(snapshot)
     if (target_result.manifest_id != snapshot.manifest.analysis_id
             or target_result.horizon != snapshot.ranking_horizon

@@ -472,6 +472,10 @@ def waiver_search_action_summary(result: WaiverSearchResult) -> str:
     if search.weekly_plan is not None:
         names = {p.player_id:p.name for p in result.refresh.snapshot.players}
         steps = search.weekly_plan.selected.steps
+        unresolved = [c['position'] for c in search.weekly_plan.specialist_coverage
+                      if c['status'] == 'UNRESOLVED']
+        if unresolved:
+            return 'REQUIRED STARTER COVERAGE UNRESOLVED: ' + ', '.join(unresolved)
         return '; '.join(('IR ' if s.kind == 'IR' else 'add ') + names.get(s.player_id,s.player_id)
             + (f'; drop {names.get(s.drop_player_id,s.drop_player_id)}' if s.drop_player_id else '')
             for s in steps) if steps else 'KEEP ROSTER'
@@ -757,8 +761,13 @@ def _waiver_evidence_notes(search, names):
                 notes.append(f"{key.replace(':', ' ')} selected {count} from {available} qualified "
                              f"published {ballot_label}{shortfall}.")
                 if panel.get("status") == "UNAVAILABLE":
+                    minimum = panel.get('minimum_size', selection.get('minimum_size', 2))
+                    ballot_label = 'ballot is' if minimum == 1 else 'ballots are'
                     notes.append(f"{key.replace(':', ' ')} ranks are unavailable. "
-                                 f"At least {selection.get('minimum_size', 2)} ballots are required.")
+                                 f"At least {minimum} {ballot_label} required.")
+                elif key.startswith('ROS:') and count == 1:
+                    notes.append(f"{key.replace(':', ' ')} uses one qualified publisher; "
+                                 "agreement and dispersion across experts are unavailable.")
             updates = {row['expert_id']: row.get('position_update') for row in panel.get('candidates', ())}
             dates = ', '.join(f"{row['expert_name']} {updates.get(row['expert_id']) or 'update unavailable'}"
                               for row in panel.get('members', ()))

@@ -1184,7 +1184,7 @@ def _assess_required_coverage(evaluation, selected, policy):
     repair = selected.coverage_repair
     if repair is None or not repair.safe_drop:
         return None
-    specialist = repair.position == 'K'
+    specialist = repair.position in {'K', 'DST'}
     stamp = selected.ownership.performance_add_as_of
     fresh_production = stamp is not None and timedelta(0) <= evaluation.evaluated_at-stamp <= timedelta(hours=72)
     evidence = evaluation.value_inputs_complete and evaluation.material_news_fresh and (
@@ -1211,11 +1211,13 @@ def _assess_required_coverage(evaluation, selected, policy):
     priority = repair.owned_points_gain
     detail = None
     if specialist:
-        production_weight = policy.kicker_season_points_weight * (
+        weight = policy.dst_season_points_weight if repair.position == 'DST' else policy.kicker_season_points_weight
+        production_weight = weight * (
             repair.production_samples / (repair.production_samples + policy.specialist_prior_games))
         priority = ((1-production_weight)*repair.specialist_priority
                     + production_weight*repair.production_score)
-        detail = {'method':'REQUIRED_KICKER_COVERAGE', 'basis':'RANK_PERFORMANCE',
+        detail = {'method':('REQUIRED_DEFENSE_COVERAGE' if repair.position == 'DST'
+                           else 'REQUIRED_KICKER_COVERAGE'), 'basis':'RANK_PERFORMANCE',
             'performance_complete':True, 'performance_fresh':True, 'projection_stream_pass':False,
             'incumbent_unavailable':True, 'score':priority, 'production_weight':production_weight,
             'forecast_limitation':'Complete custom-scoring forecast unavailable; no incumbent rank invented'}

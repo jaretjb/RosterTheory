@@ -552,7 +552,9 @@ def run_target_workflow(
         "targets": asdict(targets),
         "packages": asdict(packages) if packages else None,
         "performance": performance if search else None,
-        "warnings": tuple(dict.fromkeys((*market.warnings, *targets.warnings, *(packages.warnings if packages else ())))),
+        "warnings": tuple(dict.fromkeys((*market.warnings, *targets.warnings,
+            *((getattr(refresh, 'expert_pool_evidence', None) or {}).get('limitations', ())),
+            *(packages.warnings if packages else ())))),
         "evidence_hash": "",
     }
     evidence_hash = stable_hash(payload)

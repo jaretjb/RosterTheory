@@ -95,7 +95,7 @@ class StatsGuyFantasyClient:
             f"Unable to retrieve Stats Guy Fantasy {path}: {last_error}"
         )
 
-    def players(self) -> dict[str, Any]:
+    def players(self, *, tep: str | None = None, pass_td: str | None = None) -> dict[str, Any]:
         """Retrieve the documented bulk player/value payload in one GET."""
 
-        return self.get("players")
+        return self.get("players", {"tep": tep, "passTd": pass_td})

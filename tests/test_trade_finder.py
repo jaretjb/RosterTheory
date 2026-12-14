@@ -65,8 +65,8 @@ class TradeFinderTests(unittest.TestCase):
         self.assertEqual(len(three.consolidation.user_add_player_ids), 2)
         self.assertEqual(len(three.consolidation.partner_drop_player_ids), 2)
         self.assertEqual(len(three.consolidation.partner_asset_uses), 3)
-        self.assertAlmostEqual(three.market_fairness.consolidation_premium_value,
-                               three.market_fairness.received_value * 0.1)
+        self.assertIsNone(three.market_fairness.consolidation_premium_value)
+        self.assertEqual(result.config.consolidation_premium_ratio, 0)
 
     def test_scoped_same_candidate_retains_exact_verdict_and_value(self):
         case = inputs()

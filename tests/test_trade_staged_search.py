@@ -119,13 +119,15 @@ class StagedSearchTests(unittest.TestCase):
             send=('u_sell',), receive=('o_con',)), projections=projections,
             selected_board=selected, market_board=ecr, options=options)
         refresh = SimpleNamespace(refresh=SimpleNamespace(snapshot=snapshot),
-            weekly_projections=projections, selected_final=selected, market=ecr)
+            weekly_projections=projections, selected_final=selected, market=ecr,
+            expert_pool_evidence={'limitations': ['Preferred expert shortage: fallback used']})
         with patch('roster_theory.trade.target_workflow._policy', return_value=SimpleNamespace()), patch(
             'roster_theory.trade.offer.resolve_trade_market_evidence', return_value=ecr_proxy('missing')):
             checked = attach_offer_assessment(evaluation, refresh, options)
         self.assertEqual(checked.decision, evaluation.decision)
         self.assertEqual(checked.offer_assessment['status'], 'UNAVAILABLE')
         self.assertIn('current_chart_unavailable', checked.offer_assessment['failed_checks'])
+        self.assertIn('Preferred expert shortage: fallback used', checked.warnings)
 
     def test_entered_and_finder_use_identical_final_offer_checks(self):
         case = inputs()
@@ -143,6 +145,50 @@ class StagedSearchTests(unittest.TestCase):
         self.assertEqual(entered.offer_assessment['status'], idea.status)
         self.assertEqual(entered.offer_assessment['failed_checks'], idea.failed_checks)
         self.assertEqual(entered.offer_assessment['strict_verdict'], idea.decision.package_verdict)
+
+    def test_first_entered_offer_requests_live_source_and_comparison_reuses_chart(self):
+        snapshot, projections, selected, ecr, market, _ = inputs()
+        options = permissive_options()
+        evaluation = evaluate_trade(snapshot, build_entered_package(snapshot,
+            send=('u_sell',), receive=('o_con',)), projections=projections,
+            selected_board=selected, market_board=ecr, options=options)
+        refresh = SimpleNamespace(refresh=SimpleNamespace(snapshot=snapshot),
+            weekly_projections=projections, selected_final=selected, market=ecr)
+        source = object()
+        shared = {}
+        with patch('roster_theory.trade.target_workflow._policy', return_value=SimpleNamespace(
+            optimizer=optimizer_config())), patch(
+            'roster_theory.trade.offer.StatsGuyFantasyClient', return_value=source) as client, patch(
+            'roster_theory.trade.offer.resolve_trade_market_evidence', return_value=market) as resolve:
+            first = attach_offer_assessment(evaluation, refresh, options, shared=shared)
+            second = attach_offer_assessment(evaluation, refresh, options, shared=shared)
+        client.assert_called_once_with()
+        resolve.assert_called_once()
+        self.assertIs(resolve.call_args.kwargs['source'], source)
+        self.assertIs(resolve.call_args.kwargs['league'], snapshot.league)
+        self.assertEqual(resolve.call_args.kwargs['archive_dir'].parts[-2:],
+                         (snapshot.league_key, str(snapshot.league.season)))
+        self.assertEqual(first.offer_assessment['pricing'], second.offer_assessment['pricing'])
+        self.assertIn('market_fairness', first.offer_assessment)
+
+    def test_explicit_import_does_not_request_default_live_source(self):
+        snapshot, projections, selected, ecr, market, _ = inputs()
+        options = permissive_options()
+        evaluation = evaluate_trade(snapshot, build_entered_package(snapshot,
+            send=('u_sell',), receive=('o_con',)), projections=projections,
+            selected_board=selected, market_board=ecr, options=options)
+        refresh = SimpleNamespace(refresh=SimpleNamespace(snapshot=snapshot),
+            weekly_projections=projections, selected_final=selected, market=ecr)
+        with patch('roster_theory.trade.target_workflow._policy', return_value=SimpleNamespace(
+            optimizer=optimizer_config())), patch(
+            'roster_theory.trade.offer.StatsGuyFantasyClient') as client, patch(
+            'roster_theory.trade.offer.resolve_trade_market_evidence', return_value=market) as resolve:
+            checked = attach_offer_assessment(evaluation, refresh, options,
+                                             market_import_path='authorized-chart.json')
+        client.assert_not_called()
+        self.assertIsNone(resolve.call_args.kwargs['source'])
+        self.assertEqual(resolve.call_args.kwargs['authorized_import_path'], 'authorized-chart.json')
+        self.assertIn('pricing', checked.offer_assessment)
 
 
 if __name__ == '__main__':

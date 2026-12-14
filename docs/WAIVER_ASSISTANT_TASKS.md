@@ -1,5 +1,26 @@
 # Waiver Assistant task backlog
 
+## WA-038 — Complete available Waiver value inputs
+
+Retain all independently supported ranking and performance inputs for owned
+players and available candidates when selected-board coverage is partial.
+Repair contributor discovery and identity omissions where verifiable. Preserve
+rank provenance and existing historical qualification. Remove the automatic
+elite-defense bye hold and allow the existing streaming/coverage comparison.
+Use requirements sections 3-6 and 8 and design Architecture, Data flow and
+Fail-closed boundaries. Test preparation through the normal search, score and
+drop-selection entry points and validate the saved league case read-only.
+
+## WA-037 — Required defense coverage
+
+Repair confirmed DST vacancies through the required specialist path. Reuse
+authoritative current-week ranks and fresh league-scored production when exact
+forecasts are unavailable. Preserve drop and retention checks, report all
+unresolved required specialist slots, and revalidate fallback claims. Use
+requirements sections 3-6 and 8 and design Architecture, Data flow and
+Fail-closed boundaries. Cover bye, open-slot, unavailable-data, legal-drop and
+failed-claim cases with synthetic regressions and a saved league replay.
+
 ## WA-036 — Qualified Waiver expert panels
 
 Use requirements section 4 and design Data flow. Select up to ten qualified

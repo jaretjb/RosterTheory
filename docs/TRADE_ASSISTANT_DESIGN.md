@@ -676,7 +676,17 @@ final move sets receive every existing gate. JSON/CSV retain screening counts,
 deferred work and stage timings. Explicit v1 profiles retain the legacy search
 described below for replay; old saved results are not relabeled as v2.
 Entered evaluation and comparison use the shared final offer assessment with
-fresh cached or explicitly imported chart evidence and league finder policy.
+the supported live chart provider, fresh cached fallback or explicitly imported
+chart evidence and league finder policy. A first entered offer must not depend
+on a prior search populating its league's archive. An explicit local import
+takes precedence over the default live source. Comparisons reuse one resolved
+chart, and archive validation remains specific to the requested league format.
+TA-1320 derives Stats Guy `tep` and `passTd` tiers from actual league scoring,
+checks provider echoes and fingerprints them with the redraft/QB format.
+Archives are namespaced by provider/profile; blended legacy boards cannot be
+used as compatible fallbacks. Reception scoring remains a documented market
+blend. Stats Guy's embedded premium disables extra app premium in both candidate
+construction and final pricing; raw source values are retained unchanged.
 Chart provider/date/format and raw prices remain separate from intrinsic value;
 missing chart/policy preserves intrinsic analysis without final offer approval.
 

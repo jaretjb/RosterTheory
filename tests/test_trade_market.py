@@ -123,6 +123,8 @@ def provider_payload(
     ]
     return {
         "total": len(rows),
+        "tep": "std",
+        "passTd": "4pt",
         "valuesAsOf": {
             "non_sf_redraft": as_of.isoformat(),
             "sf_redraft": as_of.isoformat(),
@@ -203,7 +205,8 @@ class TradeMarketNormalizationTests(unittest.TestCase):
         self.assertFalse(board.league_scoring_exact)
         self.assertEqual(board.attribution, STATS_GUY_ATTRIBUTION)
         self.assertTrue(any("RECEPTION BLEND" in row for row in board.warnings))
-        self.assertTrue(any("TEP BLEND" in row for row in board.warnings))
+        self.assertEqual(board.te_premium_variant, "std")
+        self.assertTrue(any("tep=std; passTd=4pt" in row for row in board.warnings))
         self.assertTrue(board.complete)
         self.assertTrue(board.evidence_hash)
         self.assertTrue(board.stamp.fresh)

@@ -139,7 +139,8 @@ class HistoricalSelectionTests(unittest.TestCase):
              ballot("c", 1, 3), ballot("c", 11, 3), ballot("c", 12, 3)),
             {}, horizon="ROS")
         ranks = {r.player_id: r for r in rows}
-        self.assertEqual(set(ranks), {"a", "c"})
+        self.assertEqual(set(ranks), {"a", "b", "c"})
+        self.assertEqual({e for e, _, _ in ranks['b'].contributions}, {'1'})
         self.assertEqual({e for e, _, _ in ranks["a"].contributions}, {str(i) for i in range(2, 12)})
         self.assertEqual({e for e, _, _ in ranks["c"].contributions}, {"1", "11"})
         self.assertAlmostEqual(sum(w for _, _, w in ranks["c"].contributions), 1)
@@ -225,11 +226,11 @@ class HistoricalSelectionTests(unittest.TestCase):
 
 
 class PreparationTests(unittest.TestCase):
-    def prepare(self, root, client):
+    def prepare(self, root, client, initial_ids=("1",)):
         path = root / "history.csv"
         write_weekly_accuracy_history(path,
             [annual(i, y, i if i < 5 else 30) for y in YEARS for i in range(1, 6)])
-        datasets = {h: tuple(normalize_rankings(ranking(p, h), requested_horizon=h,
+        datasets = {h: tuple(normalize_rankings(ranking(p, h, initial_ids), requested_horizon=h,
             board_source="market", captured_at=NOW) for p in POSITIONS) for h in ("WEEKLY", "ROS")}
         inputs = ValueInputs(datasets["WEEKLY"], datasets["ROS"], (), (), (),
                              build_call_plan([], DailyRequestBudget()))
@@ -274,17 +275,34 @@ class PreparationTests(unittest.TestCase):
 
     def test_ignored_single_expert_filter_cannot_be_used_as_individual_ballot(self):
         with tempfile.TemporaryDirectory() as directory:
-            selector, prepared = self.prepare(Path(directory), FakeProvider(wrong_filter=True))
+            selector, prepared = self.prepare(Path(directory), FakeProvider(wrong_filter=True), initial_ids=())
             self.assertTrue(selector.evidence['limitations'])
             self.assertEqual(selector.evidence['panels']['ROS:TE']['status'], 'UNAVAILABLE')
             self.assertEqual(selector.aggregate_ros(prepared.ros_rankings[0].observations,
                 prepared.ros_rankings[0].contributor_observations, {}, horizon='ROS'), ())
 
+    def test_one_verified_qualified_ros_publisher_retains_ranks_and_degraded_status(self):
+        with tempfile.TemporaryDirectory() as directory:
+            selector, prepared = self.prepare(Path(directory), FakeProvider(unavailable=('2', '3', '4')))
+            panel = selector.evidence['panels']['ROS:TE']
+            self.assertEqual(panel['selected_count'], 1)
+            self.assertEqual(panel['minimum_size'], 1)
+            self.assertEqual(panel['status'], 'DEGRADED')
+            dataset = next(d for d in prepared.ros_rankings if d.observations[0].position == 'TE')
+            selected = selector.aggregate_ros(dataset.observations, dataset.contributor_observations,
+                                              {}, horizon='ROS')
+            self.assertEqual(len(selected), 3)
+            self.assertTrue(all({e for e, _, _ in row.contributions} == {'1'} for row in selected))
+            weekly = next(d for d in prepared.weekly_rankings if d.observations[0].position == 'TE')
+            self.assertEqual(selector.aggregate_weekly(weekly.observations, weekly.contributor_observations), ())
+
     def test_one_unavailable_position_does_not_discard_other_panels(self):
         with tempfile.TemporaryDirectory() as directory:
             selector, prepared = self.prepare(Path(directory),
                 FakeProvider(unavailable_positions=('TE',)))
-            self.assertEqual(selector.evidence['panels']['ROS:TE']['status'], 'UNAVAILABLE')
+            self.assertEqual(selector.evidence['panels']['ROS:TE']['status'], 'DEGRADED')
+            self.assertEqual(selector.evidence['panels']['ROS:TE']['selected_count'], 1)
+            self.assertEqual(selector.evidence['panels']['ROS:TE']['minimum_size'], 1)
             self.assertEqual(selector.evidence['panels']['ROS:QB']['selected_count'], 4)
             qb = next(d for d in prepared.ros_rankings if d.observations[0].position == 'QB')
             self.assertEqual(len(selector.aggregate_ros(qb.observations,

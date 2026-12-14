@@ -1,6 +1,13 @@
 # Waiver Assistant current status
 
-Updated: November 13, 2026 (America/Los_Angeles)
+Updated: November 17, 2026 (America/Los_Angeles)
+
+WA-038 retains owned and candidate value inputs across partial boards and uses
+a sole qualified ROS publisher with degraded-panel disclosures. It removes
+WA-037's blanket elite-defense bye hold. Exact add/drop and branch checks remain.
+
+WA-037 reports required K/DST coverage, reserves open coverage spots and retains
+failed-claim needs. Missing safe-drop evidence remains explicit review.
 
 WA-036 selects up to ten historically qualified experts per weekly or ROS
 position. Draft and Trade share the cutoff using horizon-appropriate history.
@@ -9,11 +16,9 @@ Live validation retained weekly evidence when qualified ROS ballots ran short.
 WA-035 implements #80 through independent current-week skill comparisons,
 including lineup gains, legal drops and retention uncertainty. See
 `docs/COMPLETED_WAIVER_WEEKLY_STREAMERS.md`.
-All 1,130 tests and package/privacy checks pass, including 21 new regressions.
+All 1,142 tests, lint, privacy checks and saved-report replay pass.
 
-WA-034 normalizes weekly FantasyPros kicker totals. Exact distance scoring
-still needs provider splits; Waiver retains its rank and scored-results path.
-PR #89 merged before WA-035 was retargeted to main.
+WA-034 normalizes kicker totals; exact distance scoring still needs provider splits.
 
 WA-032 provides bounded plans, IR preparation and failed-claim branches. Its
 scoped-completeness amendment protects missing players while admitting

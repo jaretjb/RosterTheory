@@ -1,5 +1,86 @@
 # Active milestone
 
+## TA-1320 — League scoring profiles and provider premium treatment
+
+Authorized by the user's November 20 request to correct market scoring,
+avoid charging an embedded consolidation premium twice, and rerun the requested
+TE offers against both supported and explicitly authorized chart evidence.
+Use TA-1320, Trade requirements section 8.2 and design section 11. Derive TE
+and passing-TD tiers from actual league settings, validate provider echoes,
+retain unavailable reception-scoring precision, isolate compatible cache
+profiles, and remove additional premium from providers that already embed it
+throughout construction and final assessment. Preserve football/risk gates.
+Add focused regressions, run full checks, install the tested change, and rerun
+a bounded current shortlist; do not repeat the stale large comparison.
+Keep both chart sources separate and retain publication/observation provenance.
+No cross-league calibration, invented ranks or Sleeper writes.
+
+## TA-1319 — Live chart retrieval for entered Trade offers
+
+Authorized by the user's November 20 request to repair missing chart pricing
+and rerun the entered offer in the requested league. Entered evaluation and
+comparison must request the same supported live source as search, without
+depending on a previous search having populated that league's chart archive.
+Preserve explicit local-import precedence, league-specific archive validation,
+current-date/format checks and separately labeled intrinsic and market axes.
+Use TA-1319, Trade requirements section 8.2 and design section 11. Add regressions
+for cold-cache source wiring, import precedence and shared comparison reuse.
+Run full checks, install the verified change and rerun the entered offer with
+the required drop. No cross-league calibration or Sleeper writes.
+
+## TA-1318 — Available-expert fallback and minimum-three Trade panels
+
+Authorized by the user's November 20 request to replace unavailable preferred
+experts with the next-best available publishers, use at least three experts,
+and rerun the requested league's deadline analysis. Preserve historical
+qualification as a preference, not a veto on available fallback publishers. Audit the reason and
+quality of every fallback, preserve actual ROS ballots, current identity and
+publication dates, and return explicitly limited best-available analysis if
+fewer than three genuine publishers exist. Never invent rankings or transfer
+another horizon's ranks. Use TA-1318, Trade requirements sections 3, 5-6 and 8-9,
+and design sections 5.3-5.4, 8.4 and 11. Retain league scoring, roster and price
+safeguards; expert scarcity must not masquerade as a no-trade recommendation.
+Validate the default entry points, run the full checks, and rerun the requested
+league's search plus focused TE packages on this separate branch. No Sleeper writes.
+
+## WA-038 — Complete available Waiver value inputs
+
+Authorized by the user's November 17 request to repair missing owned-player
+and candidate value inputs and provide complete add/drop recommendations.
+Preserve independently available weekly, ROS, projection and scored-performance
+evidence when selected-board coverage is partial. Repair verified contributor
+or identity omissions without inventing ranks or weakening historical screening.
+Use a sole verified qualified ROS publisher as a labeled degraded panel when
+only one is available, consistent with the user's fewer-qualified-experts rule.
+Use WA-038, requirements sections 3-6 and 8 and design Architecture, Data flow
+and Fail-closed boundaries. Remove the blanket elite-defense bye hold added in
+WA-037, as the user explicitly wants Seattle considered as a drop. Retain exact
+league scoring and drop/safety checks. Test normal preparation and comparison
+entry points, rerun the requested league and explain any remaining source gaps.
+
+Validation passes all 1,142 tests, lint and compilation. The fresh weekly and
+season-oriented runs retain the previously omitted value rows and evaluate all
+eligible adds. The successful skill, defense and kicker claim sequence passes
+changed-roster revalidation. Saved-report replay remains offline/non-current.
+ROS skill valuation currently uses one qualified publisher with an explicit
+coverage warning; historical qualification and league scoring weights remain.
+
+## WA-037 — Required defense coverage
+
+Authorized by the user's November 17 report that the weekly Waiver Assistant
+leaves a confirmed defense vacancy while recommending no action. Extend required
+specialist coverage to DST using current-week target ranks and fresh league-scored
+results when complete forecasts are unavailable. Preserve legal drops, useful
+owned defenses, protected holdings and missing-data disclosures. Show unresolved
+required slots explicitly instead of presenting offensive coverage as a full
+lineup. Use WA-037, requirements sections 3-6 and 8, and design Architecture,
+Data flow and Fail-closed boundaries. Verify failed-claim alternatives, normal
+entry points and the saved league example. Deliver a tested separate branch.
+
+Validation passes all 1,141 unit tests, lint, compilation and repository privacy
+checks. A fresh read-only run and saved-report replay expose required defense
+coverage and review targets while retaining incomplete drop evidence.
+
 ## WA-036 — Qualified Waiver expert panels
 
 Authorized by the user's November 13 request for up to ten qualified experts
