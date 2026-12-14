@@ -18,7 +18,7 @@ from roster_theory.core.models import LeagueRules
 from roster_theory.core.provenance import DataStamp, stable_hash
 from roster_theory.providers.base import TradeMarketSource
 from roster_theory.providers.cache import atomic_write_json, is_fresh
-from roster_theory.stats_guy_fantasy import StatsGuyFantasyError
+from roster_theory.stats_guy_fantasy import StatsGuyFantasyClient, StatsGuyFantasyError
 
 
 STATS_GUY_PROVIDER = "Stats Guy Fantasy"
@@ -91,6 +91,27 @@ def trade_market_format(league: LeagueRules) -> str:
     ):
         return "sf_redraft"
     return "non_sf_redraft"
+
+
+def trade_market_parameters(league: LeagueRules) -> dict[str, str]:
+    """Supported provider tiers; reception scoring remains an explicit blend."""
+    scoring = dict(league.scoring)
+    bonus = scoring.get("bonus_rec_te", 0.0)
+    tep = ("bigtep" if bonus > 1 or sum(slot.upper() == "TE" for slot in league.roster_positions) >= 2
+           else "tep" if bonus > 0 else "std")
+    return {"tep": tep, "passTd": "6pt" if scoring.get("pass_td", 4.0) >= 6 else "4pt"}
+
+
+def _profile_hash(league: LeagueRules) -> str:
+    return stable_hash({"format": trade_market_format(league), **trade_market_parameters(league)})
+
+
+def additional_consolidation_ratio(market: TradeMarketEvidence, requested: float) -> float:
+    """Stats Guy's value curve already includes its consolidation premium."""
+    if (market.mode == "STATS_GUY_FANTASY_API"
+            or (market.board is not None and market.board.provider == STATS_GUY_PROVIDER)):
+        return 0.0
+    return requested
 
 
 def _aware_datetime(value: Any, label: str) -> datetime:
@@ -261,6 +282,12 @@ def normalize_stats_guy_players(
     captured = captured.astimezone(timezone.utc)
     current = current.astimezone(timezone.utc)
     format_name = trade_market_format(league)
+    parameters = trade_market_parameters(league)
+    for field, expected in parameters.items():
+        if value.get(field) != expected:
+            raise ProviderCapabilityMissing(
+                f"Stats Guy Fantasy {field}={value.get(field)!r}; league requires {expected!r}"
+            )
     as_of_values = _mapping(value.get("valuesAsOf"), "valuesAsOf")
     as_of = _aware_datetime(as_of_values.get(format_name), f"valuesAsOf.{format_name}")
     freshness_seconds = _validate_freshness(
@@ -277,7 +304,11 @@ def normalize_stats_guy_players(
             "Stats Guy Fantasy bulk response is partial: "
             f"declared {source_total}, received {len(rows)}"
         )
-    prior = _previous_values(previous_board, format_name=format_name, as_of=as_of)
+    if previous_board is not None and previous_board.format != format_name:
+        raise CoverageIncomplete("Previous trade-market board format does not match current format")
+    compatible_previous = (previous_board if previous_board is not None
+                           and previous_board.stamp.parameter_hash == _profile_hash(league) else None)
+    prior = _previous_values(compatible_previous, format_name=format_name, as_of=as_of)
     seen_ids: set[str] = set()
     prices: list[TradeMarketPrice] = []
     for item in rows:
@@ -336,7 +367,8 @@ def normalize_stats_guy_players(
     ordered = tuple(sorted(prices, key=lambda row: (row.overall_rank, row.player_id)))
     warnings = (
         "TRADE-MARKET RECEPTION BLEND: provider values are not league-exact PPR, half-PPR, or standard prices",
-        "TRADE-MARKET TEP BLEND: provider values do not expose a league-exact tight-end premium variant",
+        f"TRADE-MARKET SCORING TIERS: tep={parameters['tep']}; passTd={parameters['passTd']}",
+        "EMBEDDED CONSOLIDATION PREMIUM: Stats Guy values already include it; no additional premium applied",
     )
     stamp = DataStamp(
         source="stats_guy_fantasy",
@@ -345,7 +377,7 @@ def normalize_stats_guy_players(
         season=league.season,
         week=current_week,
         scoring_label=format_name,
-        parameter_hash=stable_hash({"format": format_name}),
+        parameter_hash=_profile_hash(league),
         payload_hash=stable_hash(value),
         cache_status="provider_bulk_sync",
         freshness_seconds=freshness_seconds,
@@ -363,7 +395,7 @@ def normalize_stats_guy_players(
         season=league.season,
         week=current_week,
         scoring_variant="RECEPTION_MARKET_BLEND",
-        te_premium_variant="TEP_MARKET_BLEND",
+        te_premium_variant=parameters["tep"],
         league_format_compatible=True,
         league_scoring_exact=False,
         prices=ordered,
@@ -685,7 +717,8 @@ def ecr_proxy(reason: str | None = None) -> TradeMarketEvidence:
 def _archive_board(board: TradeMarketBoard, archive_dir: str | Path | None) -> None:
     if archive_dir is None:
         return
-    target = Path(archive_dir) / board.format / f"{board.as_of.date().isoformat()}.json"
+    profile = stable_hash({"provider": board.provider, "parameters": board.stamp.parameter_hash})[:16]
+    target = Path(archive_dir) / board.format / profile / f"{board.as_of.date().isoformat()}.json"
     save_trade_market_board(board, target)
 
 
@@ -699,6 +732,8 @@ def _prior_market_evidence(
     maximum_age: timedelta,
     failures: list[str],
     prior_only: bool = False,
+    provider: str | None = None,
+    parameter_hash: str | None = None,
 ) -> TradeMarketEvidence | None:
     if archive_dir is None:
         return None
@@ -706,7 +741,7 @@ def _prior_market_evidence(
     if not folder.is_dir():
         return None
     candidates: list[TradeMarketBoard] = []
-    for path in folder.glob("*.json"):
+    for path in folder.rglob("*.json"):
         try:
             board = load_trade_market_board(path)
         except (OSError, ValueError, CoverageIncomplete) as exc:
@@ -718,6 +753,10 @@ def _prior_market_evidence(
             or board.format != trade_market_format(league)
             or not board.complete
             or not board.league_format_compatible
+            or (provider is not None and board.provider != provider)
+            or (parameter_hash is not None and board.stamp.parameter_hash != parameter_hash)
+            or (board.provider == STATS_GUY_PROVIDER
+                and board.stamp.parameter_hash != _profile_hash(league))
             or age < timedelta(0)
             or (prior_only and age <= maximum_age)
             or age > timedelta(days=8)
@@ -803,6 +842,8 @@ def resolve_trade_market_evidence(
 ) -> TradeMarketEvidence:
     current = now or datetime.now(timezone.utc)
     failures: list[str] = []
+    expected_provider = STATS_GUY_PROVIDER if source is not None else None
+    expected_parameters = _profile_hash(league) if source is not None else None
     expected_failures = (
         StatsGuyFantasyError,
         SourceUnavailable,
@@ -817,7 +858,9 @@ def resolve_trade_market_evidence(
     if source is not None:
         try:
             board = normalize_stats_guy_players(
-                source.players(),
+                (source.players(tep=trade_market_parameters(league)["tep"],
+                                pass_td=trade_market_parameters(league)["passTd"])
+                 if isinstance(source, StatsGuyFantasyClient) else source.players()),
                 league=league,
                 required_player_ids=required_player_ids,
                 current_week=current_week,
@@ -833,13 +876,21 @@ def resolve_trade_market_evidence(
                 archive_dir, league=league, required_player_ids=(),
                 current_week=current_week, now=current,
                 maximum_age=maximum_age, failures=[], prior_only=True,
+                provider=board.provider, parameter_hash=board.stamp.parameter_hash,
             )
             return replace(_evidence(board), prior_board=prior.board if prior else None)
         except expected_failures as exc:
             failures.append(f"Stats Guy Fantasy unavailable: {exc}")
     if authorized_import_path is not None:
         try:
-            raw = json.loads(Path(authorized_import_path).read_text(encoding="utf-8"))
+            raw = _mapping(json.loads(Path(authorized_import_path).read_text(encoding="utf-8")),
+                           "Authorized trade-market import")
+            expected_provider = str(raw.get("provider") or "")
+            expected_parameters = stable_hash({
+                "format": raw.get("format"),
+                "scoring_variant": raw.get("scoring_variant", "UNSPECIFIED"),
+                "te_premium_variant": raw.get("te_premium_variant", "UNSPECIFIED"),
+            })
             board = normalize_authorized_import(
                 _mapping(raw, "Authorized trade-market import"),
                 league=league,
@@ -856,6 +907,7 @@ def resolve_trade_market_evidence(
                 archive_dir, league=league, required_player_ids=(),
                 current_week=current_week, now=current,
                 maximum_age=maximum_age, failures=[], prior_only=True,
+                provider=board.provider, parameter_hash=board.stamp.parameter_hash,
             )
             return replace(_evidence(board), prior_board=prior.board if prior else None)
         except expected_failures as exc:
@@ -868,6 +920,7 @@ def resolve_trade_market_evidence(
         now=current,
         maximum_age=maximum_age,
         failures=failures,
+        provider=expected_provider, parameter_hash=expected_parameters,
     )
     if prior is not None:
         return prior

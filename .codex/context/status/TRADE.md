@@ -1,27 +1,32 @@
 # Trade Assistant current status
 
-Updated: November 1, 2026 (America/Los_Angeles)
+Updated: November 20, 2026 (America/Los_Angeles)
 
-TA-1317 is implemented and validated for separate PR review.
-The installed v2 finder defaults to a 30-second search budget. It screens price
-and joint roster use, globally mixes promising shapes/opponents, and reserves
-full replacement/risk checks for a bounded shortlist. Entered evaluation,
-comparison and finder share final offer checks; intrinsic approval cannot hide
-unchecked chart pricing. Provider/date/format, raw values, deferred coverage
-and stage timings remain visible. The requested saved case takes 16.735 seconds
-and returns four negotiation candidates, with no strict recommended offers.
-This offline evidence is non-actionable and does not establish calibration.
+TA-1320 requests and validates actual league TE/passing-TD market tiers, isolates
+compatible provider/profile caches, and suppresses extra consolidation premium
+for Stats Guy throughout construction and final checks. Its reception blend
+remains explicitly nonexact. All 1,159 tests pass; release and operational checks
+are recorded in `docs/COMPLETED_TRADE_ASSISTANT_TA_1320.md`. Seven requested TE
+offers were rerun; the authorized second chart remains a separately labeled
+observed-price overlay because its publication timestamp is unverified.
 
-All 1,106 tests, Ruff, compilation, context/privacy/package and isolated-install
-checks pass. The tested wheel is installed. Only the requested league's ignored
-execution profile was migrated; football thresholds and expert weights remain
-unchanged. Detail: `docs/COMPLETED_TRADE_ASSISTANT_TA_1317.md`.
+TA-1319 supplies the live source for entered offers and comparisons without a
+prior search; explicit imports retain precedence. Tested fix installed.
+Detail: `docs/COMPLETED_TRADE_ASSISTANT_TA_1319.md`.
 
-Prior TA-1316 ([PR #83](https://github.com/jaretjb/RosterTheory/pull/83)) added
-starter coverage, useful incoming assets and QB bundle guards. TA-1315
-([PR #82](https://github.com/jaretjb/RosterTheory/pull/82)) established timed
-search and replay. Their detailed evidence remains in their named completed
-milestones. TA-1314 connected completed league-scored outcomes to genuine
-pregame captures. Empirical calibration remains unpromoted pending sufficient
-dated evidence. No league's policy or result transfers to another league.
-Trade remains read-only.
+TA-1318 prefers up to ten qualified current ROS publishers, supplementing to
+three with next-best available publishers. Remaining shortages, fallback quality
+and publication checks remain explicit in entered offers and search reports.
+Validation and scope: `docs/COMPLETED_TRADE_ASSISTANT_TA_1318.md`.
+
+TA-1317's installed finder defaults to 30 seconds, screens price and joint roster
+use, and reserves exact checks for a bounded shortlist.
+Entered evaluation, comparison and finder share final offer checks.
+Intrinsic approval cannot hide unchecked chart pricing. Provider/date/format,
+raw values, deferred coverage and timings remain visible. The saved replay
+completed in 16.735 seconds; it does not establish calibration.
+Detail: `docs/COMPLETED_TRADE_ASSISTANT_TA_1317.md`.
+
+Prior milestone evidence remains in its named completed records. Empirical
+calibration remains unpromoted pending sufficient dated evidence. No league's
+policy or result transfers to another league. Trade remains read-only.

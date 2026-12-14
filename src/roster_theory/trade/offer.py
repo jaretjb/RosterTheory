@@ -6,9 +6,10 @@ from pathlib import Path
 
 from roster_theory.core.errors import RosterTheoryError
 from roster_theory.core.provenance import stable_hash
+from roster_theory.stats_guy_fantasy import StatsGuyFantasyClient
 from roster_theory.trade.evaluation import diagnose_roster
 from roster_theory.trade.finder import assess_trade_offer
-from roster_theory.trade.market import resolve_trade_market_evidence
+from roster_theory.trade.market import additional_consolidation_ratio, resolve_trade_market_evidence
 from roster_theory.trade.target_optimizer import _Candidate, _context, _fairness
 from roster_theory.inseason.evaluation import build_weekly_projection_matrix
 
@@ -30,6 +31,7 @@ def attach_offer_assessment(evaluation, refresh, options, *, config_path=None,
         if 'market' not in shared:
             shared['market'] = resolve_trade_market_evidence(league=snapshot.league,
                 current_week=snapshot.manifest.current_week, authorized_import_path=market_import_path,
+                source=None if market_import_path is not None else StatsGuyFantasyClient(),
                 archive_dir=Path('data/cache/trade/market') / snapshot.league_key / str(snapshot.league.season))
         market = shared['market']
         board = market.board
@@ -39,7 +41,10 @@ def attach_offer_assessment(evaluation, refresh, options, *, config_path=None,
             assessment['pricing'] = {'provider': board.provider, 'as_of': board.as_of.isoformat(),
                 'format': board.format, 'scoring_variant': board.scoring_variant,
                 'league_scoring_exact': board.league_scoring_exact, 'source_url': board.source_url,
-                'board_hash': board.evidence_hash, 'warnings': market.warnings}
+                'board_hash': board.evidence_hash, 'warnings': market.warnings,
+                'te_premium_variant': board.te_premium_variant,
+                'additional_consolidation_ratio': additional_consolidation_ratio(
+                    market, policy.optimizer.consolidation_premium_ratio)}
             sent = tuple(p.player_id for p in evaluation.package.from_a)
             received = tuple(p.player_id for p in evaluation.package.from_b)
             prices = {p.player_id: p.value for p in board.prices}
@@ -52,7 +57,7 @@ def attach_offer_assessment(evaluation, refresh, options, *, config_path=None,
                     config.fair_market_band_ratio, config.fair_market_band_floor, market.warnings,
                     consolidation=len(sent) > 1 and len(received) == 1,
                     premium_policy_id=config.consolidation_premium_policy_id,
-                    premium_ratio=config.consolidation_premium_ratio)
+                    premium_ratio=additional_consolidation_ratio(market, config.consolidation_premium_ratio))
                 context = _context(snapshot)
                 matrix = matrix or build_weekly_projection_matrix(context, refresh.weekly_projections)
                 diagnoses = shared.setdefault('diagnoses', {})
@@ -73,5 +78,8 @@ def attach_offer_assessment(evaluation, refresh, options, *, config_path=None,
     except (RosterTheoryError, OSError, ValueError, KeyError, TypeError) as exc:
         assessment.update(status='UNAVAILABLE', failed_checks=('offer_evidence_unavailable',),
                           reason=str(exc))
-    result = replace(evaluation, offer_assessment=assessment, evidence_hash='')
+    panel = getattr(refresh, 'expert_pool_evidence', None) or {}
+    result = replace(evaluation, offer_assessment=assessment, evidence_hash='',
+                     warnings=tuple(dict.fromkeys((*evaluation.warnings,
+                                                   *panel.get('limitations', ())))))
     return replace(result, evidence_hash=stable_hash(asdict(result)))

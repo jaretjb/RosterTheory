@@ -367,7 +367,7 @@ Selection should mirror the disciplined draft workflow:
   available;
 - normalize each finish by that season's field size;
 - apply an explicit recency weighting and coverage adjustment;
-- require at least two observed seasons and a recency-weighted average
+- prefer at least two observed seasons and a recency-weighted average
   overall finish of 20th or better across the last five completed seasons,
   including experts supplied in a configured pool;
 - require availability in the current ranking horizon and a documented
@@ -377,6 +377,16 @@ Selection should mirror the disciplined draft workflow:
   exclusion reasons; and
 - shrink the selected pool toward complete ROS ECR rather than inventing
   rankings when contributors omit players.
+
+Use up to ten historically qualified available experts. When fewer than three
+qualify, fill the panel to three with the next-best available current ROS
+publishers, ordered by recency-weighted historical accuracy, then available
+current accuracy when history is missing. Do not pad a panel to ten with weaker
+experts. Preserve each fallback's original qualification issue and disclose
+reduced confidence. Configured expert lists use the same availability checks
+and may be supplemented. If fewer than three genuine usable publishers exist,
+continue with the available panel and an explicit shortage disclosure; never
+manufacture ballots or substitute another horizon to meet the minimum.
 
 The selected-pool consensus and full ROS ECR must remain separately available
 even when a documented shrinkage factor contributes to the selected board.
@@ -693,6 +703,13 @@ The two outputs must remain independently legible. A result may be an
 intrinsic `WIN` but a market overpay, or market-fair but an intrinsic `LOSS`.
 Market price must never be added to projected points, used to reorder experts,
 or allowed to rescue a negative intrinsic/team-value result.
+
+Derive supported trade-provider TE and passing-touchdown tiers from the actual
+league settings and verify the response echoes. Unsupported reception-scoring
+precision remains labeled unavailable. Cache and prior-board comparisons must
+match the provider, redraft/QB format and supported scoring profile. A provider
+whose published value curve includes a consolidation premium receives no
+additional app premium, including construction, screening and final checks.
 
 The opportunity search must calculate a signed trade-market premium after an
 audited percentile/tier alignment:

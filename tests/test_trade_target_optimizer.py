@@ -131,8 +131,8 @@ class TargetPackageOptimizerTests(unittest.TestCase):
             metrics=metrics,
         )
         self.assertEqual(metrics["coverage"]["enumerated"], 180)
-        self.assertEqual(metrics["coverage"]["prefiltered"], 169)
-        self.assertEqual(metrics["coverage"]["evaluated"], 11)
+        self.assertEqual(metrics["coverage"]["prefiltered"], 168)
+        self.assertEqual(metrics["coverage"]["evaluated"], 12)
         self.assertLess(metrics["cache"]["lineup_entries"], metrics["coverage"]["prefiltered"])
         self.assertEqual(sum(row.enumerated for row in result.coverage), 180)
 

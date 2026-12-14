@@ -1295,6 +1295,10 @@ def refresh_value_boards(
                       'Selected-expert ROS coverage unavailable; only supported weekly evidence is usable'),))
     if not stage.usable:
         raise CoverageIncomplete("; ".join(stage.reasons))
+    panel_limitations = tuple(pool_resolution.evidence.get("limitations", ()))
+    if panel_limitations:
+        stage = replace(stage, review_required=True,
+                        reasons=(*stage.reasons, *panel_limitations))
     if stage.mode == 'ROS' and any(count == 1 for count in contributor_counts.values()):
         stage = replace(stage, review_required=True, reasons=(*stage.reasons,
             'Selected ROS includes single-publisher positions; contributor agreement is unavailable'))
@@ -1721,6 +1725,7 @@ def refresh_value_boards(
         manifest_id=snapshot.manifest.analysis_id,
         warnings=(
             *format_evidence.warnings,
+            *panel_limitations,
             *projection_scope_warnings,
             *(
                 (f"{estimated_rows} weekly projection rows use estimates from available league-scored "

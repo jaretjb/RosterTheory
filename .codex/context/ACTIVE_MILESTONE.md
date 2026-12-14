@@ -1,5 +1,48 @@
 # Active milestone
 
+## TA-1320 — League scoring profiles and provider premium treatment
+
+Authorized by the user's November 20 request to correct market scoring,
+avoid charging an embedded consolidation premium twice, and rerun the requested
+TE offers against both supported and explicitly authorized chart evidence.
+Use TA-1320, Trade requirements section 8.2 and design section 11. Derive TE
+and passing-TD tiers from actual league settings, validate provider echoes,
+retain unavailable reception-scoring precision, isolate compatible cache
+profiles, and remove additional premium from providers that already embed it
+throughout construction and final assessment. Preserve football/risk gates.
+Add focused regressions, run full checks, install the tested change, and rerun
+a bounded current shortlist; do not repeat the stale large comparison.
+Keep both chart sources separate and retain publication/observation provenance.
+No cross-league calibration, invented ranks or Sleeper writes.
+
+## TA-1319 — Live chart retrieval for entered Trade offers
+
+Authorized by the user's November 20 request to repair missing chart pricing
+and rerun the entered offer in the requested league. Entered evaluation and
+comparison must request the same supported live source as search, without
+depending on a previous search having populated that league's chart archive.
+Preserve explicit local-import precedence, league-specific archive validation,
+current-date/format checks and separately labeled intrinsic and market axes.
+Use TA-1319, Trade requirements section 8.2 and design section 11. Add regressions
+for cold-cache source wiring, import precedence and shared comparison reuse.
+Run full checks, install the verified change and rerun the entered offer with
+the required drop. No cross-league calibration or Sleeper writes.
+
+## TA-1318 — Available-expert fallback and minimum-three Trade panels
+
+Authorized by the user's November 20 request to replace unavailable preferred
+experts with the next-best available publishers, use at least three experts,
+and rerun the requested league's deadline analysis. Preserve historical
+qualification as a preference, not a veto on available fallback publishers. Audit the reason and
+quality of every fallback, preserve actual ROS ballots, current identity and
+publication dates, and return explicitly limited best-available analysis if
+fewer than three genuine publishers exist. Never invent rankings or transfer
+another horizon's ranks. Use TA-1318, Trade requirements sections 3, 5-6 and 8-9,
+and design sections 5.3-5.4, 8.4 and 11. Retain league scoring, roster and price
+safeguards; expert scarcity must not masquerade as a no-trade recommendation.
+Validate the default entry points, run the full checks, and rerun the requested
+league's search plus focused TE packages on this separate branch. No Sleeper writes.
+
 ## WA-038 — Complete available Waiver value inputs
 
 Authorized by the user's November 17 request to repair missing owned-player

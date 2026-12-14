@@ -1,0 +1,2215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1644" height="972" viewBox="0 0 1644 972">
+<title>Roster Theory terminal identity concept</title>
+<rect width="100%" height="100%" fill="rgb(9, 12, 16)"/>
+<g font-family="Cascadia Mono, Consolas, monospace" font-size="20">
+<text x="66" y="72" fill="rgb(255, 211, 69)">╭</text>
+<text x="78" y="72" fill="rgb(255, 211, 69)">─</text>
+<text x="90" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="102" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="126" y="72" fill="rgb(255, 242, 196)">R</text>
+<text x="138" y="72" fill="rgb(255, 242, 196)">O</text>
+<text x="150" y="72" fill="rgb(255, 242, 196)">S</text>
+<text x="162" y="72" fill="rgb(255, 242, 196)">T</text>
+<text x="174" y="72" fill="rgb(255, 242, 196)">E</text>
+<text x="186" y="72" fill="rgb(255, 242, 196)">R</text>
+<text x="210" y="72" fill="rgb(255, 242, 196)">T</text>
+<text x="222" y="72" fill="rgb(255, 242, 196)">H</text>
+<text x="234" y="72" fill="rgb(255, 242, 196)">E</text>
+<text x="246" y="72" fill="rgb(255, 242, 196)">O</text>
+<text x="258" y="72" fill="rgb(255, 242, 196)">R</text>
+<text x="270" y="72" fill="rgb(255, 242, 196)">Y</text>
+<text x="306" y="72" fill="rgb(255, 242, 196)">/</text>
+<text x="342" y="72" fill="rgb(255, 242, 196)">T</text>
+<text x="354" y="72" fill="rgb(255, 242, 196)">H</text>
+<text x="366" y="72" fill="rgb(255, 242, 196)">E</text>
+<text x="390" y="72" fill="rgb(255, 242, 196)">C</text>
+<text x="402" y="72" fill="rgb(255, 242, 196)">O</text>
+<text x="414" y="72" fill="rgb(255, 242, 196)">L</text>
+<text x="426" y="72" fill="rgb(255, 242, 196)">O</text>
+<text x="438" y="72" fill="rgb(255, 242, 196)">S</text>
+<text x="450" y="72" fill="rgb(255, 242, 196)">S</text>
+<text x="462" y="72" fill="rgb(255, 242, 196)">E</text>
+<text x="474" y="72" fill="rgb(255, 242, 196)">U</text>
+<text x="486" y="72" fill="rgb(255, 242, 196)">M</text>
+<text x="510" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="522" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="534" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="546" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="558" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="570" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="582" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="594" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="606" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="618" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="630" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="642" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="654" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="666" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="678" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="690" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="702" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="714" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="726" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="738" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="750" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="762" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="774" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="786" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="798" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="810" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="822" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="834" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="846" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="858" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="870" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="882" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="894" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="906" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="918" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="930" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="942" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="954" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="966" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="978" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="990" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1002" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1014" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1026" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1038" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1050" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1062" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1074" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1086" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1098" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1110" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1122" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1134" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1146" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1158" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1170" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1182" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1194" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1206" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1218" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1230" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1242" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1254" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1266" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1278" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1290" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1302" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1326" y="72" fill="rgb(159, 155, 138)">I</text>
+<text x="1338" y="72" fill="rgb(159, 155, 138)">D</text>
+<text x="1350" y="72" fill="rgb(159, 155, 138)">E</text>
+<text x="1362" y="72" fill="rgb(159, 155, 138)">N</text>
+<text x="1374" y="72" fill="rgb(159, 155, 138)">T</text>
+<text x="1386" y="72" fill="rgb(159, 155, 138)">I</text>
+<text x="1398" y="72" fill="rgb(159, 155, 138)">T</text>
+<text x="1410" y="72" fill="rgb(159, 155, 138)">Y</text>
+<text x="1434" y="72" fill="rgb(159, 155, 138)">S</text>
+<text x="1446" y="72" fill="rgb(159, 155, 138)">T</text>
+<text x="1458" y="72" fill="rgb(159, 155, 138)">U</text>
+<text x="1470" y="72" fill="rgb(159, 155, 138)">D</text>
+<text x="1482" y="72" fill="rgb(159, 155, 138)">Y</text>
+<text x="1506" y="72" fill="rgb(159, 155, 138)">0</text>
+<text x="1518" y="72" fill="rgb(159, 155, 138)">2</text>
+<text x="1542" y="72" fill="rgb(78, 67, 45)">─</text>
+<text x="1554" y="72" fill="rgb(255, 211, 69)">─</text>
+<text x="1566" y="72" fill="rgb(255, 211, 69)">╮</text>
+<text x="294" y="120" fill="rgb(255, 211, 69)">⣀</text>
+<text x="306" y="120" fill="rgb(255, 211, 69)">⣀</text>
+<text x="318" y="120" fill="rgb(255, 211, 69)">⣀</text>
+<text x="330" y="120" fill="rgb(255, 211, 69)">⣀</text>
+<text x="342" y="120" fill="rgb(255, 211, 69)">⣀</text>
+<text x="354" y="120" fill="rgb(255, 211, 69)">⡀</text>
+<text x="1290" y="120" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1302" y="120" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1314" y="120" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1326" y="120" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1338" y="120" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1350" y="120" fill="rgb(255, 211, 69)">⡀</text>
+<text x="294" y="144" fill="rgb(255, 211, 69)">⣇</text>
+<text x="306" y="144" fill="rgb(255, 242, 196)">⣂</text>
+<text x="318" y="144" fill="rgb(255, 242, 196)">⣐</text>
+<text x="330" y="144" fill="rgb(255, 211, 69)">⣀</text>
+<text x="342" y="144" fill="rgb(255, 242, 196)">⣂</text>
+<text x="354" y="144" fill="rgb(255, 211, 69)">⡇</text>
+<text x="666" y="144" fill="rgb(159, 155, 138)">R</text>
+<text x="690" y="144" fill="rgb(159, 155, 138)">O</text>
+<text x="714" y="144" fill="rgb(159, 155, 138)">S</text>
+<text x="738" y="144" fill="rgb(159, 155, 138)">T</text>
+<text x="762" y="144" fill="rgb(159, 155, 138)">E</text>
+<text x="786" y="144" fill="rgb(159, 155, 138)">R</text>
+<text x="834" y="144" fill="rgb(159, 155, 138)">T</text>
+<text x="858" y="144" fill="rgb(159, 155, 138)">H</text>
+<text x="882" y="144" fill="rgb(159, 155, 138)">E</text>
+<text x="906" y="144" fill="rgb(159, 155, 138)">O</text>
+<text x="930" y="144" fill="rgb(159, 155, 138)">R</text>
+<text x="954" y="144" fill="rgb(159, 155, 138)">Y</text>
+<text x="1290" y="144" fill="rgb(255, 211, 69)">⣇</text>
+<text x="1302" y="144" fill="rgb(255, 242, 196)">⣂</text>
+<text x="1314" y="144" fill="rgb(255, 242, 196)">⣐</text>
+<text x="1326" y="144" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1338" y="144" fill="rgb(255, 242, 196)">⣂</text>
+<text x="1350" y="144" fill="rgb(255, 211, 69)">⡇</text>
+<text x="318" y="168" fill="rgb(132, 102, 50)">⢸</text>
+<text x="330" y="168" fill="rgb(78, 67, 45)">⢺</text>
+<text x="1302" y="168" fill="rgb(78, 67, 45)">⢸</text>
+<text x="1314" y="168" fill="rgb(132, 102, 50)">⢺</text>
+<text x="318" y="192" fill="rgb(132, 102, 50)">⢸</text>
+<text x="330" y="192" fill="rgb(78, 67, 45)">⢸</text>
+<text x="354" y="192" fill="rgb(78, 67, 45)">⠠</text>
+<text x="366" y="192" fill="rgb(78, 67, 45)">⡀</text>
+<text x="1278" y="192" fill="rgb(78, 67, 45)">⡠</text>
+<text x="1302" y="192" fill="rgb(78, 67, 45)">⢸</text>
+<text x="1314" y="192" fill="rgb(132, 102, 50)">⢸</text>
+<text x="318" y="216" fill="rgb(132, 102, 50)">⢸</text>
+<text x="330" y="216" fill="rgb(78, 67, 45)">⢸</text>
+<text x="366" y="216" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1266" y="216" fill="rgb(78, 67, 45)">⠈</text>
+<text x="1278" y="216" fill="rgb(78, 67, 45)">⠁</text>
+<text x="1302" y="216" fill="rgb(78, 67, 45)">⢸</text>
+<text x="1314" y="216" fill="rgb(132, 102, 50)">⢸</text>
+<text x="318" y="240" fill="rgb(132, 102, 50)">⢸</text>
+<text x="330" y="240" fill="rgb(78, 67, 45)">⢸</text>
+<text x="390" y="240" fill="rgb(78, 67, 45)">⠙</text>
+<text x="402" y="240" fill="rgb(78, 67, 45)">⠆</text>
+<text x="642" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="654" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="666" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="678" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="690" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="702" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="714" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="726" y="240" fill="rgb(194, 156, 60)">⣤</text>
+<text x="738" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="750" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="762" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="774" y="240" fill="rgb(194, 156, 60)">⣤</text>
+<text x="786" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="798" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="810" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="822" y="240" fill="rgb(255, 242, 196)">⣤</text>
+<text x="834" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="846" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="858" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="870" y="240" fill="rgb(194, 156, 60)">⣤</text>
+<text x="882" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="894" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="906" y="240" fill="rgb(255, 211, 69)">⣤</text>
+<text x="918" y="240" fill="rgb(194, 156, 60)">⣤</text>
+<text x="930" y="240" fill="rgb(255, 211, 69)">⣄</text>
+<text x="942" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="954" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="966" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="978" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="990" y="240" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1002" y="240" fill="rgb(255, 211, 69)">⡀</text>
+<text x="1242" y="240" fill="rgb(78, 67, 45)">⠞</text>
+<text x="1254" y="240" fill="rgb(78, 67, 45)">⠁</text>
+<text x="1302" y="240" fill="rgb(78, 67, 45)">⢸</text>
+<text x="1314" y="240" fill="rgb(132, 102, 50)">⢸</text>
+<text x="318" y="264" fill="rgb(132, 102, 50)">⢸</text>
+<text x="330" y="264" fill="rgb(78, 67, 45)">⢸</text>
+<text x="486" y="264" fill="rgb(255, 211, 69)">⢀</text>
+<text x="498" y="264" fill="rgb(255, 211, 69)">⣀</text>
+<text x="510" y="264" fill="rgb(255, 211, 69)">⣠</text>
+<text x="522" y="264" fill="rgb(255, 211, 69)">⣤</text>
+<text x="534" y="264" fill="rgb(194, 156, 60)">⣤</text>
+<text x="546" y="264" fill="rgb(194, 156, 60)">⣴</text>
+<text x="558" y="264" fill="rgb(255, 211, 69)">⡶</text>
+<text x="570" y="264" fill="rgb(255, 211, 69)">⠶</text>
+<text x="582" y="264" fill="rgb(194, 156, 60)">⠾</text>
+<text x="594" y="264" fill="rgb(214, 175, 63)">⢿</text>
+<text x="606" y="264" fill="rgb(255, 211, 69)">⡛</text>
+<text x="618" y="264" fill="rgb(255, 211, 69)">⠛</text>
+<text x="630" y="264" fill="rgb(194, 156, 60)">⠛</text>
+<text x="642" y="264" fill="rgb(132, 102, 50)">⢯</text>
+<text x="654" y="264" fill="rgb(132, 102, 50)">⡉</text>
+<text x="666" y="264" fill="rgb(132, 102, 50)">⠉</text>
+<text x="678" y="264" fill="rgb(132, 102, 50)">⠙</text>
+<text x="690" y="264" fill="rgb(132, 102, 50)">⣍</text>
+<text x="702" y="264" fill="rgb(132, 102, 50)">⠉</text>
+<text x="714" y="264" fill="rgb(132, 102, 50)">⠁</text>
+<text x="726" y="264" fill="rgb(132, 102, 50)">⠱</text>
+<text x="738" y="264" fill="rgb(132, 102, 50)">⡄</text>
+<text x="774" y="264" fill="rgb(132, 102, 50)">⢣</text>
+<text x="822" y="264" fill="rgb(255, 242, 196)">⡇</text>
+<text x="858" y="264" fill="rgb(132, 102, 50)">⢠</text>
+<text x="870" y="264" fill="rgb(132, 102, 50)">⠃</text>
+<text x="906" y="264" fill="rgb(132, 102, 50)">⡴</text>
+<text x="918" y="264" fill="rgb(132, 102, 50)">⠁</text>
+<text x="930" y="264" fill="rgb(132, 102, 50)">⠉</text>
+<text x="942" y="264" fill="rgb(132, 102, 50)">⢉</text>
+<text x="954" y="264" fill="rgb(132, 102, 50)">⡝</text>
+<text x="966" y="264" fill="rgb(132, 102, 50)">⠉</text>
+<text x="978" y="264" fill="rgb(132, 102, 50)">⠉</text>
+<text x="990" y="264" fill="rgb(132, 102, 50)">⣩</text>
+<text x="1002" y="264" fill="rgb(194, 156, 60)">⠟</text>
+<text x="1014" y="264" fill="rgb(194, 156, 60)">⠛</text>
+<text x="1026" y="264" fill="rgb(255, 211, 69)">⠛</text>
+<text x="1038" y="264" fill="rgb(214, 175, 63)">⣻</text>
+<text x="1050" y="264" fill="rgb(214, 175, 63)">⠿</text>
+<text x="1062" y="264" fill="rgb(194, 156, 60)">⠶</text>
+<text x="1074" y="264" fill="rgb(255, 211, 69)">⠶</text>
+<text x="1086" y="264" fill="rgb(255, 211, 69)">⣶</text>
+<text x="1098" y="264" fill="rgb(132, 102, 50)">⣤</text>
+<text x="1110" y="264" fill="rgb(255, 211, 69)">⣤</text>
+<text x="1122" y="264" fill="rgb(255, 211, 69)">⣤</text>
+<text x="1134" y="264" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1146" y="264" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1302" y="264" fill="rgb(78, 67, 45)">⢸</text>
+<text x="1314" y="264" fill="rgb(132, 102, 50)">⢸</text>
+<text x="318" y="288" fill="rgb(132, 102, 50)">⠸</text>
+<text x="330" y="288" fill="rgb(78, 67, 45)">⠸</text>
+<text x="378" y="288" fill="rgb(255, 211, 69)">⢰</text>
+<text x="390" y="288" fill="rgb(255, 242, 196)">⢒</text>
+<text x="402" y="288" fill="rgb(255, 211, 69)">⢒</text>
+<text x="414" y="288" fill="rgb(255, 226, 132)">⣒</text>
+<text x="426" y="288" fill="rgb(255, 226, 132)">⢶</text>
+<text x="438" y="288" fill="rgb(255, 211, 69)">⣶</text>
+<text x="450" y="288" fill="rgb(255, 211, 69)">⡶</text>
+<text x="462" y="288" fill="rgb(255, 226, 132)">⠾</text>
+<text x="474" y="288" fill="rgb(255, 242, 196)">⠻</text>
+<text x="486" y="288" fill="rgb(255, 242, 196)">⢷</text>
+<text x="498" y="288" fill="rgb(255, 242, 196)">⣉</text>
+<text x="510" y="288" fill="rgb(132, 102, 50)">⠉</text>
+<text x="522" y="288" fill="rgb(132, 102, 50)">⠓</text>
+<text x="534" y="288" fill="rgb(132, 102, 50)">⠤</text>
+<text x="546" y="288" fill="rgb(132, 102, 50)">⣄</text>
+<text x="558" y="288" fill="rgb(255, 211, 69)">⢉</text>
+<text x="570" y="288" fill="rgb(255, 211, 69)">⣲</text>
+<text x="582" y="288" fill="rgb(194, 156, 60)">⣤</text>
+<text x="594" y="288" fill="rgb(255, 211, 69)">⣠</text>
+<text x="606" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="618" y="288" fill="rgb(194, 156, 60)">⠶</text>
+<text x="630" y="288" fill="rgb(255, 211, 69)">⡤</text>
+<text x="642" y="288" fill="rgb(255, 211, 69)">⢴</text>
+<text x="654" y="288" fill="rgb(194, 156, 60)">⣓</text>
+<text x="666" y="288" fill="rgb(255, 211, 69)">⣖</text>
+<text x="678" y="288" fill="rgb(255, 211, 69)">⣒</text>
+<text x="690" y="288" fill="rgb(255, 211, 69)">⣚</text>
+<text x="702" y="288" fill="rgb(194, 156, 60)">⣲</text>
+<text x="714" y="288" fill="rgb(255, 211, 69)">⣺</text>
+<text x="726" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="738" y="288" fill="rgb(194, 156, 60)">⠽</text>
+<text x="750" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="762" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="774" y="288" fill="rgb(194, 156, 60)">⠽</text>
+<text x="786" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="798" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="810" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="822" y="288" fill="rgb(255, 242, 196)">⠯</text>
+<text x="834" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="846" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="858" y="288" fill="rgb(194, 156, 60)">⠽</text>
+<text x="870" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="882" y="288" fill="rgb(255, 211, 69)">⠭</text>
+<text x="894" y="288" fill="rgb(255, 211, 69)">⠽</text>
+<text x="906" y="288" fill="rgb(194, 156, 60)">⠭</text>
+<text x="918" y="288" fill="rgb(255, 211, 69)">⢽</text>
+<text x="930" y="288" fill="rgb(255, 211, 69)">⣲</text>
+<text x="942" y="288" fill="rgb(194, 156, 60)">⣚</text>
+<text x="954" y="288" fill="rgb(255, 211, 69)">⣒</text>
+<text x="966" y="288" fill="rgb(255, 211, 69)">⣒</text>
+<text x="978" y="288" fill="rgb(194, 156, 60)">⣖</text>
+<text x="990" y="288" fill="rgb(255, 211, 69)">⣳</text>
+<text x="1002" y="288" fill="rgb(255, 211, 69)">⠤</text>
+<text x="1014" y="288" fill="rgb(132, 102, 50)">⡴</text>
+<text x="1026" y="288" fill="rgb(255, 211, 69)">⠮</text>
+<text x="1038" y="288" fill="rgb(255, 211, 69)">⢥</text>
+<text x="1050" y="288" fill="rgb(132, 102, 50)">⣠</text>
+<text x="1062" y="288" fill="rgb(255, 211, 69)">⣴</text>
+<text x="1074" y="288" fill="rgb(255, 211, 69)">⣊</text>
+<text x="1086" y="288" fill="rgb(132, 102, 50)">⢁</text>
+<text x="1098" y="288" fill="rgb(132, 102, 50)">⡤</text>
+<text x="1110" y="288" fill="rgb(132, 102, 50)">⠔</text>
+<text x="1122" y="288" fill="rgb(132, 102, 50)">⠋</text>
+<text x="1134" y="288" fill="rgb(255, 242, 196)">⢉</text>
+<text x="1146" y="288" fill="rgb(255, 242, 196)">⣱</text>
+<text x="1158" y="288" fill="rgb(255, 232, 154)">⠿</text>
+<text x="1170" y="288" fill="rgb(255, 242, 196)">⠻</text>
+<text x="1182" y="288" fill="rgb(255, 211, 69)">⠶</text>
+<text x="1194" y="288" fill="rgb(255, 211, 69)">⣶</text>
+<text x="1206" y="288" fill="rgb(255, 221, 111)">⣶</text>
+<text x="1218" y="288" fill="rgb(255, 211, 69)">⢖</text>
+<text x="1230" y="288" fill="rgb(255, 226, 132)">⣒</text>
+<text x="1242" y="288" fill="rgb(255, 242, 196)">⢒</text>
+<text x="1254" y="288" fill="rgb(255, 211, 69)">⢲</text>
+<text x="1302" y="288" fill="rgb(78, 67, 45)">⠸</text>
+<text x="1314" y="288" fill="rgb(132, 102, 50)">⠸</text>
+<text x="354" y="312" fill="rgb(255, 211, 69)">⣀</text>
+<text x="366" y="312" fill="rgb(255, 211, 69)">⠤</text>
+<text x="378" y="312" fill="rgb(255, 211, 69)">⣾</text>
+<text x="390" y="312" fill="rgb(255, 211, 69)">⣿</text>
+<text x="402" y="312" fill="rgb(214, 175, 63)">⣛</text>
+<text x="414" y="312" fill="rgb(214, 175, 63)">⣟</text>
+<text x="426" y="312" fill="rgb(214, 175, 63)">⡟</text>
+<text x="438" y="312" fill="rgb(255, 211, 69)">⠾</text>
+<text x="450" y="312" fill="rgb(132, 102, 50)">⠬</text>
+<text x="462" y="312" fill="rgb(132, 102, 50)">⣉</text>
+<text x="474" y="312" fill="rgb(132, 102, 50)">⣒</text>
+<text x="486" y="312" fill="rgb(194, 156, 60)">⡲</text>
+<text x="498" y="312" fill="rgb(132, 102, 50)">⠤</text>
+<text x="510" y="312" fill="rgb(255, 232, 154)">⢟</text>
+<text x="522" y="312" fill="rgb(255, 242, 196)">⣓</text>
+<text x="534" y="312" fill="rgb(255, 232, 154)">⡻</text>
+<text x="546" y="312" fill="rgb(255, 211, 69)">⠭</text>
+<text x="558" y="312" fill="rgb(132, 102, 50)">⠽</text>
+<text x="570" y="312" fill="rgb(166, 133, 55)">⣒</text>
+<text x="582" y="312" fill="rgb(166, 133, 55)">⣒</text>
+<text x="594" y="312" fill="rgb(166, 133, 55)">⣚</text>
+<text x="606" y="312" fill="rgb(166, 133, 55)">⡭</text>
+<text x="618" y="312" fill="rgb(166, 133, 55)">⢭</text>
+<text x="630" y="312" fill="rgb(166, 133, 55)">⣭</text>
+<text x="642" y="312" fill="rgb(166, 133, 55)">⣭</text>
+<text x="654" y="312" fill="rgb(166, 133, 55)">⣖</text>
+<text x="666" y="312" fill="rgb(166, 133, 55)">⣲</text>
+<text x="678" y="312" fill="rgb(166, 133, 55)">⠶</text>
+<text x="690" y="312" fill="rgb(166, 133, 55)">⢶</text>
+<text x="702" y="312" fill="rgb(166, 133, 55)">⣶</text>
+<text x="714" y="312" fill="rgb(166, 133, 55)">⣾</text>
+<text x="726" y="312" fill="rgb(166, 133, 55)">⣭</text>
+<text x="738" y="312" fill="rgb(166, 133, 55)">⣭</text>
+<text x="750" y="312" fill="rgb(166, 133, 55)">⣭</text>
+<text x="762" y="312" fill="rgb(166, 133, 55)">⣛</text>
+<text x="774" y="312" fill="rgb(166, 133, 55)">⣛</text>
+<text x="786" y="312" fill="rgb(166, 133, 55)">⣛</text>
+<text x="798" y="312" fill="rgb(166, 133, 55)">⣛</text>
+<text x="810" y="312" fill="rgb(166, 133, 55)">⣛</text>
+<text x="822" y="312" fill="rgb(166, 133, 55)">⣛</text>
+<text x="834" y="312" fill="rgb(166, 133, 55)">⣛</text>
+<text x="846" y="312" fill="rgb(166, 133, 55)">⣛</text>
+<text x="858" y="312" fill="rgb(166, 133, 55)">⣛</text>
+<text x="870" y="312" fill="rgb(166, 133, 55)">⣛</text>
+<text x="882" y="312" fill="rgb(166, 133, 55)">⣫</text>
+<text x="894" y="312" fill="rgb(166, 133, 55)">⣭</text>
+<text x="906" y="312" fill="rgb(166, 133, 55)">⣭</text>
+<text x="918" y="312" fill="rgb(166, 133, 55)">⣽</text>
+<text x="930" y="312" fill="rgb(166, 133, 55)">⣶</text>
+<text x="942" y="312" fill="rgb(166, 133, 55)">⣶</text>
+<text x="954" y="312" fill="rgb(166, 133, 55)">⠶</text>
+<text x="966" y="312" fill="rgb(166, 133, 55)">⢶</text>
+<text x="978" y="312" fill="rgb(166, 133, 55)">⣒</text>
+<text x="990" y="312" fill="rgb(166, 133, 55)">⣮</text>
+<text x="1002" y="312" fill="rgb(166, 133, 55)">⣭</text>
+<text x="1014" y="312" fill="rgb(166, 133, 55)">⣭</text>
+<text x="1026" y="312" fill="rgb(166, 133, 55)">⠭</text>
+<text x="1038" y="312" fill="rgb(166, 133, 55)">⣝</text>
+<text x="1050" y="312" fill="rgb(166, 133, 55)">⣒</text>
+<text x="1062" y="312" fill="rgb(166, 133, 55)">⣒</text>
+<text x="1074" y="312" fill="rgb(149, 118, 52)">⡺</text>
+<text x="1086" y="312" fill="rgb(194, 156, 60)">⠭</text>
+<text x="1098" y="312" fill="rgb(255, 226, 132)">⠽</text>
+<text x="1110" y="312" fill="rgb(255, 232, 154)">⣗</text>
+<text x="1122" y="312" fill="rgb(255, 242, 196)">⣛</text>
+<text x="1134" y="312" fill="rgb(255, 226, 132)">⠧</text>
+<text x="1146" y="312" fill="rgb(132, 102, 50)">⠴</text>
+<text x="1158" y="312" fill="rgb(194, 156, 60)">⣒</text>
+<text x="1170" y="312" fill="rgb(132, 102, 50)">⣊</text>
+<text x="1182" y="312" fill="rgb(132, 102, 50)">⡩</text>
+<text x="1194" y="312" fill="rgb(255, 211, 69)">⠼</text>
+<text x="1206" y="312" fill="rgb(255, 211, 69)">⠞</text>
+<text x="1218" y="312" fill="rgb(214, 175, 63)">⣟</text>
+<text x="1230" y="312" fill="rgb(214, 175, 63)">⣞</text>
+<text x="1242" y="312" fill="rgb(224, 184, 64)">⣿</text>
+<text x="1254" y="312" fill="rgb(255, 211, 69)">⣿</text>
+<text x="1266" y="312" fill="rgb(255, 211, 69)">⡦</text>
+<text x="1278" y="312" fill="rgb(255, 211, 69)">⢄</text>
+<text x="1290" y="312" fill="rgb(255, 211, 69)">⡀</text>
+<text x="318" y="336" fill="rgb(255, 211, 69)">⣀</text>
+<text x="330" y="336" fill="rgb(255, 211, 69)">⠴</text>
+<text x="342" y="336" fill="rgb(255, 211, 69)">⢯</text>
+<text x="354" y="336" fill="rgb(132, 102, 50)">⣽</text>
+<text x="366" y="336" fill="rgb(132, 102, 50)">⣛</text>
+<text x="378" y="336" fill="rgb(132, 102, 50)">⣓</text>
+<text x="390" y="336" fill="rgb(132, 102, 50)">⣒</text>
+<text x="402" y="336" fill="rgb(132, 102, 50)">⣒</text>
+<text x="414" y="336" fill="rgb(132, 102, 50)">⣯</text>
+<text x="426" y="336" fill="rgb(173, 138, 56)">⣯</text>
+<text x="438" y="336" fill="rgb(194, 156, 60)">⠽</text>
+<text x="450" y="336" fill="rgb(214, 175, 63)">⢟</text>
+<text x="462" y="336" fill="rgb(214, 175, 63)">⡿</text>
+<text x="474" y="336" fill="rgb(132, 102, 50)">⠔</text>
+<text x="486" y="336" fill="rgb(149, 118, 52)">⢛</text>
+<text x="498" y="336" fill="rgb(166, 133, 55)">⣩</text>
+<text x="510" y="336" fill="rgb(166, 133, 55)">⢥</text>
+<text x="522" y="336" fill="rgb(166, 133, 55)">⣖</text>
+<text x="534" y="336" fill="rgb(166, 133, 55)">⡶</text>
+<text x="546" y="336" fill="rgb(166, 133, 55)">⣭</text>
+<text x="558" y="336" fill="rgb(166, 133, 55)">⣟</text>
+<text x="570" y="336" fill="rgb(166, 133, 55)">⡷</text>
+<text x="582" y="336" fill="rgb(166, 133, 55)">⢮</text>
+<text x="594" y="336" fill="rgb(166, 133, 55)">⣽</text>
+<text x="606" y="336" fill="rgb(166, 133, 55)">⣛</text>
+<text x="618" y="336" fill="rgb(166, 133, 55)">⠿</text>
+<text x="630" y="336" fill="rgb(166, 133, 55)">⣶</text>
+<text x="642" y="336" fill="rgb(166, 133, 55)">⣭</text>
+<text x="654" y="336" fill="rgb(166, 133, 55)">⣟</text>
+<text x="666" y="336" fill="rgb(166, 133, 55)">⣻</text>
+<text x="678" y="336" fill="rgb(166, 133, 55)">⠿</text>
+<text x="690" y="336" fill="rgb(166, 133, 55)">⠷</text>
+<text x="702" y="336" fill="rgb(166, 133, 55)">⠶</text>
+<text x="714" y="336" fill="rgb(166, 133, 55)">⠮</text>
+<text x="726" y="336" fill="rgb(166, 133, 55)">⠭</text>
+<text x="738" y="336" fill="rgb(166, 133, 55)">⠭</text>
+<text x="750" y="336" fill="rgb(166, 133, 55)">⠟</text>
+<text x="762" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="774" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="786" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="798" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="810" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="822" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="834" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="846" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="858" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="870" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="882" y="336" fill="rgb(166, 133, 55)">⠛</text>
+<text x="894" y="336" fill="rgb(166, 133, 55)">⠯</text>
+<text x="906" y="336" fill="rgb(166, 133, 55)">⠭</text>
+<text x="918" y="336" fill="rgb(166, 133, 55)">⠭</text>
+<text x="930" y="336" fill="rgb(166, 133, 55)">⠶</text>
+<text x="942" y="336" fill="rgb(166, 133, 55)">⠶</text>
+<text x="954" y="336" fill="rgb(166, 133, 55)">⠿</text>
+<text x="966" y="336" fill="rgb(166, 133, 55)">⢿</text>
+<text x="978" y="336" fill="rgb(166, 133, 55)">⣛</text>
+<text x="990" y="336" fill="rgb(166, 133, 55)">⣯</text>
+<text x="1002" y="336" fill="rgb(166, 133, 55)">⣵</text>
+<text x="1014" y="336" fill="rgb(166, 133, 55)">⡾</text>
+<text x="1026" y="336" fill="rgb(166, 133, 55)">⢟</text>
+<text x="1038" y="336" fill="rgb(166, 133, 55)">⣻</text>
+<text x="1050" y="336" fill="rgb(166, 133, 55)">⣭</text>
+<text x="1062" y="336" fill="rgb(166, 133, 55)">⡶</text>
+<text x="1074" y="336" fill="rgb(166, 133, 55)">⣟</text>
+<text x="1086" y="336" fill="rgb(166, 133, 55)">⣫</text>
+<text x="1098" y="336" fill="rgb(166, 133, 55)">⡵</text>
+<text x="1110" y="336" fill="rgb(166, 133, 55)">⣖</text>
+<text x="1122" y="336" fill="rgb(166, 133, 55)">⣦</text>
+<text x="1134" y="336" fill="rgb(166, 133, 55)">⢭</text>
+<text x="1146" y="336" fill="rgb(166, 133, 55)">⣙</text>
+<text x="1158" y="336" fill="rgb(132, 102, 50)">⠓</text>
+<text x="1170" y="336" fill="rgb(194, 156, 60)">⠼</text>
+<text x="1182" y="336" fill="rgb(214, 175, 63)">⣟</text>
+<text x="1194" y="336" fill="rgb(214, 175, 63)">⡿</text>
+<text x="1206" y="336" fill="rgb(194, 156, 60)">⢭</text>
+<text x="1218" y="336" fill="rgb(132, 102, 50)">⣯</text>
+<text x="1230" y="336" fill="rgb(132, 102, 50)">⣗</text>
+<text x="1242" y="336" fill="rgb(132, 102, 50)">⣒</text>
+<text x="1254" y="336" fill="rgb(132, 102, 50)">⣒</text>
+<text x="1266" y="336" fill="rgb(132, 102, 50)">⣛</text>
+<text x="1278" y="336" fill="rgb(132, 102, 50)">⣻</text>
+<text x="1290" y="336" fill="rgb(173, 138, 56)">⣭</text>
+<text x="1302" y="336" fill="rgb(255, 211, 69)">⠷</text>
+<text x="1314" y="336" fill="rgb(255, 211, 69)">⢄</text>
+<text x="1326" y="336" fill="rgb(255, 211, 69)">⡀</text>
+<text x="306" y="360" fill="rgb(255, 211, 69)">⡜</text>
+<text x="318" y="360" fill="rgb(255, 211, 69)">⣁</text>
+<text x="330" y="360" fill="rgb(132, 102, 50)">⣲</text>
+<text x="342" y="360" fill="rgb(132, 102, 50)">⣟</text>
+<text x="354" y="360" fill="rgb(132, 102, 50)">⣒</text>
+<text x="366" y="360" fill="rgb(132, 102, 50)">⣒</text>
+<text x="378" y="360" fill="rgb(132, 102, 50)">⣒</text>
+<text x="390" y="360" fill="rgb(132, 102, 50)">⣒</text>
+<text x="402" y="360" fill="rgb(194, 156, 60)">⣲</text>
+<text x="414" y="360" fill="rgb(173, 138, 56)">⣟</text>
+<text x="426" y="360" fill="rgb(132, 102, 50)">⣯</text>
+<text x="438" y="360" fill="rgb(132, 102, 50)">⠟</text>
+<text x="450" y="360" fill="rgb(166, 133, 55)">⣱</text>
+<text x="462" y="360" fill="rgb(166, 133, 55)">⢔</text>
+<text x="474" y="360" fill="rgb(166, 133, 55)">⡯</text>
+<text x="486" y="360" fill="rgb(166, 133, 55)">⢗</text>
+<text x="498" y="360" fill="rgb(166, 133, 55)">⡯</text>
+<text x="510" y="360" fill="rgb(166, 133, 55)">⣟</text>
+<text x="522" y="360" fill="rgb(166, 133, 55)">⡾</text>
+<text x="534" y="360" fill="rgb(166, 133, 55)">⢝</text>
+<text x="546" y="360" fill="rgb(166, 133, 55)">⣳</text>
+<text x="558" y="360" fill="rgb(166, 133, 55)">⠯</text>
+<text x="570" y="360" fill="rgb(166, 133, 55)">⠟</text>
+<text x="582" y="360" fill="rgb(166, 133, 55)">⠓</text>
+<text x="594" y="360" fill="rgb(166, 133, 55)">⠊</text>
+<text x="606" y="360" fill="rgb(166, 133, 55)">⠉</text>
+<text x="618" y="360" fill="rgb(166, 133, 55)">⠉</text>
+<text x="630" y="360" fill="rgb(166, 133, 55)">⠁</text>
+<text x="774" y="360" fill="rgb(255, 242, 196)">⢀</text>
+<text x="786" y="360" fill="rgb(255, 242, 196)">⣀</text>
+<text x="798" y="360" fill="rgb(255, 242, 196)">⣀</text>
+<text x="810" y="360" fill="rgb(255, 242, 196)">⣀</text>
+<text x="822" y="360" fill="rgb(255, 242, 196)">⣀</text>
+<text x="834" y="360" fill="rgb(255, 242, 196)">⣀</text>
+<text x="846" y="360" fill="rgb(255, 242, 196)">⡤</text>
+<text x="858" y="360" fill="rgb(255, 242, 196)">⣤</text>
+<text x="870" y="360" fill="rgb(255, 242, 196)">⠤</text>
+<text x="882" y="360" fill="rgb(255, 242, 196)">⠤</text>
+<text x="894" y="360" fill="rgb(255, 242, 196)">⠤</text>
+<text x="906" y="360" fill="rgb(132, 102, 50)">⠤</text>
+<text x="918" y="360" fill="rgb(255, 242, 196)">⣒</text>
+<text x="930" y="360" fill="rgb(255, 242, 196)">⠒</text>
+<text x="942" y="360" fill="rgb(255, 242, 196)">⠒</text>
+<text x="954" y="360" fill="rgb(255, 242, 196)">⠒</text>
+<text x="966" y="360" fill="rgb(255, 242, 196)">⠲</text>
+<text x="978" y="360" fill="rgb(255, 242, 196)">⣎</text>
+<text x="990" y="360" fill="rgb(255, 242, 196)">⡉</text>
+<text x="1002" y="360" fill="rgb(255, 242, 196)">⠉</text>
+<text x="1014" y="360" fill="rgb(255, 211, 69)">⠙</text>
+<text x="1026" y="360" fill="rgb(255, 211, 69)">⠫</text>
+<text x="1038" y="360" fill="rgb(255, 211, 69)">⢭</text>
+<text x="1050" y="360" fill="rgb(255, 211, 69)">⡒</text>
+<text x="1062" y="360" fill="rgb(166, 133, 55)">⠛</text>
+<text x="1074" y="360" fill="rgb(166, 133, 55)">⠯</text>
+<text x="1086" y="360" fill="rgb(166, 133, 55)">⢶</text>
+<text x="1098" y="360" fill="rgb(166, 133, 55)">⣻</text>
+<text x="1110" y="360" fill="rgb(166, 133, 55)">⠽</text>
+<text x="1122" y="360" fill="rgb(166, 133, 55)">⣖</text>
+<text x="1134" y="360" fill="rgb(166, 133, 55)">⡯</text>
+<text x="1146" y="360" fill="rgb(166, 133, 55)">⣗</text>
+<text x="1158" y="360" fill="rgb(166, 133, 55)">⠯</text>
+<text x="1170" y="360" fill="rgb(166, 133, 55)">⣓</text>
+<text x="1182" y="360" fill="rgb(122, 100, 50)">⢴</text>
+<text x="1194" y="360" fill="rgb(149, 118, 52)">⡙</text>
+<text x="1206" y="360" fill="rgb(132, 102, 50)">⢯</text>
+<text x="1218" y="360" fill="rgb(173, 138, 56)">⣟</text>
+<text x="1230" y="360" fill="rgb(173, 138, 56)">⣷</text>
+<text x="1242" y="360" fill="rgb(132, 102, 50)">⣒</text>
+<text x="1254" y="360" fill="rgb(132, 102, 50)">⣒</text>
+<text x="1266" y="360" fill="rgb(132, 102, 50)">⣒</text>
+<text x="1278" y="360" fill="rgb(132, 102, 50)">⣒</text>
+<text x="1290" y="360" fill="rgb(132, 102, 50)">⣚</text>
+<text x="1302" y="360" fill="rgb(132, 102, 50)">⣷</text>
+<text x="1314" y="360" fill="rgb(132, 102, 50)">⣂</text>
+<text x="1326" y="360" fill="rgb(255, 211, 69)">⡙</text>
+<text x="1338" y="360" fill="rgb(255, 211, 69)">⡄</text>
+<text x="294" y="384" fill="rgb(255, 211, 69)">⢸</text>
+<text x="318" y="384" fill="rgb(194, 172, 123)">⣖</text>
+<text x="330" y="384" fill="rgb(214, 195, 147)">⣺</text>
+<text x="342" y="384" fill="rgb(255, 242, 196)">⣖</text>
+<text x="354" y="384" fill="rgb(255, 242, 196)">⣒</text>
+<text x="366" y="384" fill="rgb(255, 242, 196)">⠮</text>
+<text x="378" y="384" fill="rgb(255, 242, 196)">⠭</text>
+<text x="390" y="384" fill="rgb(255, 242, 196)">⠭</text>
+<text x="402" y="384" fill="rgb(255, 232, 154)">⢽</text>
+<text x="414" y="384" fill="rgb(163, 137, 86)">⣿</text>
+<text x="426" y="384" fill="rgb(132, 102, 50)">⡿</text>
+<text x="438" y="384" fill="rgb(166, 133, 55)">⣼</text>
+<text x="450" y="384" fill="rgb(166, 133, 55)">⢡</text>
+<text x="462" y="384" fill="rgb(166, 133, 55)">⡏</text>
+<text x="474" y="384" fill="rgb(166, 133, 55)">⡾</text>
+<text x="486" y="384" fill="rgb(166, 133, 55)">⣵</text>
+<text x="498" y="384" fill="rgb(166, 133, 55)">⢊</text>
+<text x="510" y="384" fill="rgb(255, 242, 196)">⣕</text>
+<text x="522" y="384" fill="rgb(210, 188, 126)">⣋</text>
+<text x="534" y="384" fill="rgb(255, 242, 196)">⣁</text>
+<text x="546" y="384" fill="rgb(255, 242, 196)">⣀</text>
+<text x="558" y="384" fill="rgb(255, 242, 196)">⣀</text>
+<text x="570" y="384" fill="rgb(255, 242, 196)">⡠</text>
+<text x="582" y="384" fill="rgb(255, 242, 196)">⢤</text>
+<text x="594" y="384" fill="rgb(255, 242, 196)">⡤</text>
+<text x="606" y="384" fill="rgb(255, 242, 196)">⠤</text>
+<text x="618" y="384" fill="rgb(255, 242, 196)">⠤</text>
+<text x="630" y="384" fill="rgb(255, 242, 196)">⠤</text>
+<text x="642" y="384" fill="rgb(255, 242, 196)">⢖</text>
+<text x="654" y="384" fill="rgb(255, 242, 196)">⡒</text>
+<text x="666" y="384" fill="rgb(255, 242, 196)">⠒</text>
+<text x="678" y="384" fill="rgb(255, 242, 196)">⠒</text>
+<text x="690" y="384" fill="rgb(132, 102, 50)">⠒</text>
+<text x="702" y="384" fill="rgb(255, 242, 196)">⢾</text>
+<text x="714" y="384" fill="rgb(255, 242, 196)">⣉</text>
+<text x="726" y="384" fill="rgb(255, 242, 196)">⠉</text>
+<text x="738" y="384" fill="rgb(255, 242, 196)">⠉</text>
+<text x="750" y="384" fill="rgb(255, 226, 132)">⠛</text>
+<text x="762" y="384" fill="rgb(255, 242, 196)">⠭</text>
+<text x="774" y="384" fill="rgb(255, 242, 196)">⣍</text>
+<text x="798" y="384" fill="rgb(132, 102, 50)">⠈</text>
+<text x="810" y="384" fill="rgb(132, 102, 50)">⠑</text>
+<text x="822" y="384" fill="rgb(132, 102, 50)">⠢</text>
+<text x="834" y="384" fill="rgb(132, 102, 50)">⣄</text>
+<text x="846" y="384" fill="rgb(132, 102, 50)">⡀</text>
+<text x="858" y="384" fill="rgb(132, 102, 50)">⠈</text>
+<text x="870" y="384" fill="rgb(132, 102, 50)">⠑</text>
+<text x="882" y="384" fill="rgb(132, 102, 50)">⠢</text>
+<text x="894" y="384" fill="rgb(255, 242, 196)">⣤</text>
+<text x="906" y="384" fill="rgb(255, 242, 196)">⣀</text>
+<text x="930" y="384" fill="rgb(132, 102, 50)">⠉</text>
+<text x="942" y="384" fill="rgb(255, 242, 196)">⠲</text>
+<text x="954" y="384" fill="rgb(255, 242, 196)">⢤</text>
+<text x="966" y="384" fill="rgb(255, 242, 196)">⡄</text>
+<text x="990" y="384" fill="rgb(132, 102, 50)">⠉</text>
+<text x="1002" y="384" fill="rgb(255, 242, 196)">⠒</text>
+<text x="1014" y="384" fill="rgb(255, 242, 196)">⠶</text>
+<text x="1026" y="384" fill="rgb(132, 102, 50)">⣀</text>
+<text x="1050" y="384" fill="rgb(255, 242, 196)">⠘</text>
+<text x="1062" y="384" fill="rgb(255, 242, 196)">⠓</text>
+<text x="1074" y="384" fill="rgb(255, 226, 132)">⠧</text>
+<text x="1086" y="384" fill="rgb(255, 211, 69)">⣄</text>
+<text x="1098" y="384" fill="rgb(255, 211, 69)">⡀</text>
+<text x="1110" y="384" fill="rgb(166, 133, 55)">⠉</text>
+<text x="1122" y="384" fill="rgb(166, 133, 55)">⠓</text>
+<text x="1134" y="384" fill="rgb(166, 133, 55)">⣍</text>
+<text x="1146" y="384" fill="rgb(166, 133, 55)">⢲</text>
+<text x="1158" y="384" fill="rgb(166, 133, 55)">⡽</text>
+<text x="1170" y="384" fill="rgb(166, 133, 55)">⡎</text>
+<text x="1182" y="384" fill="rgb(166, 133, 55)">⢧</text>
+<text x="1194" y="384" fill="rgb(166, 133, 55)">⢹</text>
+<text x="1206" y="384" fill="rgb(132, 102, 50)">⡼</text>
+<text x="1218" y="384" fill="rgb(163, 137, 86)">⣿</text>
+<text x="1230" y="384" fill="rgb(194, 164, 91)">⣿</text>
+<text x="1242" y="384" fill="rgb(255, 242, 196)">⠭</text>
+<text x="1254" y="384" fill="rgb(255, 242, 196)">⠭</text>
+<text x="1266" y="384" fill="rgb(255, 242, 196)">⠭</text>
+<text x="1278" y="384" fill="rgb(255, 242, 196)">⢖</text>
+<text x="1290" y="384" fill="rgb(255, 242, 196)">⣒</text>
+<text x="1302" y="384" fill="rgb(214, 195, 147)">⣾</text>
+<text x="1314" y="384" fill="rgb(255, 242, 196)">⣒</text>
+<text x="1326" y="384" fill="rgb(255, 242, 196)">⡂</text>
+<text x="1338" y="384" fill="rgb(255, 211, 69)">⢸</text>
+<text x="294" y="408" fill="rgb(132, 102, 50)">⢸</text>
+<text x="306" y="408" fill="rgb(132, 102, 50)">⣇</text>
+<text x="318" y="408" fill="rgb(78, 67, 45)">⡇</text>
+<text x="330" y="408" fill="rgb(105, 84, 48)">⡖</text>
+<text x="342" y="408" fill="rgb(132, 102, 50)">⢛</text>
+<text x="354" y="408" fill="rgb(132, 102, 50)">⣶</text>
+<text x="366" y="408" fill="rgb(132, 102, 50)">⣪</text>
+<text x="378" y="408" fill="rgb(132, 102, 50)">⠭</text>
+<text x="390" y="408" fill="rgb(132, 102, 50)">⠭</text>
+<text x="402" y="408" fill="rgb(132, 102, 50)">⠕</text>
+<text x="414" y="408" fill="rgb(173, 138, 56)">⣟</text>
+<text x="426" y="408" fill="rgb(132, 102, 50)">⣿</text>
+<text x="438" y="408" fill="rgb(210, 172, 62)">⢭</text>
+<text x="450" y="408" fill="rgb(225, 185, 64)">⣷</text>
+<text x="462" y="408" fill="rgb(166, 133, 55)">⣷</text>
+<text x="474" y="408" fill="rgb(233, 192, 66)">⣿</text>
+<text x="486" y="408" fill="rgb(233, 199, 97)">⣿</text>
+<text x="498" y="408" fill="rgb(255, 232, 154)">⣽</text>
+<text x="510" y="408" fill="rgb(255, 211, 69)">⡀</text>
+<text x="534" y="408" fill="rgb(132, 102, 50)">⠉</text>
+<text x="546" y="408" fill="rgb(132, 102, 50)">⠒</text>
+<text x="558" y="408" fill="rgb(132, 102, 50)">⢤</text>
+<text x="570" y="408" fill="rgb(132, 102, 50)">⣀</text>
+<text x="594" y="408" fill="rgb(132, 102, 50)">⠉</text>
+<text x="606" y="408" fill="rgb(132, 102, 50)">⠒</text>
+<text x="618" y="408" fill="rgb(255, 242, 196)">⢤</text>
+<text x="630" y="408" fill="rgb(255, 242, 196)">⣄</text>
+<text x="642" y="408" fill="rgb(255, 242, 196)">⡀</text>
+<text x="654" y="408" fill="rgb(132, 102, 50)">⠈</text>
+<text x="666" y="408" fill="rgb(132, 102, 50)">⠑</text>
+<text x="678" y="408" fill="rgb(255, 242, 196)">⠦</text>
+<text x="690" y="408" fill="rgb(255, 242, 196)">⣤</text>
+<text x="714" y="408" fill="rgb(132, 102, 50)">⠈</text>
+<text x="726" y="408" fill="rgb(255, 242, 196)">⠑</text>
+<text x="738" y="408" fill="rgb(255, 242, 196)">⠲</text>
+<text x="750" y="408" fill="rgb(255, 242, 196)">⢆</text>
+<text x="762" y="408" fill="rgb(132, 102, 50)">⡀</text>
+<text x="786" y="408" fill="rgb(255, 242, 196)">⡿</text>
+<text x="798" y="408" fill="rgb(255, 242, 196)">⠾</text>
+<text x="810" y="408" fill="rgb(255, 242, 196)">⢶</text>
+<text x="822" y="408" fill="rgb(255, 242, 196)">⣒</text>
+<text x="834" y="408" fill="rgb(255, 242, 196)">⠚</text>
+<text x="846" y="408" fill="rgb(255, 242, 196)">⠯</text>
+<text x="858" y="408" fill="rgb(255, 242, 196)">⡗</text>
+<text x="870" y="408" fill="rgb(132, 102, 50)">⠦</text>
+<text x="882" y="408" fill="rgb(132, 102, 50)">⣀</text>
+<text x="906" y="408" fill="rgb(132, 102, 50)">⠈</text>
+<text x="918" y="408" fill="rgb(132, 102, 50)">⠑</text>
+<text x="930" y="408" fill="rgb(132, 102, 50)">⠦</text>
+<text x="942" y="408" fill="rgb(132, 102, 50)">⢄</text>
+<text x="954" y="408" fill="rgb(132, 102, 50)">⡀</text>
+<text x="966" y="408" fill="rgb(132, 102, 50)">⠈</text>
+<text x="978" y="408" fill="rgb(132, 102, 50)">⠙</text>
+<text x="990" y="408" fill="rgb(132, 102, 50)">⠢</text>
+<text x="1002" y="408" fill="rgb(255, 242, 196)">⣄</text>
+<text x="1014" y="408" fill="rgb(255, 242, 196)">⣀</text>
+<text x="1038" y="408" fill="rgb(132, 102, 50)">⠙</text>
+<text x="1050" y="408" fill="rgb(255, 242, 196)">⠲</text>
+<text x="1062" y="408" fill="rgb(255, 242, 196)">⢤</text>
+<text x="1074" y="408" fill="rgb(255, 242, 196)">⣄</text>
+<text x="1098" y="408" fill="rgb(255, 211, 69)">⠉</text>
+<text x="1110" y="408" fill="rgb(255, 242, 196)">⠗</text>
+<text x="1122" y="408" fill="rgb(255, 242, 196)">⠶</text>
+<text x="1134" y="408" fill="rgb(255, 211, 69)">⣸</text>
+<text x="1146" y="408" fill="rgb(166, 133, 55)">⣸</text>
+<text x="1158" y="408" fill="rgb(166, 133, 55)">⣷</text>
+<text x="1170" y="408" fill="rgb(166, 133, 55)">⣷</text>
+<text x="1182" y="408" fill="rgb(196, 159, 60)">⣷</text>
+<text x="1194" y="408" fill="rgb(225, 185, 64)">⣯</text>
+<text x="1206" y="408" fill="rgb(132, 102, 50)">⢽</text>
+<text x="1218" y="408" fill="rgb(173, 138, 56)">⣟</text>
+<text x="1230" y="408" fill="rgb(132, 102, 50)">⡗</text>
+<text x="1242" y="408" fill="rgb(132, 102, 50)">⠭</text>
+<text x="1254" y="408" fill="rgb(132, 102, 50)">⠭</text>
+<text x="1266" y="408" fill="rgb(132, 102, 50)">⢭</text>
+<text x="1278" y="408" fill="rgb(132, 102, 50)">⣲</text>
+<text x="1290" y="408" fill="rgb(132, 102, 50)">⣞</text>
+<text x="1302" y="408" fill="rgb(132, 102, 50)">⠓</text>
+<text x="1314" y="408" fill="rgb(78, 67, 45)">⡆</text>
+<text x="1326" y="408" fill="rgb(105, 84, 48)">⣇</text>
+<text x="1338" y="408" fill="rgb(132, 102, 50)">⣿</text>
+<text x="306" y="432" fill="rgb(132, 102, 50)">⣿</text>
+<text x="318" y="432" fill="rgb(173, 138, 56)">⣷</text>
+<text x="330" y="432" fill="rgb(214, 175, 63)">⣧</text>
+<text x="342" y="432" fill="rgb(105, 84, 48)">⡇</text>
+<text x="354" y="432" fill="rgb(132, 102, 50)">⡤</text>
+<text x="366" y="432" fill="rgb(132, 102, 50)">⠟</text>
+<text x="378" y="432" fill="rgb(132, 102, 50)">⢓</text>
+<text x="390" y="432" fill="rgb(132, 102, 50)">⣯</text>
+<text x="402" y="432" fill="rgb(132, 102, 50)">⣩</text>
+<text x="414" y="432" fill="rgb(132, 102, 50)">⡷</text>
+<text x="426" y="432" fill="rgb(105, 84, 48)">⡗</text>
+<text x="438" y="432" fill="rgb(132, 102, 50)">⣊</text>
+<text x="450" y="432" fill="rgb(132, 102, 50)">⣩</text>
+<text x="462" y="432" fill="rgb(255, 211, 69)">⠽</text>
+<text x="474" y="432" fill="rgb(166, 133, 55)">⠛</text>
+<text x="486" y="432" fill="rgb(196, 159, 60)">⣻</text>
+<text x="498" y="432" fill="rgb(166, 133, 55)">⡿</text>
+<text x="510" y="432" fill="rgb(255, 219, 101)">⣿</text>
+<text x="522" y="432" fill="rgb(255, 242, 196)">⣷</text>
+<text x="534" y="432" fill="rgb(255, 242, 196)">⣧</text>
+<text x="546" y="432" fill="rgb(255, 211, 69)">⣤</text>
+<text x="558" y="432" fill="rgb(210, 172, 62)">⣤</text>
+<text x="570" y="432" fill="rgb(255, 242, 196)">⣉</text>
+<text x="582" y="432" fill="rgb(255, 242, 196)">⣙</text>
+<text x="594" y="432" fill="rgb(132, 102, 50)">⣲</text>
+<text x="606" y="432" fill="rgb(132, 102, 50)">⢄</text>
+<text x="618" y="432" fill="rgb(132, 102, 50)">⡀</text>
+<text x="642" y="432" fill="rgb(132, 102, 50)">⠉</text>
+<text x="654" y="432" fill="rgb(132, 102, 50)">⠲</text>
+<text x="666" y="432" fill="rgb(132, 102, 50)">⠤</text>
+<text x="678" y="432" fill="rgb(132, 102, 50)">⣀</text>
+<text x="702" y="432" fill="rgb(132, 102, 50)">⠉</text>
+<text x="714" y="432" fill="rgb(132, 102, 50)">⠓</text>
+<text x="726" y="432" fill="rgb(255, 242, 196)">⢤</text>
+<text x="738" y="432" fill="rgb(255, 242, 196)">⣀</text>
+<text x="750" y="432" fill="rgb(255, 242, 196)">⡀</text>
+<text x="762" y="432" fill="rgb(132, 102, 50)">⠈</text>
+<text x="774" y="432" fill="rgb(132, 102, 50)">⠓</text>
+<text x="786" y="432" fill="rgb(255, 242, 196)">⠯</text>
+<text x="798" y="432" fill="rgb(255, 242, 196)">⣷</text>
+<text x="810" y="432" fill="rgb(255, 242, 196)">⡒</text>
+<text x="822" y="432" fill="rgb(255, 242, 196)">⠚</text>
+<text x="834" y="432" fill="rgb(255, 242, 196)">⠻</text>
+<text x="846" y="432" fill="rgb(255, 242, 196)">⠻</text>
+<text x="858" y="432" fill="rgb(255, 242, 196)">⢇</text>
+<text x="870" y="432" fill="rgb(255, 211, 69)">⡀</text>
+<text x="894" y="432" fill="rgb(255, 242, 196)">⠛</text>
+<text x="906" y="432" fill="rgb(255, 242, 196)">⠒</text>
+<text x="918" y="432" fill="rgb(132, 102, 50)">⢤</text>
+<text x="930" y="432" fill="rgb(132, 102, 50)">⣀</text>
+<text x="942" y="432" fill="rgb(255, 242, 196)">⠈</text>
+<text x="954" y="432" fill="rgb(255, 242, 196)">⠉</text>
+<text x="966" y="432" fill="rgb(255, 242, 196)">⠓</text>
+<text x="978" y="432" fill="rgb(132, 102, 50)">⠤</text>
+<text x="990" y="432" fill="rgb(132, 102, 50)">⣀</text>
+<text x="1014" y="432" fill="rgb(132, 102, 50)">⠉</text>
+<text x="1026" y="432" fill="rgb(132, 102, 50)">⠑</text>
+<text x="1038" y="432" fill="rgb(132, 102, 50)">⢢</text>
+<text x="1050" y="432" fill="rgb(132, 102, 50)">⣄</text>
+<text x="1062" y="432" fill="rgb(132, 102, 50)">⣀</text>
+<text x="1074" y="432" fill="rgb(255, 242, 196)">⣨</text>
+<text x="1086" y="432" fill="rgb(214, 195, 147)">⣵</text>
+<text x="1098" y="432" fill="rgb(255, 242, 196)">⣦</text>
+<text x="1110" y="432" fill="rgb(196, 169, 102)">⣶</text>
+<text x="1122" y="432" fill="rgb(210, 188, 126)">⣿</text>
+<text x="1134" y="432" fill="rgb(255, 232, 154)">⡿</text>
+<text x="1146" y="432" fill="rgb(255, 226, 132)">⣿</text>
+<text x="1158" y="432" fill="rgb(255, 221, 111)">⡿</text>
+<text x="1170" y="432" fill="rgb(225, 185, 64)">⠿</text>
+<text x="1182" y="432" fill="rgb(194, 156, 60)">⢭</text>
+<text x="1194" y="432" fill="rgb(132, 102, 50)">⣉</text>
+<text x="1206" y="432" fill="rgb(132, 102, 50)">⡒</text>
+<text x="1218" y="432" fill="rgb(114, 90, 48)">⡷</text>
+<text x="1230" y="432" fill="rgb(132, 102, 50)">⣯</text>
+<text x="1242" y="432" fill="rgb(132, 102, 50)">⣭</text>
+<text x="1254" y="432" fill="rgb(132, 102, 50)">⣕</text>
+<text x="1266" y="432" fill="rgb(132, 102, 50)">⠛</text>
+<text x="1278" y="432" fill="rgb(132, 102, 50)">⠦</text>
+<text x="1290" y="432" fill="rgb(78, 67, 45)">⡄</text>
+<text x="1302" y="432" fill="rgb(214, 175, 63)">⣧</text>
+<text x="1314" y="432" fill="rgb(173, 138, 56)">⣷</text>
+<text x="1326" y="432" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1338" y="432" fill="rgb(132, 102, 50)">⡇</text>
+<text x="306" y="456" fill="rgb(132, 102, 50)">⢿</text>
+<text x="318" y="456" fill="rgb(132, 102, 50)">⣿</text>
+<text x="330" y="456" fill="rgb(132, 102, 50)">⣿</text>
+<text x="342" y="456" fill="rgb(163, 129, 55)">⣿</text>
+<text x="354" y="456" fill="rgb(173, 138, 56)">⣷</text>
+<text x="366" y="456" fill="rgb(194, 156, 60)">⣤</text>
+<text x="378" y="456" fill="rgb(166, 139, 57)">⣇</text>
+<text x="390" y="456" fill="rgb(255, 211, 69)">⡀</text>
+<text x="402" y="456" fill="rgb(132, 102, 50)">⡴</text>
+<text x="414" y="456" fill="rgb(132, 102, 50)">⠛</text>
+<text x="426" y="456" fill="rgb(132, 102, 50)">⠙</text>
+<text x="438" y="456" fill="rgb(132, 102, 50)">⣓</text>
+<text x="450" y="456" fill="rgb(132, 102, 50)">⠦</text>
+<text x="462" y="456" fill="rgb(132, 102, 50)">⠶</text>
+<text x="474" y="456" fill="rgb(132, 102, 50)">⣉</text>
+<text x="486" y="456" fill="rgb(255, 242, 196)">⣁</text>
+<text x="498" y="456" fill="rgb(255, 242, 196)">⠴</text>
+<text x="510" y="456" fill="rgb(255, 242, 196)">⠒</text>
+<text x="522" y="456" fill="rgb(255, 242, 196)">⠉</text>
+<text x="534" y="456" fill="rgb(255, 211, 69)">⣉</text>
+<text x="546" y="456" fill="rgb(166, 133, 55)">⠝</text>
+<text x="558" y="456" fill="rgb(255, 211, 69)">⠛</text>
+<text x="570" y="456" fill="rgb(255, 232, 154)">⢟</text>
+<text x="582" y="456" fill="rgb(255, 232, 154)">⡿</text>
+<text x="594" y="456" fill="rgb(255, 211, 69)">⣺</text>
+<text x="606" y="456" fill="rgb(166, 133, 55)">⠿</text>
+<text x="618" y="456" fill="rgb(196, 169, 102)">⢿</text>
+<text x="630" y="456" fill="rgb(225, 206, 149)">⠿</text>
+<text x="642" y="456" fill="rgb(225, 195, 107)">⢿</text>
+<text x="654" y="456" fill="rgb(143, 112, 52)">⣶</text>
+<text x="666" y="456" fill="rgb(149, 118, 52)">⣖</text>
+<text x="678" y="456" fill="rgb(225, 206, 149)">⣛</text>
+<text x="690" y="456" fill="rgb(225, 206, 149)">⣛</text>
+<text x="702" y="456" fill="rgb(149, 118, 52)">⣲</text>
+<text x="714" y="456" fill="rgb(143, 112, 52)">⣶</text>
+<text x="726" y="456" fill="rgb(132, 102, 50)">⡤</text>
+<text x="738" y="456" fill="rgb(132, 102, 50)">⢬</text>
+<text x="750" y="456" fill="rgb(132, 102, 50)">⠭</text>
+<text x="762" y="456" fill="rgb(132, 102, 50)">⠶</text>
+<text x="774" y="456" fill="rgb(132, 102, 50)">⢤</text>
+<text x="786" y="456" fill="rgb(132, 102, 50)">⡤</text>
+<text x="798" y="456" fill="rgb(255, 242, 196)">⣤</text>
+<text x="810" y="456" fill="rgb(214, 195, 147)">⣭</text>
+<text x="822" y="456" fill="rgb(214, 195, 147)">⣶</text>
+<text x="834" y="456" fill="rgb(255, 242, 196)">⣤</text>
+<text x="846" y="456" fill="rgb(194, 172, 123)">⣤</text>
+<text x="858" y="456" fill="rgb(255, 242, 196)">⣤</text>
+<text x="870" y="456" fill="rgb(255, 242, 196)">⠭</text>
+<text x="882" y="456" fill="rgb(255, 242, 196)">⠵</text>
+<text x="894" y="456" fill="rgb(255, 211, 69)">⢦</text>
+<text x="906" y="456" fill="rgb(255, 242, 196)">⠤</text>
+<text x="918" y="456" fill="rgb(255, 242, 196)">⣴</text>
+<text x="930" y="456" fill="rgb(255, 242, 196)">⣾</text>
+<text x="942" y="456" fill="rgb(210, 188, 126)">⣓</text>
+<text x="954" y="456" fill="rgb(210, 188, 126)">⣒</text>
+<text x="966" y="456" fill="rgb(255, 242, 196)">⣒</text>
+<text x="978" y="456" fill="rgb(225, 206, 149)">⣶</text>
+<text x="990" y="456" fill="rgb(255, 232, 154)">⣾</text>
+<text x="1002" y="456" fill="rgb(210, 188, 126)">⠯</text>
+<text x="1014" y="456" fill="rgb(225, 206, 149)">⢿</text>
+<text x="1026" y="456" fill="rgb(225, 206, 149)">⠿</text>
+<text x="1038" y="456" fill="rgb(255, 232, 154)">⠿</text>
+<text x="1050" y="456" fill="rgb(255, 242, 196)">⠻</text>
+<text x="1062" y="456" fill="rgb(196, 169, 102)">⣛</text>
+<text x="1074" y="456" fill="rgb(210, 172, 62)">⠛</text>
+<text x="1086" y="456" fill="rgb(149, 118, 52)">⠛</text>
+<text x="1098" y="456" fill="rgb(210, 172, 62)">⢍</text>
+<text x="1110" y="456" fill="rgb(255, 242, 196)">⡉</text>
+<text x="1122" y="456" fill="rgb(255, 242, 196)">⠑</text>
+<text x="1134" y="456" fill="rgb(255, 242, 196)">⠲</text>
+<text x="1146" y="456" fill="rgb(255, 242, 196)">⢄</text>
+<text x="1158" y="456" fill="rgb(194, 172, 123)">⣉</text>
+<text x="1170" y="456" fill="rgb(132, 102, 50)">⡱</text>
+<text x="1182" y="456" fill="rgb(132, 102, 50)">⠦</text>
+<text x="1194" y="456" fill="rgb(132, 102, 50)">⢖</text>
+<text x="1206" y="456" fill="rgb(132, 102, 50)">⡛</text>
+<text x="1218" y="456" fill="rgb(132, 102, 50)">⠙</text>
+<text x="1230" y="456" fill="rgb(132, 102, 50)">⠳</text>
+<text x="1242" y="456" fill="rgb(78, 67, 45)">⡄</text>
+<text x="1254" y="456" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1266" y="456" fill="rgb(114, 90, 48)">⣧</text>
+<text x="1278" y="456" fill="rgb(255, 211, 69)">⣴</text>
+<text x="1290" y="456" fill="rgb(163, 129, 55)">⣿</text>
+<text x="1302" y="456" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1314" y="456" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1326" y="456" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1338" y="456" fill="rgb(132, 102, 50)">⠇</text>
+<text x="258" y="480" fill="rgb(78, 67, 45)">⡄</text>
+<text x="318" y="480" fill="rgb(132, 102, 50)">⠘</text>
+<text x="330" y="480" fill="rgb(132, 102, 50)">⡟</text>
+<text x="342" y="480" fill="rgb(132, 102, 50)">⡿</text>
+<text x="354" y="480" fill="rgb(132, 102, 50)">⣿</text>
+<text x="366" y="480" fill="rgb(132, 102, 50)">⣿</text>
+<text x="378" y="480" fill="rgb(132, 102, 50)">⣿</text>
+<text x="390" y="480" fill="rgb(163, 129, 55)">⣿</text>
+<text x="402" y="480" fill="rgb(194, 156, 60)">⣿</text>
+<text x="414" y="480" fill="rgb(194, 156, 60)">⣖</text>
+<text x="426" y="480" fill="rgb(155, 127, 55)">⣼</text>
+<text x="438" y="480" fill="rgb(255, 211, 69)">⣤</text>
+<text x="450" y="480" fill="rgb(255, 211, 69)">⣀</text>
+<text x="462" y="480" fill="rgb(166, 139, 57)">⣰</text>
+<text x="474" y="480" fill="rgb(255, 242, 196)">⠋</text>
+<text x="498" y="480" fill="rgb(132, 102, 50)">⢩</text>
+<text x="510" y="480" fill="rgb(132, 102, 50)">⠝</text>
+<text x="522" y="480" fill="rgb(132, 102, 50)">⠛</text>
+<text x="534" y="480" fill="rgb(132, 102, 50)">⠒</text>
+<text x="546" y="480" fill="rgb(132, 102, 50)">⣲</text>
+<text x="558" y="480" fill="rgb(132, 102, 50)">⠴</text>
+<text x="570" y="480" fill="rgb(132, 102, 50)">⠯</text>
+<text x="582" y="480" fill="rgb(132, 102, 50)">⠤</text>
+<text x="594" y="480" fill="rgb(194, 156, 60)">⣨</text>
+<text x="606" y="480" fill="rgb(214, 175, 63)">⣟</text>
+<text x="618" y="480" fill="rgb(255, 211, 69)">⣳</text>
+<text x="630" y="480" fill="rgb(255, 226, 132)">⣤</text>
+<text x="642" y="480" fill="rgb(255, 242, 196)">⡤</text>
+<text x="654" y="480" fill="rgb(255, 242, 196)">⠮</text>
+<text x="666" y="480" fill="rgb(255, 242, 196)">⠛</text>
+<text x="678" y="480" fill="rgb(132, 102, 50)">⠒</text>
+<text x="690" y="480" fill="rgb(255, 242, 196)">⡶</text>
+<text x="702" y="480" fill="rgb(255, 242, 196)">⠓</text>
+<text x="714" y="480" fill="rgb(255, 242, 196)">⠚</text>
+<text x="726" y="480" fill="rgb(210, 188, 126)">⢋</text>
+<text x="738" y="480" fill="rgb(194, 172, 123)">⠏</text>
+<text x="750" y="480" fill="rgb(255, 242, 196)">⠉</text>
+<text x="762" y="480" fill="rgb(255, 242, 196)">⠉</text>
+<text x="774" y="480" fill="rgb(255, 242, 196)">⢹</text>
+<text x="786" y="480" fill="rgb(255, 242, 196)">⠉</text>
+<text x="798" y="480" fill="rgb(255, 242, 196)">⠉</text>
+<text x="810" y="480" fill="rgb(166, 133, 55)">⠉</text>
+<text x="822" y="480" fill="rgb(255, 242, 196)">⡏</text>
+<text x="834" y="480" fill="rgb(166, 133, 55)">⠉</text>
+<text x="846" y="480" fill="rgb(166, 133, 55)">⠉</text>
+<text x="858" y="480" fill="rgb(149, 118, 52)">⢹</text>
+<text x="870" y="480" fill="rgb(166, 133, 55)">⠉</text>
+<text x="882" y="480" fill="rgb(166, 133, 55)">⠉</text>
+<text x="894" y="480" fill="rgb(166, 133, 55)">⠉</text>
+<text x="906" y="480" fill="rgb(149, 118, 52)">⢏</text>
+<text x="918" y="480" fill="rgb(166, 133, 55)">⠉</text>
+<text x="942" y="480" fill="rgb(132, 102, 50)">⠱</text>
+<text x="954" y="480" fill="rgb(132, 102, 50)">⡄</text>
+<text x="978" y="480" fill="rgb(132, 102, 50)">⠈</text>
+<text x="990" y="480" fill="rgb(132, 102, 50)">⠢</text>
+<text x="1002" y="480" fill="rgb(132, 102, 50)">⣀</text>
+<text x="1014" y="480" fill="rgb(132, 102, 50)">⣀</text>
+<text x="1026" y="480" fill="rgb(132, 102, 50)">⣑</text>
+<text x="1038" y="480" fill="rgb(132, 102, 50)">⣦</text>
+<text x="1050" y="480" fill="rgb(132, 102, 50)">⡠</text>
+<text x="1062" y="480" fill="rgb(132, 102, 50)">⠬</text>
+<text x="1074" y="480" fill="rgb(132, 102, 50)">⠷</text>
+<text x="1086" y="480" fill="rgb(132, 102, 50)">⢔</text>
+<text x="1098" y="480" fill="rgb(132, 102, 50)">⡒</text>
+<text x="1110" y="480" fill="rgb(132, 102, 50)">⠚</text>
+<text x="1122" y="480" fill="rgb(132, 102, 50)">⠛</text>
+<text x="1134" y="480" fill="rgb(132, 102, 50)">⢭</text>
+<text x="1146" y="480" fill="rgb(132, 102, 50)">⠁</text>
+<text x="1158" y="480" fill="rgb(255, 242, 196)">⠈</text>
+<text x="1170" y="480" fill="rgb(255, 242, 196)">⢳</text>
+<text x="1182" y="480" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1194" y="480" fill="rgb(255, 211, 69)">⣠</text>
+<text x="1206" y="480" fill="rgb(114, 90, 48)">⣼</text>
+<text x="1218" y="480" fill="rgb(255, 211, 69)">⣔</text>
+<text x="1230" y="480" fill="rgb(214, 175, 63)">⣾</text>
+<text x="1242" y="480" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1254" y="480" fill="rgb(163, 129, 55)">⣿</text>
+<text x="1266" y="480" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1278" y="480" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1290" y="480" fill="rgb(132, 102, 50)">⡿</text>
+<text x="1302" y="480" fill="rgb(132, 102, 50)">⡟</text>
+<text x="1314" y="480" fill="rgb(132, 102, 50)">⡟</text>
+<text x="1386" y="480" fill="rgb(78, 67, 45)">⡄</text>
+<text x="258" y="504" fill="rgb(78, 67, 45)">⠙</text>
+<text x="270" y="504" fill="rgb(78, 67, 45)">⢦</text>
+<text x="282" y="504" fill="rgb(78, 67, 45)">⡀</text>
+<text x="342" y="504" fill="rgb(132, 102, 50)">⠉</text>
+<text x="354" y="504" fill="rgb(132, 102, 50)">⠸</text>
+<text x="366" y="504" fill="rgb(132, 102, 50)">⠙</text>
+<text x="378" y="504" fill="rgb(132, 102, 50)">⡯</text>
+<text x="390" y="504" fill="rgb(132, 102, 50)">⢿</text>
+<text x="402" y="504" fill="rgb(132, 102, 50)">⣷</text>
+<text x="414" y="504" fill="rgb(132, 102, 50)">⢿</text>
+<text x="426" y="504" fill="rgb(132, 102, 50)">⣽</text>
+<text x="438" y="504" fill="rgb(132, 102, 50)">⢿</text>
+<text x="450" y="504" fill="rgb(132, 102, 50)">⣵</text>
+<text x="462" y="504" fill="rgb(132, 102, 50)">⢾</text>
+<text x="474" y="504" fill="rgb(214, 175, 63)">⣫</text>
+<text x="486" y="504" fill="rgb(173, 138, 56)">⣵</text>
+<text x="498" y="504" fill="rgb(173, 138, 56)">⣾</text>
+<text x="510" y="504" fill="rgb(255, 211, 69)">⣲</text>
+<text x="522" y="504" fill="rgb(194, 156, 60)">⣤</text>
+<text x="534" y="504" fill="rgb(155, 127, 55)">⣼</text>
+<text x="546" y="504" fill="rgb(255, 211, 69)">⢥</text>
+<text x="558" y="504" fill="rgb(255, 211, 69)">⣀</text>
+<text x="570" y="504" fill="rgb(255, 211, 69)">⣀</text>
+<text x="582" y="504" fill="rgb(132, 102, 50)">⣖</text>
+<text x="594" y="504" fill="rgb(132, 102, 50)">⠁</text>
+<text x="630" y="504" fill="rgb(132, 102, 50)">⡔</text>
+<text x="642" y="504" fill="rgb(132, 102, 50)">⠉</text>
+<text x="654" y="504" fill="rgb(132, 102, 50)">⠉</text>
+<text x="666" y="504" fill="rgb(132, 102, 50)">⠉</text>
+<text x="678" y="504" fill="rgb(132, 102, 50)">⡝</text>
+<text x="690" y="504" fill="rgb(132, 102, 50)">⠉</text>
+<text x="702" y="504" fill="rgb(132, 102, 50)">⠉</text>
+<text x="714" y="504" fill="rgb(132, 102, 50)">⠓</text>
+<text x="726" y="504" fill="rgb(132, 102, 50)">⡞</text>
+<text x="738" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="750" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="762" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="774" y="504" fill="rgb(132, 102, 50)">⡗</text>
+<text x="786" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="798" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="810" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="822" y="504" fill="rgb(255, 242, 196)">⡗</text>
+<text x="834" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="846" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="858" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="870" y="504" fill="rgb(132, 102, 50)">⡗</text>
+<text x="882" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="894" y="504" fill="rgb(132, 102, 50)">⠒</text>
+<text x="906" y="504" fill="rgb(132, 102, 50)">⠚</text>
+<text x="918" y="504" fill="rgb(132, 102, 50)">⡖</text>
+<text x="930" y="504" fill="rgb(132, 102, 50)">⠋</text>
+<text x="942" y="504" fill="rgb(132, 102, 50)">⠉</text>
+<text x="954" y="504" fill="rgb(132, 102, 50)">⠙</text>
+<text x="966" y="504" fill="rgb(132, 102, 50)">⡍</text>
+<text x="978" y="504" fill="rgb(132, 102, 50)">⠉</text>
+<text x="990" y="504" fill="rgb(132, 102, 50)">⠉</text>
+<text x="1002" y="504" fill="rgb(132, 102, 50)">⠑</text>
+<text x="1014" y="504" fill="rgb(78, 67, 45)">⡄</text>
+<text x="1050" y="504" fill="rgb(132, 102, 50)">⢑</text>
+<text x="1062" y="504" fill="rgb(166, 139, 57)">⣆</text>
+<text x="1074" y="504" fill="rgb(255, 211, 69)">⣀</text>
+<text x="1086" y="504" fill="rgb(255, 211, 69)">⣠</text>
+<text x="1098" y="504" fill="rgb(155, 127, 55)">⢽</text>
+<text x="1110" y="504" fill="rgb(255, 211, 69)">⣤</text>
+<text x="1122" y="504" fill="rgb(255, 211, 69)">⣴</text>
+<text x="1134" y="504" fill="rgb(155, 127, 55)">⣺</text>
+<text x="1146" y="504" fill="rgb(173, 138, 56)">⣶</text>
+<text x="1158" y="504" fill="rgb(214, 175, 63)">⣭</text>
+<text x="1170" y="504" fill="rgb(173, 138, 56)">⣻</text>
+<text x="1182" y="504" fill="rgb(132, 102, 50)">⢶</text>
+<text x="1194" y="504" fill="rgb(132, 102, 50)">⣽</text>
+<text x="1206" y="504" fill="rgb(132, 102, 50)">⢿</text>
+<text x="1218" y="504" fill="rgb(132, 102, 50)">⣽</text>
+<text x="1230" y="504" fill="rgb(132, 102, 50)">⢷</text>
+<text x="1242" y="504" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1254" y="504" fill="rgb(132, 102, 50)">⠯</text>
+<text x="1266" y="504" fill="rgb(132, 102, 50)">⡟</text>
+<text x="1278" y="504" fill="rgb(132, 102, 50)">⠹</text>
+<text x="1290" y="504" fill="rgb(132, 102, 50)">⠈</text>
+<text x="1302" y="504" fill="rgb(132, 102, 50)">⠁</text>
+<text x="1362" y="504" fill="rgb(78, 67, 45)">⣠</text>
+<text x="1374" y="504" fill="rgb(78, 67, 45)">⠞</text>
+<text x="1386" y="504" fill="rgb(78, 67, 45)">⠁</text>
+<text x="282" y="528" fill="rgb(78, 67, 45)">⠙</text>
+<text x="294" y="528" fill="rgb(78, 67, 45)">⠢</text>
+<text x="306" y="528" fill="rgb(78, 67, 45)">⣄</text>
+<text x="390" y="528" fill="rgb(132, 102, 50)">⠘</text>
+<text x="402" y="528" fill="rgb(132, 102, 50)">⠈</text>
+<text x="414" y="528" fill="rgb(132, 102, 50)">⠹</text>
+<text x="426" y="528" fill="rgb(132, 102, 50)">⠛</text>
+<text x="438" y="528" fill="rgb(132, 102, 50)">⢻</text>
+<text x="450" y="528" fill="rgb(132, 102, 50)">⠵</text>
+<text x="462" y="528" fill="rgb(132, 102, 50)">⢿</text>
+<text x="474" y="528" fill="rgb(132, 102, 50)">⣫</text>
+<text x="486" y="528" fill="rgb(132, 102, 50)">⡾</text>
+<text x="498" y="528" fill="rgb(132, 102, 50)">⣿</text>
+<text x="510" y="528" fill="rgb(132, 102, 50)">⣯</text>
+<text x="522" y="528" fill="rgb(132, 102, 50)">⣿</text>
+<text x="534" y="528" fill="rgb(132, 102, 50)">⢿</text>
+<text x="546" y="528" fill="rgb(132, 102, 50)">⣛</text>
+<text x="558" y="528" fill="rgb(132, 102, 50)">⣯</text>
+<text x="570" y="528" fill="rgb(132, 102, 50)">⣷</text>
+<text x="582" y="528" fill="rgb(132, 102, 50)">⣿</text>
+<text x="594" y="528" fill="rgb(214, 175, 63)">⢟</text>
+<text x="606" y="528" fill="rgb(214, 175, 63)">⣛</text>
+<text x="618" y="528" fill="rgb(173, 138, 56)">⣽</text>
+<text x="630" y="528" fill="rgb(173, 138, 56)">⣯</text>
+<text x="642" y="528" fill="rgb(255, 211, 69)">⣷</text>
+<text x="654" y="528" fill="rgb(194, 156, 60)">⢶</text>
+<text x="666" y="528" fill="rgb(255, 211, 69)">⠶</text>
+<text x="678" y="528" fill="rgb(155, 127, 55)">⣗</text>
+<text x="690" y="528" fill="rgb(173, 138, 56)">⣶</text>
+<text x="702" y="528" fill="rgb(255, 211, 69)">⣒</text>
+<text x="714" y="528" fill="rgb(255, 211, 69)">⣦</text>
+<text x="726" y="528" fill="rgb(114, 90, 48)">⣧</text>
+<text x="738" y="528" fill="rgb(255, 211, 69)">⣤</text>
+<text x="750" y="528" fill="rgb(255, 211, 69)">⣤</text>
+<text x="762" y="528" fill="rgb(194, 156, 60)">⣤</text>
+<text x="774" y="528" fill="rgb(155, 127, 55)">⣧</text>
+<text x="786" y="528" fill="rgb(255, 211, 69)">⣤</text>
+<text x="798" y="528" fill="rgb(194, 156, 60)">⣤</text>
+<text x="810" y="528" fill="rgb(255, 211, 69)">⣤</text>
+<text x="822" y="528" fill="rgb(155, 127, 55)">⣧</text>
+<text x="834" y="528" fill="rgb(194, 156, 60)">⣤</text>
+<text x="846" y="528" fill="rgb(255, 211, 69)">⣤</text>
+<text x="858" y="528" fill="rgb(255, 211, 69)">⣤</text>
+<text x="870" y="528" fill="rgb(114, 90, 48)">⣧</text>
+<text x="882" y="528" fill="rgb(255, 211, 69)">⣤</text>
+<text x="894" y="528" fill="rgb(255, 211, 69)">⣤</text>
+<text x="906" y="528" fill="rgb(194, 156, 60)">⣤</text>
+<text x="918" y="528" fill="rgb(155, 127, 55)">⣧</text>
+<text x="930" y="528" fill="rgb(255, 211, 69)">⣖</text>
+<text x="942" y="528" fill="rgb(255, 211, 69)">⣲</text>
+<text x="954" y="528" fill="rgb(194, 156, 60)">⣖</text>
+<text x="966" y="528" fill="rgb(155, 127, 55)">⡷</text>
+<text x="978" y="528" fill="rgb(194, 156, 60)">⢶</text>
+<text x="990" y="528" fill="rgb(255, 211, 69)">⢶</text>
+<text x="1002" y="528" fill="rgb(255, 211, 69)">⣯</text>
+<text x="1014" y="528" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1026" y="528" fill="rgb(214, 175, 63)">⣝</text>
+<text x="1038" y="528" fill="rgb(214, 175, 63)">⣛</text>
+<text x="1050" y="528" fill="rgb(173, 138, 56)">⢿</text>
+<text x="1062" y="528" fill="rgb(132, 102, 50)">⣷</text>
+<text x="1074" y="528" fill="rgb(132, 102, 50)">⣯</text>
+<text x="1086" y="528" fill="rgb(132, 102, 50)">⣟</text>
+<text x="1098" y="528" fill="rgb(132, 102, 50)">⣻</text>
+<text x="1110" y="528" fill="rgb(132, 102, 50)">⢿</text>
+<text x="1122" y="528" fill="rgb(132, 102, 50)">⣯</text>
+<text x="1134" y="528" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1146" y="528" fill="rgb(132, 102, 50)">⡿</text>
+<text x="1158" y="528" fill="rgb(132, 102, 50)">⣮</text>
+<text x="1170" y="528" fill="rgb(132, 102, 50)">⣻</text>
+<text x="1182" y="528" fill="rgb(132, 102, 50)">⠷</text>
+<text x="1194" y="528" fill="rgb(132, 102, 50)">⢽</text>
+<text x="1206" y="528" fill="rgb(132, 102, 50)">⠛</text>
+<text x="1218" y="528" fill="rgb(132, 102, 50)">⠻</text>
+<text x="1230" y="528" fill="rgb(132, 102, 50)">⠉</text>
+<text x="1242" y="528" fill="rgb(132, 102, 50)">⠘</text>
+<text x="1326" y="528" fill="rgb(78, 67, 45)">⣀</text>
+<text x="1338" y="528" fill="rgb(78, 67, 45)">⡤</text>
+<text x="1350" y="528" fill="rgb(78, 67, 45)">⠚</text>
+<text x="1362" y="528" fill="rgb(78, 67, 45)">⠁</text>
+<text x="318" y="552" fill="rgb(78, 67, 45)">⠉</text>
+<text x="330" y="552" fill="rgb(78, 67, 45)">⠓</text>
+<text x="342" y="552" fill="rgb(78, 67, 45)">⠦</text>
+<text x="354" y="552" fill="rgb(78, 67, 45)">⣄</text>
+<text x="366" y="552" fill="rgb(78, 67, 45)">⣀</text>
+<text x="462" y="552" fill="rgb(132, 102, 50)">⠘</text>
+<text x="486" y="552" fill="rgb(132, 102, 50)">⠉</text>
+<text x="498" y="552" fill="rgb(132, 102, 50)">⠏</text>
+<text x="510" y="552" fill="rgb(132, 102, 50)">⠙</text>
+<text x="522" y="552" fill="rgb(132, 102, 50)">⢺</text>
+<text x="534" y="552" fill="rgb(132, 102, 50)">⠛</text>
+<text x="546" y="552" fill="rgb(132, 102, 50)">⠯</text>
+<text x="558" y="552" fill="rgb(132, 102, 50)">⡷</text>
+<text x="570" y="552" fill="rgb(132, 102, 50)">⠾</text>
+<text x="582" y="552" fill="rgb(132, 102, 50)">⢿</text>
+<text x="594" y="552" fill="rgb(132, 102, 50)">⣛</text>
+<text x="606" y="552" fill="rgb(132, 102, 50)">⣭</text>
+<text x="618" y="552" fill="rgb(132, 102, 50)">⣽</text>
+<text x="630" y="552" fill="rgb(114, 90, 48)">⡷</text>
+<text x="642" y="552" fill="rgb(132, 102, 50)">⠾</text>
+<text x="654" y="552" fill="rgb(132, 102, 50)">⣿</text>
+<text x="666" y="552" fill="rgb(132, 102, 50)">⣛</text>
+<text x="678" y="552" fill="rgb(132, 102, 50)">⣟</text>
+<text x="690" y="552" fill="rgb(132, 102, 50)">⣽</text>
+<text x="702" y="552" fill="rgb(132, 102, 50)">⣭</text>
+<text x="714" y="552" fill="rgb(132, 102, 50)">⣭</text>
+<text x="726" y="552" fill="rgb(132, 102, 50)">⣿</text>
+<text x="738" y="552" fill="rgb(132, 102, 50)">⡶</text>
+<text x="750" y="552" fill="rgb(132, 102, 50)">⠶</text>
+<text x="762" y="552" fill="rgb(132, 102, 50)">⢾</text>
+<text x="774" y="552" fill="rgb(114, 90, 48)">⡷</text>
+<text x="786" y="552" fill="rgb(132, 102, 50)">⠶</text>
+<text x="798" y="552" fill="rgb(132, 102, 50)">⢾</text>
+<text x="810" y="552" fill="rgb(132, 102, 50)">⠶</text>
+<text x="822" y="552" fill="rgb(114, 90, 48)">⡷</text>
+<text x="834" y="552" fill="rgb(132, 102, 50)">⢾</text>
+<text x="846" y="552" fill="rgb(132, 102, 50)">⠶</text>
+<text x="858" y="552" fill="rgb(132, 102, 50)">⠶</text>
+<text x="870" y="552" fill="rgb(132, 102, 50)">⣿</text>
+<text x="882" y="552" fill="rgb(132, 102, 50)">⠶</text>
+<text x="894" y="552" fill="rgb(132, 102, 50)">⠶</text>
+<text x="906" y="552" fill="rgb(132, 102, 50)">⣾</text>
+<text x="918" y="552" fill="rgb(132, 102, 50)">⣯</text>
+<text x="930" y="552" fill="rgb(132, 102, 50)">⣭</text>
+<text x="942" y="552" fill="rgb(132, 102, 50)">⣽</text>
+<text x="954" y="552" fill="rgb(132, 102, 50)">⣝</text>
+<text x="966" y="552" fill="rgb(132, 102, 50)">⣟</text>
+<text x="978" y="552" fill="rgb(132, 102, 50)">⣻</text>
+<text x="990" y="552" fill="rgb(132, 102, 50)">⡿</text>
+<text x="1002" y="552" fill="rgb(132, 102, 50)">⠶</text>
+<text x="1014" y="552" fill="rgb(132, 102, 50)">⣿</text>
+<text x="1026" y="552" fill="rgb(132, 102, 50)">⣭</text>
+<text x="1038" y="552" fill="rgb(132, 102, 50)">⣝</text>
+<text x="1050" y="552" fill="rgb(132, 102, 50)">⣻</text>
+<text x="1062" y="552" fill="rgb(132, 102, 50)">⠿</text>
+<text x="1074" y="552" fill="rgb(132, 102, 50)">⠶</text>
+<text x="1086" y="552" fill="rgb(132, 102, 50)">⡯</text>
+<text x="1098" y="552" fill="rgb(132, 102, 50)">⠟</text>
+<text x="1110" y="552" fill="rgb(132, 102, 50)">⢻</text>
+<text x="1122" y="552" fill="rgb(132, 102, 50)">⠚</text>
+<text x="1134" y="552" fill="rgb(132, 102, 50)">⠉</text>
+<text x="1146" y="552" fill="rgb(132, 102, 50)">⠏</text>
+<text x="1158" y="552" fill="rgb(132, 102, 50)">⠁</text>
+<text x="1170" y="552" fill="rgb(132, 102, 50)">⠘</text>
+<text x="1266" y="552" fill="rgb(78, 67, 45)">⢀</text>
+<text x="1278" y="552" fill="rgb(78, 67, 45)">⣀</text>
+<text x="1290" y="552" fill="rgb(78, 67, 45)">⡤</text>
+<text x="1302" y="552" fill="rgb(78, 67, 45)">⠖</text>
+<text x="1314" y="552" fill="rgb(78, 67, 45)">⠋</text>
+<text x="1326" y="552" fill="rgb(78, 67, 45)">⠁</text>
+<text x="366" y="576" fill="rgb(78, 67, 45)">⠈</text>
+<text x="378" y="576" fill="rgb(78, 67, 45)">⠉</text>
+<text x="390" y="576" fill="rgb(78, 67, 45)">⠓</text>
+<text x="402" y="576" fill="rgb(78, 67, 45)">⠲</text>
+<text x="414" y="576" fill="rgb(78, 67, 45)">⠤</text>
+<text x="426" y="576" fill="rgb(78, 67, 45)">⣄</text>
+<text x="438" y="576" fill="rgb(78, 67, 45)">⣀</text>
+<text x="450" y="576" fill="rgb(78, 67, 45)">⡀</text>
+<text x="558" y="576" fill="rgb(132, 102, 50)">⠁</text>
+<text x="582" y="576" fill="rgb(132, 102, 50)">⠈</text>
+<text x="594" y="576" fill="rgb(132, 102, 50)">⠁</text>
+<text x="618" y="576" fill="rgb(132, 102, 50)">⠘</text>
+<text x="630" y="576" fill="rgb(132, 102, 50)">⠉</text>
+<text x="642" y="576" fill="rgb(132, 102, 50)">⠉</text>
+<text x="654" y="576" fill="rgb(132, 102, 50)">⠹</text>
+<text x="666" y="576" fill="rgb(132, 102, 50)">⠉</text>
+<text x="678" y="576" fill="rgb(132, 102, 50)">⠉</text>
+<text x="690" y="576" fill="rgb(132, 102, 50)">⠹</text>
+<text x="702" y="576" fill="rgb(132, 102, 50)">⠒</text>
+<text x="714" y="576" fill="rgb(132, 102, 50)">⠒</text>
+<text x="726" y="576" fill="rgb(132, 102, 50)">⢻</text>
+<text x="738" y="576" fill="rgb(132, 102, 50)">⠚</text>
+<text x="750" y="576" fill="rgb(132, 102, 50)">⠛</text>
+<text x="762" y="576" fill="rgb(132, 102, 50)">⢻</text>
+<text x="774" y="576" fill="rgb(132, 102, 50)">⠛</text>
+<text x="786" y="576" fill="rgb(132, 102, 50)">⠛</text>
+<text x="798" y="576" fill="rgb(132, 102, 50)">⢻</text>
+<text x="810" y="576" fill="rgb(132, 102, 50)">⠛</text>
+<text x="822" y="576" fill="rgb(132, 102, 50)">⠛</text>
+<text x="834" y="576" fill="rgb(132, 102, 50)">⢻</text>
+<text x="846" y="576" fill="rgb(132, 102, 50)">⠛</text>
+<text x="858" y="576" fill="rgb(132, 102, 50)">⠛</text>
+<text x="870" y="576" fill="rgb(132, 102, 50)">⢻</text>
+<text x="882" y="576" fill="rgb(132, 102, 50)">⠛</text>
+<text x="894" y="576" fill="rgb(132, 102, 50)">⠛</text>
+<text x="906" y="576" fill="rgb(132, 102, 50)">⢺</text>
+<text x="918" y="576" fill="rgb(132, 102, 50)">⠓</text>
+<text x="930" y="576" fill="rgb(132, 102, 50)">⠒</text>
+<text x="942" y="576" fill="rgb(132, 102, 50)">⠺</text>
+<text x="954" y="576" fill="rgb(132, 102, 50)">⠉</text>
+<text x="966" y="576" fill="rgb(132, 102, 50)">⠉</text>
+<text x="978" y="576" fill="rgb(132, 102, 50)">⠹</text>
+<text x="990" y="576" fill="rgb(132, 102, 50)">⠉</text>
+<text x="1002" y="576" fill="rgb(132, 102, 50)">⠉</text>
+<text x="1014" y="576" fill="rgb(132, 102, 50)">⠙</text>
+<text x="1050" y="576" fill="rgb(132, 102, 50)">⠉</text>
+<text x="1086" y="576" fill="rgb(132, 102, 50)">⠁</text>
+<text x="1194" y="576" fill="rgb(78, 67, 45)">⣀</text>
+<text x="1206" y="576" fill="rgb(78, 67, 45)">⣀</text>
+<text x="1218" y="576" fill="rgb(78, 67, 45)">⡤</text>
+<text x="1230" y="576" fill="rgb(78, 67, 45)">⠴</text>
+<text x="1242" y="576" fill="rgb(78, 67, 45)">⠒</text>
+<text x="1254" y="576" fill="rgb(78, 67, 45)">⠊</text>
+<text x="1266" y="576" fill="rgb(78, 67, 45)">⠉</text>
+<text x="450" y="600" fill="rgb(78, 67, 45)">⠉</text>
+<text x="462" y="600" fill="rgb(78, 67, 45)">⠉</text>
+<text x="474" y="600" fill="rgb(78, 67, 45)">⠑</text>
+<text x="486" y="600" fill="rgb(78, 67, 45)">⠒</text>
+<text x="498" y="600" fill="rgb(78, 67, 45)">⠒</text>
+<text x="510" y="600" fill="rgb(78, 67, 45)">⠤</text>
+<text x="522" y="600" fill="rgb(78, 67, 45)">⠤</text>
+<text x="534" y="600" fill="rgb(78, 67, 45)">⠤</text>
+<text x="546" y="600" fill="rgb(78, 67, 45)">⣀</text>
+<text x="558" y="600" fill="rgb(78, 67, 45)">⣀</text>
+<text x="570" y="600" fill="rgb(78, 67, 45)">⣀</text>
+<text x="582" y="600" fill="rgb(78, 67, 45)">⡀</text>
+<text x="1062" y="600" fill="rgb(78, 67, 45)">⣀</text>
+<text x="1074" y="600" fill="rgb(78, 67, 45)">⣀</text>
+<text x="1086" y="600" fill="rgb(78, 67, 45)">⣀</text>
+<text x="1098" y="600" fill="rgb(78, 67, 45)">⣠</text>
+<text x="1110" y="600" fill="rgb(78, 67, 45)">⠤</text>
+<text x="1122" y="600" fill="rgb(78, 67, 45)">⠤</text>
+<text x="1134" y="600" fill="rgb(78, 67, 45)">⠔</text>
+<text x="1146" y="600" fill="rgb(78, 67, 45)">⠒</text>
+<text x="1158" y="600" fill="rgb(78, 67, 45)">⠒</text>
+<text x="1170" y="600" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1182" y="600" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1194" y="600" fill="rgb(78, 67, 45)">⠁</text>
+<text x="234" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="246" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="258" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="270" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="282" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="294" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="306" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="318" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="330" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="342" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="354" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="366" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="378" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="390" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="402" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="414" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="426" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="438" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="450" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="462" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="474" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="486" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="498" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="510" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="522" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="534" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="546" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="558" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="570" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="582" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="594" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="606" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="618" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="630" y="624" fill="rgb(78, 67, 45)">⠙</text>
+<text x="642" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="654" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="666" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="678" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="690" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="702" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="714" y="624" fill="rgb(78, 67, 45)">⠦</text>
+<text x="726" y="624" fill="rgb(78, 67, 45)">⠤</text>
+<text x="738" y="624" fill="rgb(78, 67, 45)">⠤</text>
+<text x="750" y="624" fill="rgb(78, 67, 45)">⠤</text>
+<text x="762" y="624" fill="rgb(78, 67, 45)">⠤</text>
+<text x="774" y="624" fill="rgb(78, 67, 45)">⠤</text>
+<text x="786" y="624" fill="rgb(132, 102, 50)">⣶</text>
+<text x="798" y="624" fill="rgb(132, 102, 50)">⣶</text>
+<text x="810" y="624" fill="rgb(132, 102, 50)">⡯</text>
+<text x="822" y="624" fill="rgb(132, 102, 50)">⠭</text>
+<text x="834" y="624" fill="rgb(132, 102, 50)">⣷</text>
+<text x="846" y="624" fill="rgb(132, 102, 50)">⣶</text>
+<text x="858" y="624" fill="rgb(132, 102, 50)">⡦</text>
+<text x="870" y="624" fill="rgb(78, 67, 45)">⠤</text>
+<text x="882" y="624" fill="rgb(78, 67, 45)">⠤</text>
+<text x="894" y="624" fill="rgb(78, 67, 45)">⠤</text>
+<text x="906" y="624" fill="rgb(78, 67, 45)">⠤</text>
+<text x="918" y="624" fill="rgb(78, 67, 45)">⠤</text>
+<text x="930" y="624" fill="rgb(78, 67, 45)">⠖</text>
+<text x="942" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="954" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="966" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="978" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="990" y="624" fill="rgb(78, 67, 45)">⠒</text>
+<text x="1002" y="624" fill="rgb(78, 67, 45)">⠚</text>
+<text x="1014" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1026" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1038" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1050" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1062" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1074" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1086" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1098" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1110" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1122" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1134" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1146" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1158" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1170" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1182" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1194" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1206" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1218" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1230" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1242" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1254" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1266" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1278" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1290" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1302" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1314" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1326" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1338" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1350" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1362" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1374" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1386" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1398" y="624" fill="rgb(78, 67, 45)">⠉</text>
+<text x="1410" y="624" fill="rgb(78, 67, 45)">⠁</text>
+<text x="810" y="648" fill="rgb(132, 102, 50)">⠉</text>
+<text x="822" y="648" fill="rgb(132, 102, 50)">⠉</text>
+<text x="834" y="648" fill="rgb(132, 102, 50)">⠁</text>
+<rect x="162" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="162" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="174" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="174" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="186" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="186" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="198" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="198" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="210" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="210" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="222" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="222" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="234" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="282" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="294" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="294" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="306" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="306" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="318" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="318" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="330" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="378" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="390" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="390" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="402" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="402" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="414" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="414" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="426" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="426" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="438" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="438" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="450" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="450" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="486" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="486" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="498" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="498" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="510" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="510" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="522" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="522" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="534" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="534" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="546" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="546" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="558" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="558" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="594" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="594" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="606" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="606" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="618" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="618" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="630" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="630" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="642" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="642" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="654" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="654" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="666" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="666" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="702" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="702" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="714" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="714" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="726" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="726" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="738" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="738" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="750" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="750" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="762" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="762" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="774" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="870" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="870" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="882" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="882" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="894" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="894" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="906" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="906" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="918" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="918" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="930" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="930" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="942" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="942" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="978" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="978" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="990" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="990" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1038" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1038" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1050" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1050" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1086" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1086" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1098" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1098" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1110" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1110" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1122" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1122" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1134" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1134" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1146" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1146" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1158" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1158" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1206" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1218" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1218" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1230" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1230" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1242" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1242" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1254" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1302" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1302" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1314" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1314" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1326" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1326" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1338" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1338" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1350" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1350" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1362" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1362" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1374" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1410" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1410" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1422" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1422" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1470" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1470" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1482" y="654" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="1482" y="666.0" width="12" height="12.0" fill="rgb(255, 242, 196)"/>
+<rect x="162" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="162" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="174" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="174" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="222" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="222" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="234" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="234" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="270" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="270" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="282" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="282" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="330" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="330" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="342" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="342" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="378" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="378" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="390" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="390" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="486" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="498" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="510" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="510" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="522" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="522" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="534" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="534" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="546" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="558" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="594" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="594" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="606" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="606" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="702" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="702" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="714" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="714" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="762" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="762" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="774" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="774" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="870" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="882" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="894" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="894" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="906" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="906" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="918" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="918" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="930" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="942" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="978" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="978" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="990" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="990" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1038" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1038" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1050" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1050" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1086" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1086" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1098" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1098" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1194" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1194" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1206" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1206" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1254" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1254" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1266" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1266" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1302" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1302" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1314" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1314" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1362" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1362" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1374" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1374" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1410" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1410" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1422" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1422" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1470" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1470" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1482" y="678" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1482" y="690.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="162" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="162" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="174" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="174" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="186" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="198" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="210" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="222" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="222" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="234" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="234" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="270" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="270" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="282" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="282" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="330" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="330" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="342" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="342" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="378" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="378" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="390" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="390" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="402" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="402" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="414" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="414" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="426" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="426" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="438" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="438" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="450" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="510" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="510" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="522" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="522" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="534" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="534" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="594" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="594" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="606" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="606" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="618" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="630" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="642" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="654" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="702" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="702" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="714" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="714" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="726" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="738" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="750" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="762" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="762" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="774" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="774" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<text x="798" y="720" fill="rgb(132, 102, 50)">╱</text>
+<rect x="894" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="894" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="906" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="906" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="918" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="918" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="978" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="978" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="990" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="990" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1002" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1014" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1026" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1038" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1038" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1050" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1050" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1086" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1086" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1098" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1098" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1110" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1122" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1134" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1146" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1194" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1194" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1206" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1206" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1254" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1254" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1266" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1266" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1302" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1302" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1314" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1314" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1326" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1338" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1350" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1362" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1362" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1374" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1374" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1410" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1410" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1422" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1422" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1434" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1434" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1458" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1458" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1470" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1470" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1482" y="702" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1482" y="714.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="162" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="162" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="174" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="174" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="186" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="198" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="198" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="210" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="210" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="222" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="222" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="270" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="270" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="282" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="282" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="330" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="330" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="342" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="342" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="390" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="402" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="414" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="414" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="426" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="426" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="438" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="438" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="450" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="450" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="510" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="510" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="522" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="522" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="534" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="534" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="594" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="594" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="606" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="606" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="618" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="630" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="642" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="654" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="702" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="702" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="714" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="714" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="726" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="738" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="738" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="750" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="750" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="762" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="762" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="894" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="894" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="906" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="906" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="918" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="918" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="978" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="978" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="990" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="990" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1002" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1014" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1026" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1038" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1038" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1050" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1050" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1086" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1086" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1098" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1098" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1110" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1122" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1134" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1146" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1194" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1194" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1206" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1206" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1254" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1254" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1266" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1266" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1302" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1302" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1314" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1314" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1326" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1338" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1338" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1350" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1350" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1362" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1362" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1422" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1434" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1434" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1446" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1446" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1458" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1458" y="738.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1470" y="726" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="162" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="162" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="174" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="174" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="210" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="210" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="222" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="222" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="270" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="270" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="282" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="282" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="330" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="330" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="342" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="342" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="438" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="438" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="450" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="450" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="510" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="510" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="522" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="522" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="534" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="534" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="594" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="594" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="606" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="606" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="702" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="702" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="714" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="714" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="750" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="750" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="762" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="762" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="894" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="894" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="906" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="906" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="918" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="918" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="978" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="978" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="990" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="990" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1038" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1038" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1050" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1050" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1086" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1086" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1098" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1098" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1194" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1194" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1206" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1206" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1254" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1254" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1266" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1266" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1302" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1302" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1314" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1314" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1350" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1350" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1362" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1362" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1434" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1434" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1446" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1446" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1458" y="750" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1458" y="762.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="162" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="162" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="174" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="174" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="210" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="222" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="222" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="234" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="234" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="282" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="294" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="294" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="306" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="306" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="318" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="318" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="330" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="378" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="378" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="390" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="390" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="402" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="402" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="414" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="414" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="426" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="426" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="438" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="438" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="450" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="510" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="510" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="522" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="522" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="534" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="534" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="594" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="594" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="606" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="606" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="618" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="618" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="630" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="630" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="642" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="642" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="654" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="654" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="666" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="666" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="702" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="702" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="714" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="714" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="750" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="762" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="762" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="774" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="774" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="894" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="894" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="906" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="906" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="918" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="918" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="978" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="978" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="990" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="990" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1038" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1038" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1050" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1050" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1086" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1086" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1098" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1098" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1110" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1110" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1122" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1122" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1134" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1134" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1146" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1146" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1158" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1158" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1206" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1218" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1218" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1230" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1230" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1242" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1242" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1254" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1302" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1302" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1314" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1314" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1350" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1362" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1362" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1374" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1374" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1434" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1434" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1446" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1446" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1458" y="774" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<rect x="1458" y="786.0" width="12" height="12.0" fill="rgb(255, 211, 69)"/>
+<text x="522" y="840" fill="rgb(159, 155, 138)">F</text>
+<text x="546" y="840" fill="rgb(159, 155, 138)">A</text>
+<text x="570" y="840" fill="rgb(159, 155, 138)">N</text>
+<text x="594" y="840" fill="rgb(159, 155, 138)">T</text>
+<text x="618" y="840" fill="rgb(159, 155, 138)">A</text>
+<text x="642" y="840" fill="rgb(159, 155, 138)">S</text>
+<text x="666" y="840" fill="rgb(159, 155, 138)">Y</text>
+<text x="702" y="840" fill="rgb(159, 155, 138)">F</text>
+<text x="726" y="840" fill="rgb(159, 155, 138)">O</text>
+<text x="750" y="840" fill="rgb(159, 155, 138)">O</text>
+<text x="774" y="840" fill="rgb(159, 155, 138)">T</text>
+<text x="798" y="840" fill="rgb(159, 155, 138)">B</text>
+<text x="822" y="840" fill="rgb(159, 155, 138)">A</text>
+<text x="846" y="840" fill="rgb(159, 155, 138)">L</text>
+<text x="870" y="840" fill="rgb(159, 155, 138)">L</text>
+<text x="906" y="840" fill="rgb(159, 155, 138)">A</text>
+<text x="930" y="840" fill="rgb(159, 155, 138)">S</text>
+<text x="954" y="840" fill="rgb(159, 155, 138)">S</text>
+<text x="978" y="840" fill="rgb(159, 155, 138)">I</text>
+<text x="1002" y="840" fill="rgb(159, 155, 138)">S</text>
+<text x="1026" y="840" fill="rgb(159, 155, 138)">T</text>
+<text x="1050" y="840" fill="rgb(159, 155, 138)">A</text>
+<text x="1074" y="840" fill="rgb(159, 155, 138)">N</text>
+<text x="1098" y="840" fill="rgb(159, 155, 138)">T</text>
+<text x="534" y="888" fill="rgb(255, 211, 69)">D</text>
+<text x="558" y="888" fill="rgb(255, 211, 69)">R</text>
+<text x="582" y="888" fill="rgb(255, 211, 69)">A</text>
+<text x="606" y="888" fill="rgb(255, 211, 69)">F</text>
+<text x="630" y="888" fill="rgb(255, 211, 69)">T</text>
+<text x="690" y="888" fill="rgb(255, 211, 69)">◆</text>
+<text x="750" y="888" fill="rgb(255, 211, 69)">T</text>
+<text x="774" y="888" fill="rgb(255, 211, 69)">R</text>
+<text x="798" y="888" fill="rgb(255, 211, 69)">A</text>
+<text x="822" y="888" fill="rgb(255, 211, 69)">D</text>
+<text x="846" y="888" fill="rgb(255, 211, 69)">E</text>
+<text x="906" y="888" fill="rgb(255, 211, 69)">◆</text>
+<text x="966" y="888" fill="rgb(255, 211, 69)">W</text>
+<text x="990" y="888" fill="rgb(255, 211, 69)">A</text>
+<text x="1014" y="888" fill="rgb(255, 211, 69)">I</text>
+<text x="1038" y="888" fill="rgb(255, 211, 69)">V</text>
+<text x="1062" y="888" fill="rgb(255, 211, 69)">E</text>
+<text x="1086" y="888" fill="rgb(255, 211, 69)">R</text>
+<text x="66" y="912" fill="rgb(255, 211, 69)">╰</text>
+<text x="78" y="912" fill="rgb(255, 211, 69)">─</text>
+<text x="90" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="102" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="114" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="126" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="138" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="150" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="162" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="174" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="186" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="198" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="210" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="222" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="234" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="246" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="258" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="270" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="282" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="294" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="306" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="318" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="330" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="342" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="354" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="366" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="378" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="390" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="402" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="414" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="426" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="438" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="450" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="462" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="474" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="486" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="498" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="510" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="522" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="534" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="546" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="558" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="570" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="582" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="594" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="606" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="618" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="630" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="642" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="654" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="666" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="678" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="690" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="702" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="714" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="726" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="738" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="750" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="762" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="774" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="786" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="798" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="810" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="822" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="834" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="846" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="858" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="870" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="882" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="894" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="906" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="918" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="930" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="942" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="954" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="966" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="978" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="990" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1002" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1014" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1026" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1038" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1050" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1062" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1074" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1086" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1098" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1110" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1122" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1134" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1146" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1158" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1170" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1182" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1194" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1206" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1218" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1230" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1242" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1254" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1266" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1278" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1290" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1302" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1314" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1326" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1338" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1350" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1362" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1374" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1386" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1398" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1410" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1422" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1434" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1446" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1458" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1470" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1482" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1494" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1506" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1518" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1530" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1542" y="912" fill="rgb(78, 67, 45)">─</text>
+<text x="1554" y="912" fill="rgb(255, 211, 69)">─</text>
+<text x="1566" y="912" fill="rgb(255, 211, 69)">╯</text>
+</g>
+</svg>

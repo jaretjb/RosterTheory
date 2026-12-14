@@ -28,7 +28,7 @@ from roster_theory.trade.evaluation import (
     diagnose_roster,
     evaluate_trade,
 )
-from roster_theory.trade.market import TradeMarketEvidence
+from roster_theory.trade.market import TradeMarketEvidence, additional_consolidation_ratio
 from roster_theory.trade.snapshot import SKILL_POSITIONS, TradeSnapshot, assert_current
 from roster_theory.trade.targets import (
     TARGET_KINDS,
@@ -443,7 +443,8 @@ def _fairness(
 ) -> PackageMarketFairness:
     sent_value = round(sum(prices[player_id] for player_id in sent), 6)
     received_value = round(sum(prices[player_id] for player_id in received), 6)
-    premium_applies = consolidation and mode not in {"ECR-PROXY", "PRIOR_WEEK_MARKET"}
+    premium_applies = (consolidation and premium_ratio > 0
+                       and mode not in {"ECR-PROXY", "PRIOR_WEEK_MARKET", "STATS_GUY_FANTASY_API"})
     premium_value = round(received_value * premium_ratio, 6) if premium_applies else None
     adjusted_received = round(received_value + premium_value, 6) if premium_value is not None else None
     comparison_value = adjusted_received if adjusted_received is not None else received_value
@@ -1001,6 +1002,8 @@ def optimize_target_packages(
     """Construct and exactly evaluate packages around precomputed target lanes."""
 
     started = perf_counter()
+    config = replace(config, consolidation_premium_ratio=additional_consolidation_ratio(
+        trade_market, config.consolidation_premium_ratio))
     assert_current(snapshot)
     if target_result.manifest_id != snapshot.manifest.analysis_id:
         raise CoverageIncomplete("Target evidence belongs to a different snapshot manifest")

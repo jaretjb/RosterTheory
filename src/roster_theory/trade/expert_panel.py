@@ -6,7 +6,8 @@ from typing import Any, Mapping, Protocol, Sequence
 
 from roster_theory.core.errors import CoverageIncomplete
 from roster_theory.core.expert_qualification import (
-    MAXIMUM_WEIGHTED_AVERAGE_RANK, HistoricalQualification,
+    MAXIMUM_WEIGHTED_AVERAGE_RANK, MINIMUM_EXPERT_PANEL_SIZE,
+    PREFERRED_EXPERT_PANEL_SIZE, HistoricalQualification, best_available_experts,
 )
 from roster_theory.providers.inseason_experts import published_contributor_positions
 
@@ -40,8 +41,8 @@ class TradeExpertPoolResolution:
 
 
 SKILL_POSITIONS = ("QB", "RB", "WR", "TE")
-PREFERRED_PANEL_SIZE = 3
-MINIMUM_PANEL_SIZE = 2
+PREFERRED_PANEL_SIZE = PREFERRED_EXPERT_PANEL_SIZE
+MINIMUM_PANEL_SIZE = MINIMUM_EXPERT_PANEL_SIZE
 MAXIMUM_UPDATE_AGE = timedelta(hours=48)
 LATEST_ACCURACY_WEIGHT = 0.70
 PRIOR_ACCURACY_WEIGHT = 0.30
@@ -97,15 +98,17 @@ def select_trade_ros_panel(
 
     if now.tzinfo is None:
         raise ValueError("Trade ROS panel selection time must be timezone-aware")
-    if preferred_size < minimum_size or minimum_size < 2:
-        raise ValueError("Trade ROS panel requires at least two preferred experts")
+    if preferred_size < minimum_size or minimum_size < MINIMUM_PANEL_SIZE:
+        raise ValueError("Trade ROS panel requires a minimum of three preferred experts")
 
     normalized_now = now.astimezone(timezone.utc)
     current_by_id = {expert.expert_id: expert for expert in inputs.current_experts}
+    if len(current_by_id) != len(inputs.current_experts):
+        raise CoverageIncomplete("Trade expert directory contains duplicate identities")
     contributor_positions = _contributor_positions(inputs)
     required_positions = set(SKILL_POSITIONS)
     audit: list[dict[str, Any]] = []
-    eligible: list[tuple[float, CurrentExpertLike, dict[str, Any]]] = []
+    eligible: list[tuple[float | None, CurrentExpertLike, dict[str, Any]]] = []
 
     for expert_id in sorted(
         contributor_positions,
@@ -123,6 +126,8 @@ def select_trade_ros_panel(
             "prior_weekly_accuracy_rank": None,
             "accuracy_score": None,
             "weighted_average_rank": historical.weighted_average_rank if historical else None,
+            "historical_qualification_issue": historical.issue if historical else "insufficient_historical_accuracy",
+            "preferred": historical is not None and historical.issue is None,
             "weight": None,
             "status": "excluded",
             "reason": "",
@@ -131,8 +136,8 @@ def select_trade_ros_panel(
             row["reason"] = "missing_ros_position_contribution"
         elif expert is None:
             row["reason"] = "missing_current_expert_directory_identity"
-        elif historical is None or historical.issue or historical.weighted_average_rank is None:
-            row["reason"] = (historical.issue if historical else None) or "insufficient_historical_accuracy"
+        elif historical is not None and historical.issue == "invalid_historical_accuracy":
+            row["reason"] = historical.issue
         else:
             score = _accuracy_score(expert)
             updates = dict(expert.position_updates)
@@ -153,7 +158,7 @@ def select_trade_ros_panel(
                         row["reason"] = "stale_position_update"
                     else:
                         accuracy, latest, prior = score or (
-                            historical.weighted_average_rank, None, None,
+                            historical.weighted_average_rank if historical else None, None, None,
                         )
                         row.update(
                             {
@@ -167,24 +172,18 @@ def select_trade_ros_panel(
                         eligible.append((accuracy, expert, row))
         audit.append(row)
 
-    selected = sorted(
-        eligible,
-        key=lambda item: (
-            item[0],
-            _all_accuracy_rank(item[1].latest_weekly_accuracy) or 10**9,
-            _all_accuracy_rank(item[1].prior_weekly_accuracy) or 10**9,
-            item[1].expert_id,
-        ),
-    )[:preferred_size]
-    if len(selected) < minimum_size:
-        reasons: dict[str, int] = {}
-        for row in audit:
-            reason = str(row["reason"])
-            reasons[reason] = reasons.get(reason, 0) + 1
-        summary = ", ".join(f"{key}={value}" for key, value in sorted(reasons.items()))
+    selected_ids_ordered = best_available_experts(
+        ((expert.expert_id, qualification.get(expert.expert_id), accuracy)
+         for accuracy, expert, _ in eligible),
+        preferred_size=preferred_size, minimum_size=minimum_size,
+    )
+    available_by_id = {expert.expert_id: (accuracy, expert, row)
+                       for accuracy, expert, row in eligible}
+    selected = [available_by_id[expert_id] for expert_id in selected_ids_ordered]
+    if not selected:
         raise CoverageIncomplete(
-            f"Trade ROS panel found {len(selected)} eligible contributor(s); "
-            f"at least {minimum_size} are required ({summary or 'no contributors'})"
+            "Trade ROS has no usable published expert ballots; independent market "
+            "evidence must remain labeled separately"
         )
 
     weight = 1.0 / len(selected)
@@ -201,21 +200,34 @@ def select_trade_ros_panel(
     for row in audit:
         if row["expert_id"] in selected_ids:
             row["status"] = "selected"
-            row["reason"] = "top_available_weekly_accuracy"
+            row["reason"] = ("preferred_historical_accuracy" if row["preferred"]
+                             else "next_best_available_to_fill_minimum")
             row["weight"] = weight
         elif row["status"] == "eligible":
             row["status"] = "excluded"
-            row["reason"] = "below_selection_cutoff"
+            row["reason"] = ("below_selection_cutoff" if row["preferred"]
+                             else "fallback_not_needed")
+
+    fallback_ids = [row["expert_id"] for row in audit
+                    if row["expert_id"] in selected_ids and not row["preferred"]]
+    limitations = []
+    if fallback_ids:
+        limitations.append("Preferred expert shortage: next-best available ROS publishers fill the minimum")
+    if len(members) < minimum_size:
+        limitations.append(f"Only {len(members)} usable publishers exist; minimum {minimum_size} is unavailable")
 
     evidence: Mapping[str, Any] = {
         "schema_version": "roster-theory.trade-ros-panel/v1",
         "product": "TRADE ASSISTANT",
         "league_key": league_key,
         "selected_at": normalized_now.isoformat(),
-        "status": "READY" if len(members) == preferred_size else "DEGRADED",
-        "selection_method": "actual_ros_contributors_by_weighted_weekly_accuracy_rank",
+        "status": "DEGRADED" if limitations else "READY",
+        "selection_method": "preferred_history_then_next_best_available_ros_publishers",
         "preferred_size": preferred_size,
         "minimum_size": minimum_size,
+        "minimum_met": len(members) >= minimum_size,
+        "fallback_expert_ids": fallback_ids,
+        "limitations": limitations,
         "maximum_weighted_average_rank": MAXIMUM_WEIGHTED_AVERAGE_RANK,
         "maximum_update_age_hours": maximum_update_age.total_seconds() / 3600.0,
         "accuracy_weights": {
